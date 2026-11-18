@@ -2,7 +2,7 @@
 
 const { ZwaveLightDevice } = require('homey-zwavedriver');
 
-class ColorBulb_RGB01 extends ZwaveLightDevice {
+class ColorBulbRGB01 extends ZwaveLightDevice {
 
   async onNodeInit() {
     await super.onNodeInit();
@@ -15,7 +15,7 @@ class ColorBulb_RGB01 extends ZwaveLightDevice {
 
     // register a report listener
     this.registerReportListener('BASIC', 'BASIC_REPORT', (rawReport, parsedReport) => {
-      if (rawReport && rawReport.hasOwnProperty('Value')) {
+      if (rawReport && Object.prototype.hasOwnProperty.call(rawReport, 'Value')) {
         if (this.hasCapability('onoff')) this.setCapabilityValue('onoff', rawReport.Value > 0);
         if (this.hasCapability('dim')) this.setCapabilityValue('dim', rawReport.Value > 99 ? 1 : rawReport.Value / 99);
       }
@@ -24,4 +24,4 @@ class ColorBulb_RGB01 extends ZwaveLightDevice {
 
 }
 
-module.exports = ColorBulb_RGB01;
+module.exports = ColorBulbRGB01;

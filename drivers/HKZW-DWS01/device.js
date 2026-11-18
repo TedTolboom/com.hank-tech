@@ -2,7 +2,7 @@
 
 const { ZwaveDevice } = require('homey-zwavedriver');
 
-class DoorWindowSensor_DWS01 extends ZwaveDevice {
+class DoorWindowSensorDWS01 extends ZwaveDevice {
 
   async onNodeInit() {
     // enable debugging
@@ -20,4 +20,4 @@ class DoorWindowSensor_DWS01 extends ZwaveDevice {
 
 }
 
-module.exports = DoorWindowSensor_DWS01;
+module.exports = DoorWindowSensorDWS01;

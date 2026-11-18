@@ -1,9 +1,8 @@
 'use strict';
 
-const Homey = require('homey');
 const { ZwaveDevice } = require('homey-zwavedriver');
 
-class MultiSensor_MS01 extends ZwaveDevice {
+class MultiSensorMS01 extends ZwaveDevice {
 
   async onNodeInit() {
     // enable debugging
@@ -24,4 +23,4 @@ class MultiSensor_MS01 extends ZwaveDevice {
 
 }
 
-module.exports = MultiSensor_MS01;
+module.exports = MultiSensorMS01;

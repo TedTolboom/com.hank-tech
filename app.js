@@ -17,20 +17,22 @@ class HankZwave extends Homey.App {
   }
 
   async _actionStartDimLevelChangeRunListener(args, state) {
-    if (!args.hasOwnProperty('direction')) return Promise.reject(new Error('direction_property_missing'));
+    if (!Object.prototype.hasOwnProperty.call(args, 'direction')) return Promise.reject(new Error('direction_property_missing'));
     args.device.log('FlowCardAction triggered to start dim level change in direction', args.direction);
 
-    const nodeCommandClassVersion = parseInt(args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.version);
+    const nodeCommandClassVersion = parseInt(args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.version, 10);
 
+    // decreasing: Up/Down bit set (and Inc/Dec "none" from version 3); increasing: only Ignore Start Level
+    const decreasingFlags = nodeCommandClassVersion > 2 ? 0x68 : 0x60;
     const startLevelChangeObj = {
-      Properties1: new Buffer([args.direction === '1' ? (nodeCommandClassVersion > 2 ? 0x68 : 0x60) : 0x20]),
+      Properties1: Buffer.from([args.direction === '1' ? decreasingFlags : 0x20]),
       'Start Level': 0,
       'Dimming Duration': args.duration / 1000 || 255, // if no duration has been set, use factory default (255),
       'Step Size': 1,
     };
 
     if (args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL) {
-      return await args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.SWITCH_MULTILEVEL_START_LEVEL_CHANGE(startLevelChangeObj).catch(this.error);
+      return args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.SWITCH_MULTILEVEL_START_LEVEL_CHANGE(startLevelChangeObj).catch(this.error);
     }
     return Promise.reject(new Error('unknown_error'));
   }
@@ -39,13 +41,7 @@ class HankZwave extends Homey.App {
     args.device.log('FlowCardAction triggered to stop dim level change');
 
     if (args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL) {
-      return await args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.SWITCH_MULTILEVEL_STOP_LEVEL_CHANGE({}).catch(this.error);
-      // args.device.log(stop);
-      // const get = await args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.SWITCH_MULTILEVEL_GET({})
-      // args.device.log(get);
-      // if (get === 'TRANSMIT_COMPLETE_OK') {
-      //	return Promise.resolve
-      // };
+      return args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.SWITCH_MULTILEVEL_STOP_LEVEL_CHANGE({}).catch(this.error);
     }
     return Promise.reject(new Error('unknown_error'));
   }
