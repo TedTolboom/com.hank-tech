@@ -56,13 +56,13 @@ and Node 22.
 | MS01 `alarm_tamper` never updates | open | registered on `SENSOR_MULTILEVEL`, for which `homey-zwavedriver` has no `alarm_tamper` parser: the capability stays empty. Use `NOTIFICATION` with the tamper parser of the MS02 / FLD01 (Event 3 / 9) 🔍 |
 | Trigger card "The battery alarm turned on" is never triggered | open | `battery_alarm` (SCN01 / SCN04) has no `trigger()` anywhere; the system `alarm_battery` card does the same. Trigger it from a capability listener on `alarm_battery` and mark it `deprecated` |
 | Missing `.catch()` | open | all `trigger()` calls (SCN01 / SCN04) and `setCapabilityValue()` in the RGB01 Basic report listener; an unhandled rejection can stop the app on Node 22 |
-| `new Buffer()` | open | deprecated; `Buffer.from([...])` in `app.js` |
+| `new Buffer()` | ✅ | deprecated; `Buffer.from([...])` in `app.js` |
 | Dim level change: duration is never set | open | `action_dim_startLevelChange` reads `args.duration`, but the card has no duration argument: always the factory default (255). Add an optional duration argument or drop the code path |
 | Smart plug `measure_power` marked approximated | open | `capabilitiesOptions.measure_power.approximated: true`, while the plug measures power. Remove it (the Energy tab then shows the measured value) |
-| `homey-zwavedriver` 2.1.10 → 2.2.6 | open | no relevant lib changes (see above) |
-| Node.js 22 | open | `compatibility >=12.9.0` and `engines.node >=22`, as the DoorBird app. Excludes Homey versions below 12.9.0 |
-| `package.json` | open | version in sync with the app, `lint` script (`eslint .`), `start` script as the Aqara app (`homey app run`), `.eslintrc.json` as the Aqara app |
-| Lint clean | open | `hasOwnProperty` → `Object.prototype.hasOwnProperty.call`, tabs, unused `Homey` imports, class names |
+| `homey-zwavedriver` 2.1.10 → 2.2.6 | ✅ | no relevant lib changes (see above) |
+| Node.js 22 | ✅ | `compatibility >=12.9.0` and `engines.node >=22`, as the DoorBird app. Excludes Homey versions below 12.9.0 |
+| `package.json` | ✅ | version in sync with the app, `lint` script (`eslint .`), `start` script as the Aqara app (`homey app run`), `.eslintrc.json` as the Aqara app |
+| Lint clean | ✅ | `hasOwnProperty` → `Object.prototype.hasOwnProperty.call`, tabs, unused `Homey` imports, class names |
 | Wrong texts | open | MS01 `productDocumentation` links to the **HKZW-SO05** manual; English labels in Dutch (MS01 "blinde tijd", "Batterij rapportage interval", PIR hint; FLD01 "Overstromings alarm…"; SO0x option 2 of parameter 24); SO0x parameter 24 marks option 0 as "(default)" while the default is 1; MS01 temperature threshold label says °C, the unit is 0.1 °C; pairing texts of SCN01 / SCN04 say "O button" (manual: Z-button); `.homeychangelog.json` 1.3.0 and 1.3.1 have the same text |
 | Migration of existing devices (decision 1) | open | one-time step in `onNodeInit`, guarded by a store flag (`migration_1_4_0`): copy the stored values of the old setting ids to the new ids and write the correct parameters. FLD01: 19 = `temperature_interval`, 20 = old `temperature_alarm_high` × 10, 22 = old `temperature_alarm_low` × 10, 17 = 1 (flooding alarm on, the manual default). SCN01 / SCN04: 254 = 0 (unlock). Battery devices receive it at the next wake-up; log the result, never block `onNodeInit` |
 | Translations (decision 3) | open | all Homey languages as the Aqara and DoorBird apps (da, de, es, fr, it, ko, nl, no, pl, ru, sv), including the pairing texts, setting hints and flow cards (now en / partly nl) |
