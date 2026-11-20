@@ -22,15 +22,15 @@
     "learnmode": {
       "image": "/drivers/HKZW-MS02/assets/learnmode.svg",
       "instruction": {
-        "en": "1.\tTo add the device secure (S0 or S2), *triple click* the Z-button.\n\t2.To add the device non-secure, *hold* the Z-button for 3 seconds.\n\tIf the inclusion mode is successfully activated, the LED will blink fast.",
-        "nl": "1.\tOm de sensor beveiligd (S0 of S2) toe te voegen, druk de Z-button *drie keer snel* in\n\t2.Om de sensor niet beveiligd toe te voegen, houdt de Z-button ingedrukt voor 3 seconden.\n\tWanneer de toevoegmodus succesvol geactiveerd is, zal de LED snel knipperen."
+        "en": "Open the cover. Press the Z-button once or 3 times quickly. The LED blinks fast.",
+        "nl": "Open de behuizing. Druk één keer of 3 keer snel op de Z-knop. De LED knippert snel."
       }
     },
     "unlearnmode": {
       "image": "/drivers/HKZW-MS02/assets/learnmode.svg",
       "instruction": {
-        "en": "1.\tTriple clicking the Z-button, the LED should blink fast.",
-        "nl": "1.\tDruk de Z-button drie keer snel in, de LED knippert snel."
+        "en": "Open the cover. Press the Z-button 3 times quickly. The LED blinks fast.\nFactory reset (only when Homey can no longer reach the sensor): hold the Z-button for more than 20 seconds. The LED stays on for 2 seconds when the reset is done.",
+        "nl": "Open de behuizing. Druk 3 keer snel op de Z-knop. De LED knippert snel.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED blijft 2 seconden aan als de reset klaar is."
       }
     },
     "wakeUpInterval": 0,

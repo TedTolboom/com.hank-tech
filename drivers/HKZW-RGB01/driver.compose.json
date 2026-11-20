@@ -21,15 +21,15 @@
     "learnmode": {
       "image": "/drivers/HKZW-RGB01/assets/learnmode.svg",
       "instruction": {
-        "en": "Toggle the power on and off 3 times.",
-        "nl": "Schakel de spanning 3 keer aan en uit."
+        "en": "Screw in the bulb and switch it on. Switch the wall switch off and on 3 times within 3 seconds, ending with on. The bulb blinks fast in blue (or green when added securely) and then stays on for 3 seconds.",
+        "nl": "Draai de lamp in en zet hem aan. Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel blauw (of groen bij een beveiligde koppeling) en blijft daarna 3 seconden aan."
       }
     },
     "unlearnmode": {
       "image": "/drivers/HKZW-RGB01/assets/learnmode.svg",
       "instruction": {
-        "en": "Toggle the power on and off 3 times.",
-        "nl": "Schakel de spanning 3 keer in en uit."
+        "en": "Switch the wall switch off and on 3 times within 3 seconds, ending with on. The bulb blinks fast in orange and then stays on in warm white. This also resets the bulb to its factory settings.",
+        "nl": "Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel oranje en blijft daarna warmwit aan. Hiermee wordt de lamp ook teruggezet naar de fabrieksinstellingen."
       }
     },
     "associationGroups": [

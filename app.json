@@ -413,15 +413,15 @@
         "learnmode": {
           "image": "/drivers/HKZW-DWS01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tPress and hold the Z-button for 3 seconds to add the device in secure mode.\n2.\tIf the inclusion is successful, the LED will blink less than 5 seconds and then keep on 3 seconds.\n\tOtherwise, the LED will blink 5 seconds and then turn off",
-            "nl": "1.\tHou de Z-knop ingedrukt voor 3 seconden om het apparaat in secure modus toe te voegen\n2.\tWanneer het toevoegen succesvol is, zal de LED minder dan 5 seconds knipperen en daarna aanblijven voor 3 seconden.\n\tIndien niet succesvol zal de LED 5 seconden knipperen en daarna uitblijven"
+            "en": "Insert the AAA battery. Press the Z-button once or 3 times quickly. The LED blinks for up to 5 seconds and then stays on for 3 seconds when the sensor is added. When the LED blinks 5 seconds and turns off, try again.",
+            "nl": "Plaats de AAA-batterij. Druk één keer of 3 keer snel op de Z-knop. De LED knippert tot 5 seconden en blijft daarna 3 seconden aan als de sensor is toegevoegd. Knippert de LED 5 seconden en gaat hij uit, probeer het dan opnieuw."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-DWS01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tTriple clicking the Z-button.\n2.\tIf successful excluded, the LED will turn off within 1 second.\n\tOtherwise, the LED will blink 5 seconds and then turn off.",
-            "nl": "1.\tDruk de Z-button drie kee in.\n2.\tWanneer succesvol verwijderd zal zal de LED uit gaan binnen 1 seconde\n\tWanneer niet succesvol, zal de LED 5 seconden knipperen en daarna uitblijven."
+            "en": "Press the Z-button 3 times quickly. The LED turns off within 1 second when the sensor is removed.\nFactory reset (only when Homey can no longer reach the sensor): hold the Z-button for more than 20 seconds and release it.",
+            "nl": "Druk 3 keer snel op de Z-knop. De LED gaat binnen 1 seconde uit als de sensor is verwijderd.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt en laat hem los."
           }
         },
         "associationGroups": [
@@ -577,15 +577,15 @@
         "learnmode": {
           "image": "/drivers/HKZW-FLD01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tTo add the device secure (S0 or S2), *triple click* the Z-button.\n\t2.To add the device non-secure, *hold* the Z-button for 3 seconds, the led will turn green.\n\tIf the inclusion mode is successfully activated, the LED will blink fast.",
-            "nl": "1.\tOm de sensor beveiligd (S0 of S2) toe te voegen, druk de Z-button *drie keer snel* in\n\t2.Om de sensor niet beveiligd toe te voegen, houdt de Z-button ingedrukt voor 3 seconden. Tijdens het indrukken wordt de LED groen.\n\tWanneer de toevoegmodus succesvol geactiveerd is, zal de LED snel knipperen."
+            "en": "Open the cover. Press the Z-button once or 3 times quickly. The LED blinks fast in blue.",
+            "nl": "Open de behuizing. Druk één keer of 3 keer snel op de Z-knop. De LED knippert snel blauw."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-FLD01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tClick the Z-button triple click the Z-button quickly to remove the device.\n2. \tIf the removal is successful, the LED will blink fast in orange.",
-            "nl": "1.\tDruk de Z-knop snel drie keep in om het apparaat te verwijderen\n2.\tWanneer het verwijderen succesvol is, zal de LED snel in het oranje knipperen."
+            "en": "Open the cover. Press the Z-button 3 times quickly. The LED blinks fast in orange.\nFactory reset (only when Homey can no longer reach the sensor): hold the Z-button for more than 20 seconds. The LED stays on for 2 seconds when the reset is done.",
+            "nl": "Open de behuizing. Druk 3 keer snel op de Z-knop. De LED knippert snel oranje.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED blijft 2 seconden aan als de reset klaar is."
           }
         },
         "wakeUpInterval": 0,
@@ -861,21 +861,20 @@
         "productId": [
           6
         ],
-        "productDocumentation": "http://products.z-wavealliance.org/ProductManual/File?folder=&filename=Manuals/1891/HKZW-SO05%20Manual.pdf",
         "pid": 2305,
         "imageRemotePath": "http://products.z-wavealliance.org/ProductManual/File?folder=&filename=Manuals/2305/HKZW-MS01%20MANUL.pdf",
         "learnmode": {
           "image": "/drivers/HKZW-MS01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tPress and hold the Z-button for 3 seconds to add the device in secure mode.\n2. \tIf the inclusion is successful, the LED will blink fast for less than 5 seconds and then keep on for 3 seconds. \n\totherwise the LED will blink fast for 5 seconds and then turn off",
-            "nl": "1.\tHou de Z-knop ingedrukt voor 3 seconden om het apparaat in secure modus toe te voegen\n2.\tWanneer het toevoegen succesvol is, zal de LED minder dan 5 seconds knipperen en daarna aanblijven voor 3 seconden.\n\tIndien niet succesvol zal de LED 5 seconden knipperen en daarna uitblijven"
+            "en": "Press the Z-button once or 3 times quickly. The LED blinks fast for up to 5 seconds and then stays on for 3 seconds when the sensor is added. When the LED blinks 5 seconds and turns off, try again.",
+            "nl": "Druk één keer of 3 keer snel op de Z-knop. De LED knippert tot 5 seconden snel en blijft daarna 3 seconden aan als de sensor is toegevoegd. Knippert de LED 5 seconden en gaat hij uit, probeer het dan opnieuw."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-MS01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tTriple clicking the Z-button.\n2.\tIf successful excluded, the LED will turn off within 1 second.\n\tOtherwise, the LED will blink 5 seconds and then turn off.",
-            "nl": "1.\tDruk de Z-button drie kee in.\n2.\tWanneer succesvol verwijderd zal zal de LED uit gaan binnen 1 seconde\n\tWanneer niet succesvol, zal de LED 5 seconden knipperen en daarna uitblijven."
+            "en": "Press the Z-button 3 times quickly. The LED turns off within 1 second when the sensor is removed.\nFactory reset (only when Homey can no longer reach the sensor): hold the Z-button for more than 20 seconds and release it.",
+            "nl": "Druk 3 keer snel op de Z-knop. De LED gaat binnen 1 seconde uit als de sensor is verwijderd.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt en laat hem los."
           }
         },
         "wakeUpInterval": 0,
@@ -1231,15 +1230,15 @@
         "learnmode": {
           "image": "/drivers/HKZW-MS02/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tTo add the device secure (S0 or S2), *triple click* the Z-button.\n\t2.To add the device non-secure, *hold* the Z-button for 3 seconds.\n\tIf the inclusion mode is successfully activated, the LED will blink fast.",
-            "nl": "1.\tOm de sensor beveiligd (S0 of S2) toe te voegen, druk de Z-button *drie keer snel* in\n\t2.Om de sensor niet beveiligd toe te voegen, houdt de Z-button ingedrukt voor 3 seconden.\n\tWanneer de toevoegmodus succesvol geactiveerd is, zal de LED snel knipperen."
+            "en": "Open the cover. Press the Z-button once or 3 times quickly. The LED blinks fast.",
+            "nl": "Open de behuizing. Druk één keer of 3 keer snel op de Z-knop. De LED knippert snel."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-MS02/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tTriple clicking the Z-button, the LED should blink fast.",
-            "nl": "1.\tDruk de Z-button drie keer snel in, de LED knippert snel."
+            "en": "Open the cover. Press the Z-button 3 times quickly. The LED blinks fast.\nFactory reset (only when Homey can no longer reach the sensor): hold the Z-button for more than 20 seconds. The LED stays on for 2 seconds when the reset is done.",
+            "nl": "Open de behuizing. Druk 3 keer snel op de Z-knop. De LED knippert snel.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED blijft 2 seconden aan als de reset klaar is."
           }
         },
         "wakeUpInterval": 0,
@@ -1451,15 +1450,15 @@
         "learnmode": {
           "image": "/drivers/HKZW-RGB01/assets/learnmode.svg",
           "instruction": {
-            "en": "Toggle the power on and off 3 times.",
-            "nl": "Schakel de spanning 3 keer aan en uit."
+            "en": "Screw in the bulb and switch it on. Switch the wall switch off and on 3 times within 3 seconds, ending with on. The bulb blinks fast in blue (or green when added securely) and then stays on for 3 seconds.",
+            "nl": "Draai de lamp in en zet hem aan. Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel blauw (of groen bij een beveiligde koppeling) en blijft daarna 3 seconden aan."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-RGB01/assets/learnmode.svg",
           "instruction": {
-            "en": "Toggle the power on and off 3 times.",
-            "nl": "Schakel de spanning 3 keer in en uit."
+            "en": "Switch the wall switch off and on 3 times within 3 seconds, ending with on. The bulb blinks fast in orange and then stays on in warm white. This also resets the bulb to its factory settings.",
+            "nl": "Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel oranje en blijft daarna warmwit aan. Hiermee wordt de lamp ook teruggezet naar de fabrieksinstellingen."
           }
         },
         "associationGroups": [
@@ -1614,15 +1613,15 @@
         "learnmode": {
           "image": "/drivers/HKZW-SCN01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tPress and hold the O button for 3 seconds to add the device in secure mode.\n2.\tIf the inclusion is successful, the LED will blink less than 5 seconds and then keep on 3 seconds.\n\tOtherwise, the LED will blink 5 seconds and then turn off",
-            "nl": "1.\tHou de O knop ingedrukt voor 3 seconden om het apparaat in secure modus toe te voegen\n2.\tWanneer het toevoegen succesvol is, zal de LED minder dan 5 seconds knipperen en daarna aanblijven voor 3 seconden.\n\tIndien niet succesvol zal de LED 5 seconden knipperen en daarna uitblijven"
+            "en": "Press the Z-button 3 times quickly (LED blinks blue), or hold it for 3 seconds to add it securely (LED blinks green). The LED blinks for up to 5 seconds and then stays on when the scene controller is added.",
+            "nl": "Druk 3 keer snel op de Z-knop (LED knippert blauw), of houd hem 3 seconden ingedrukt voor een beveiligde koppeling (LED knippert groen). De LED knippert tot 5 seconden en blijft daarna aan als de scènecontroller is toegevoegd."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-SCN01/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tTriple clicking the  Obutton.\n2.\tIf successful excluded, the LED will turn off within 1 second.\n\tOtherwise, the LED will blink 5 seconds and then turn off.",
-            "nl": "1.\tDruk de O-button drie kee in.\n2.\tWanneer succesvol verwijderd zal zal de LED uit gaan binnen 1 seconde\n\tWanneer niet succesvol, zal de LED 5 seconden knipperen en daarna uitblijven."
+            "en": "Press the Z-button 3 times quickly. The LED blinks orange and then stays on for 3 seconds when the scene controller is removed.\nFactory reset (only when Homey can no longer reach it): hold the Z-button for 20 seconds and release it. While the LED is yellow (3 seconds), press the Z-button once.",
+            "nl": "Druk 3 keer snel op de Z-knop. De LED knippert oranje en blijft daarna 3 seconden aan als de scènecontroller is verwijderd.\nFabrieksreset (alleen als Homey hem niet meer bereikt): houd de Z-knop 20 seconden ingedrukt en laat hem los. Druk één keer op de Z-knop zolang de LED geel is (3 seconden)."
           }
         },
         "associationGroups": [
@@ -1711,15 +1710,15 @@
         "learnmode": {
           "image": "/drivers/HKZW-SCN04/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tPress and hold the O button for 3 seconds to add the device in secure mode.\n2.\tIf the inclusion is successful, the LED will blink less than 5 seconds and then keep on 3 seconds.\n\tOtherwise, the LED will blink 5 seconds and then turn off",
-            "nl": "1.\tHou de O knop ingedrukt voor 3 seconden om het apparaat in secure modus toe te voegen\n2.\tWanneer het toevoegen succesvol is, zal de LED minder dan 5 seconds knipperen en daarna aanblijven voor 3 seconden.\n\tIndien niet succesvol zal de LED 5 seconden knipperen en daarna uitblijven"
+            "en": "Press the Z-button 3 times quickly (LED blinks blue), or hold it for 3 seconds to add it securely (LED blinks green). The LED blinks for up to 5 seconds and then stays on when the scene controller is added.",
+            "nl": "Druk 3 keer snel op de Z-knop (LED knippert blauw), of houd hem 3 seconden ingedrukt voor een beveiligde koppeling (LED knippert groen). De LED knippert tot 5 seconden en blijft daarna aan als de scènecontroller is toegevoegd."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-SCN04/assets/learnmode.svg",
           "instruction": {
-            "en": "1.\tTriple clicking the  Obutton.\n2.\tIf successful excluded, the LED will turn off within 1 second.\n\tOtherwise, the LED will blink 5 seconds and then turn off.",
-            "nl": "1.\tDruk de O-button drie kee in.\n2.\tWanneer succesvol verwijderd zal zal de LED uit gaan binnen 1 seconde\n\tWanneer niet succesvol, zal de LED 5 seconden knipperen en daarna uitblijven."
+            "en": "Press the Z-button 3 times quickly. The LED blinks orange and then stays on for 3 seconds when the scene controller is removed.\nFactory reset (only when Homey can no longer reach it): hold the Z-button for 20 seconds and release it. While the LED is yellow (3 seconds), press the Z-button once.",
+            "nl": "Druk 3 keer snel op de Z-knop. De LED knippert oranje en blijft daarna 3 seconden aan als de scènecontroller is verwijderd.\nFabrieksreset (alleen als Homey hem niet meer bereikt): houd de Z-knop 20 seconden ingedrukt en laat hem los. Druk één keer op de Z-knop zolang de LED geel is (3 seconden)."
           }
         },
         "associationGroups": [
@@ -1844,15 +1843,15 @@
         "learnmode": {
           "image": "/drivers/HKZW-SO0x/assets/learnmode.svg",
           "instruction": {
-            "en": "1) \tPress and hold the Z-button for 3 seconds to add the device in secure mode. \r\n\tThe RGB LED indicator should blink fast in blue.\r\n2) \tSmart Plug should be recognized and included into the Z-Wave network.",
-            "nl": "1) \tHou de Z-knop ingedrukt voor 3 seconden om het apparaat in secure modus toe te voegen. \r\n\tThe RGB LED indicator moet nu snel blauw knipperen.\r\n2) \tSmart Plug zou nu herkend moeten worden en toegevoegd worden aan het Z-Wave network."
+            "en": "Plug in the smart plug. A new plug is added automatically; otherwise press the Z-button 3 times quickly. The LED blinks fast in blue.",
+            "nl": "Steek de stekker in het stopcontact. Een nieuwe stekker wordt automatisch toegevoegd; druk anders 3 keer snel op de Z-knop. De LED knippert snel blauw."
           }
         },
         "unlearnmode": {
           "image": "/drivers/HKZW-SO0x/assets/learnmode.svg",
           "instruction": {
-            "en": "1) \tPress the Z-button 3 times to remove the device. \r\n\tThe RGB LED indicator should blink fast in blue.\r\n2) \tSmart Plug should be removed from the Z-Wave network.",
-            "nl": "1) \tDruk de Z-button drie kee in om het apparaat te verwijderen. \r\n\tThe RGB LED indicator moet nu snel blauw knipperen.\r\n2) \tSmart Plug zou nu verwijderd moeten worden uit het Z-Wave network."
+            "en": "Press the Z-button 3 times quickly. The LED blinks orange and then stays orange for 3 seconds when the plug is removed.\nFactory reset (only when Homey can no longer reach the plug): hold the Z-button for more than 20 seconds. The LED turns yellow for 2 seconds when the reset is done.",
+            "nl": "Druk 3 keer snel op de Z-knop. De LED knippert oranje en blijft daarna 3 seconden oranje als de stekker is verwijderd.\nFabrieksreset (alleen als Homey de stekker niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED wordt 2 seconden geel als de reset klaar is."
           }
         },
         "associationGroups": [
