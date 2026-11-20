@@ -1,6 +1,7 @@
 'use strict';
 
 const { ZwaveDevice } = require('homey-zwavedriver');
+const migrateSettings = require('../../lib/migrateSettings');
 
 class SceneControllerSCN04 extends ZwaveDevice {
 
@@ -14,6 +15,12 @@ class SceneControllerSCN04 extends ZwaveDevice {
     // register device capabilities
     this.registerCapability('alarm_battery', 'BATTERY');
     this.registerCapability('measure_battery', 'BATTERY');
+
+    // v1.3.x wrote 1 (locked) to parameter 254 when the old setting was saved
+    migrateSettings(this, {
+      flag: 'migration_1_4_0',
+      write: [{ id: 'lock_configuration', value: false }],
+    }).catch(err => this.error('migration_1_4_0 failed, retried at the next start', err));
 
     // define and register FlowCardTriggers
     const triggerSceneSCN04 = this.homey.flow
