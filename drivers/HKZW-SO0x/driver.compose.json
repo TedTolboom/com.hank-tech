@@ -38,7 +38,8 @@
     "associationGroupsOptions": {
       "1": {
         "hint": {
-          "en": "Z-Wave Plus Lifeline"
+          "en": "Lifeline: switch state and meter reports to Homey. Keep Homey (node 1) in this group.",
+          "nl": "Lifeline: schakel- en meterrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
         }
       }
     }

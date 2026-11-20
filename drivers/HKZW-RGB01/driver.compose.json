@@ -38,8 +38,8 @@
     "associationGroupsOptions": {
       "1": {
         "hint": {
-          "en": "RGB Bulb will send it's state to these associated node(s). (Z-wave lifeline)",
-          "nl": "RGB Lamp verstuurt zijn status naar deze gekoppelde node(s). (Z-wave lifeline)"
+          "en": "Lifeline: state reports to Homey. Keep Homey (node 1) in this group.",
+          "nl": "Lifeline: statusrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
         }
       }
     }

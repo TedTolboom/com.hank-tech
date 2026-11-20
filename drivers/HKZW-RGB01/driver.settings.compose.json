@@ -7,20 +7,20 @@
       "size": 1
     },
     "label": {
-      "en": "State after power failure",
-      "nl": "Status na stroom herstel"
+      "en": "State after a power failure",
+      "nl": "Toestand na stroomuitval"
     },
     "hint": {
-      "en": "Define the state the RGB bulb will be in after power has resumed.",
-      "nl": "Bepaal de staat van de RGB lamp bij het herstellen van de spanning."
+      "en": "Parameter 21. State of the bulb when the power returns.",
+      "nl": "Parameter 21. Toestand van de lamp als de stroom terugkomt."
     },
     "value": "0",
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Previous state",
-          "nl": "Laatste status"
+          "en": "Previous state (default)",
+          "nl": "Vorige toestand (standaard)"
         }
       },
       {
@@ -47,34 +47,34 @@
       "size": 1
     },
     "label": {
-      "en": "Report own state",
-      "nl": "Verzend eigen status"
+      "en": "Report state changes",
+      "nl": "Statuswijzigingen melden"
     },
     "hint": {
-      "en": "Define when the RGB bulb will send it's own state to Homey.",
-      "nl": "Bepaal wanneer de RGB lamp zijn status verstuurd naar Homey."
+      "en": "Parameter 24. When the bulb reports its state to Homey.",
+      "nl": "Parameter 24. Wanneer de lamp zijn toestand aan Homey meldt."
     },
     "value": "1",
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Don't send",
-          "nl": "Niet verzenden"
+          "en": "Never",
+          "nl": "Nooit"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "Always send on change",
-          "nl": "Altijd verzenden bij veranderen"
+          "en": "On every change (default)",
+          "nl": "Bij elke wijziging (standaard)"
         }
       },
       {
         "id": "2",
         "label": {
-          "en": "Only send when not changed by Z-Wave command(s)",
-          "nl": "Alleen verzenden wanneer veranderd met niet Z-Wave commando(s)"
+          "en": "Only when not changed by Z-Wave (wall switch)",
+          "nl": "Alleen als niet via Z-Wave gewijzigd (wandschakelaar)"
         }
       }
     ]

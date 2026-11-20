@@ -3,16 +3,16 @@
     {
       "id": "action_dim_startLevelChange",
       "title": {
-        "en": "Start dim level change",
-        "nl": "Start helderheid transitie"
+        "en": "Start dimming",
+        "nl": "Start dimmen"
       },
       "titleFormatted": {
-        "en": "Start dim level change with [[direction]]",
-        "nl": "Start helderheid transitie met [[direction]]"
-    	},
+        "en": "Start dimming [[direction]]",
+        "nl": "Start dimmen [[direction]]"
+      },
       "hint": {
-        "en": "This action card will trigger the start of a dim level change in the set direction. \nDuration (for the change in dim-level from 0-100%) can be set by using the transition symbol. \nIf not set, factory default duration is used.",
-        "nl": "Deze actie kaart start een helderheids transitie in de ingestelde richting. \nTransitie duur (voor de transitie in helderheid van 0-100%) kan ingesteld worden met behulp van de transitie symbool. \nWanneer niet ingesteld, dan wordt de standaard duur gebruikt."
+        "en": "Starts a continuous dim change until the card \"Stop dimming\". The duration is the time for 0 – 100 %; without a duration the bulb uses its own default.",
+        "nl": "Start een doorlopende dimverandering tot de kaart \"Stop dimmen\". De duur is de tijd voor 0 – 100 %; zonder duur gebruikt de lamp zijn eigen standaard."
       },
       "duration": true,
       "args": [
@@ -27,15 +27,15 @@
             {
               "id": "0",
               "label": {
-                "en": "increasing dim level",
-                "nl": "oenemende helderheid"
+                "en": "up (brighter)",
+                "nl": "omhoog (helderder)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "decreasing dim level",
-                "nl": "afnemende helderheid"
+                "en": "down (darker)",
+                "nl": "omlaag (donkerder)"
               }
             }
           ]
@@ -45,12 +45,12 @@
     {
       "id": "action_dim_stopLevelChange",
       "title": {
-        "en": "Stop dim level change",
-        "nl": "Stop helderheid transitie"
+        "en": "Stop dimming",
+        "nl": "Stop dimmen"
       },
       "hint": {
-        "en": "This action card will trigger the stop of a dim level change.",
-        "nl": "Deze actie kaart start een helderheids transitie in de ingestelde richting."
+        "en": "Stops the dim change started with \"Start dimming\".",
+        "nl": "Stopt de dimverandering die met \"Start dimmen\" is gestart."
       },
       "args": []
     }

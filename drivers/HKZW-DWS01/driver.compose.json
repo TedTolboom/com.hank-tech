@@ -38,14 +38,14 @@
     "associationGroupsOptions": {
       "1": {
         "hint": {
-          "en": "Door/Window Sensor will send notification report and battery report to the associated nodes. (Z-wave lifeline)",
-          "nl": "Door/Window Sensor stuurt notification report en battery report naar de gekoppelde nodes. (Z-wave lifeline)"
+          "en": "Lifeline: contact, tamper and battery reports to Homey. Keep Homey (node 1) in this group.",
+          "nl": "Lifeline: contact-, sabotage- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
         }
       },
       "2": {
         "hint": {
-          "en": "Door/Window Sensor will send Basic Set command to the associated nodes when the sensor body and magnet removed or combined.",
-          "nl": "Door/Window Sensor stuurt Basic Set commando naar de gekoppelde nodes wanneer het contact alarm af gaat of reset."
+          "en": "Basic Set when the contact opens or closes (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+          "nl": "Basic Set als het contact opent of sluit (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
         }
       }
     }

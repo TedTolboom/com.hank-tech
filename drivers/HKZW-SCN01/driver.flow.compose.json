@@ -3,24 +3,24 @@
     {
       "id": "SCN01_scene",
       "title": {
-        "en": "Scene is activated",
-        "nl": "Scene is geactiveerd"
+        "en": "A button is pressed, held or released",
+        "nl": "Een knop is ingedrukt, vastgehouden of losgelaten"
       },
       "titleFormatted": {
-    		"en": "A scene ([[scene]]) has been activated with [[button]]",
-    		"nl": "Een scene ([[scene]]) is geactiveerd met [[button]]"
-    	},
+        "en": "[[button]] is [[scene]]",
+        "nl": "[[button]] is [[scene]]"
+      },
       "hint": {
-        "en": "This card will only get triggered if the button and scene match the state of the dropdown fields.",
-        "nl": "Deze kaart wordt alleen geactiveerd wanneer de knop en scene overeenkomen met de toestand van de gekozen opties."
+        "en": "Runs when the chosen button and action happen.",
+        "nl": "Start als de gekozen knop en actie plaatsvinden."
       },
       "args": [
         {
           "name": "button",
           "title": {
-    				"en": "button",
-    				"nl": "knop"
-    			},
+            "en": "button",
+            "nl": "knop"
+          },
           "type": "dropdown",
           "values": [
             {
@@ -35,30 +35,30 @@
         {
           "name": "scene",
           "title": {
-    				"en": "scene",
-    				"nl": "scene"
-    			},
+            "en": "scene",
+            "nl": "scene"
+          },
           "type": "dropdown",
           "values": [
             {
               "id": "Key Pressed 1 time",
               "label": {
-                "en": "Pressed 1x",
-                "nl": "1x ingedrukt"
+                "en": "pressed",
+                "nl": "ingedrukt"
               }
             },
             {
               "id": "Key Held Down",
               "label": {
-                "en": "Held Down",
-                "nl": "Lang ingedrukt"
+                "en": "held down",
+                "nl": "vastgehouden"
               }
             },
             {
               "id": "Key Released",
               "label": {
-                "en": "Released",
-                "nl": "Losgelaten"
+                "en": "released",
+                "nl": "losgelaten"
               }
             }
           ]

@@ -12,11 +12,12 @@
       "max": 8
     },
     "label": {
-      "en": "Motion sensor sensitivity.",
-      "nl": "Motion sensor gevoeligheid."
+      "en": "Motion sensitivity",
+      "nl": "Gevoeligheid bewegingssensor"
     },
     "hint": {
-      "en": "Hoe hoger de waarde is, hoe gevoeliger de PIR sensor reageert.\nStandaard: 8\nBereik: 0 (uitgeschakeld), 1 - 8"
+      "en": "Parameter 12. The higher the value, the more sensitive the motion sensor.\nDefault: 8, range: 0 (off) – 8",
+      "nl": "Parameter 12. Hoe hoger de waarde, hoe gevoeliger de bewegingssensor.\nStandaard: 8, bereik: 0 (uit) – 8"
     },
     "_size": 1
   },
@@ -29,8 +30,8 @@
     },
     "type": "number",
     "label": {
-      "en": "Motion alarm cancellation delay (seconds)",
-      "nl": "Bewegingsalarm annuleringsperiode vertraging (seconden)"
+      "en": "Motion alarm off delay (s)",
+      "nl": "Vertraging bewegingsalarm uit (s)"
     },
     "value": 0,
     "attr": {
@@ -38,8 +39,8 @@
       "max": 65535
     },
     "hint": {
-      "en": "The Motion alarm will be cancelled in Homey and the associated devices after 3 seconds. The alarm cancellation can be delayed by this parameter. \nAny motion detected during the cancellation delay time countdown will result in the countdown being restarted. \nRange: 0 - 65535 \ndefault value: 0",
-      "nl": "Het bewegingsalarm wordt in Homey en de gekoppelde apparaten geannuleerd na 3 secondsn. Het annuleren kan worden vertraagd door deze parameter. \nIedere beweging die tijdens deze tijd gedetecteerd wordt, reset the timer. \nBereik: 0 - 65535, standaard value: 0."
+      "en": "Parameter 18. The motion alarm turns off 3 seconds after the last motion; this adds a delay. New motion restarts the countdown.\nDefault: 0 s, range: 0 – 65535 s",
+      "nl": "Parameter 18. Het bewegingsalarm gaat 3 seconden na de laatste beweging uit; dit voegt een vertraging toe. Nieuwe beweging start het aftellen opnieuw.\nStandaard: 0 s, bereik: 0 – 65535 s"
     }
   },
   {
@@ -51,12 +52,12 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Enable BASIC_SET command",
-      "nl": "BASIC SET command inschakelen"
+      "en": "Basic Set to group 2",
+      "nl": "Basic Set naar groep 2"
     },
     "hint": {
-      "en": "Motion sensor can send BASIC ON/OFF COMMAND CLASS to nodes associated with group 2.",
-      "nl": "Motion sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+      "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when motion is detected or ends.\nDefault: on",
+      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als beweging begint of eindigt.\nStandaard: aan"
     }
   },
   {
@@ -71,25 +72,25 @@
       {
         "id": "0",
         "label": {
-          "en": "ON when motion alarm triggered, OFF when canceled (default)",
-          "nl": "AAN bij bewegingsdetectie, UIT bij annulering (standaard)"
+          "en": "On (255) at motion, off (0) when it ends (default)",
+          "nl": "Aan (255) bij beweging, uit (0) als die eindigt (standaard)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "OFF when motion alarm triggered, ON when canceled (default)",
-          "nl": "UIT bij bewegingsdetectie, AAN bij annulering (standaard)"
+          "en": "Off (0) at motion, on (255) when it ends",
+          "nl": "Uit (0) bij beweging, aan (255) als die eindigt"
         }
       }
     ],
     "label": {
-      "en": "Reverse BASIC SET command",
-      "nl": "BASIC SET command logica"
+      "en": "Basic Set value",
+      "nl": "Basic Set-waarde"
     },
     "hint": {
-      "en": "Motion sensor can reverse its value of BASIC SET when the alarm is triggered.",
-      "nl": "Motion sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+      "en": "Parameter 15. The value sent to association group 2.",
+      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
     }
   },
   {
@@ -101,12 +102,12 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Enable Tamper alarm",
-      "nl": "Trillingsalarm inschakelen"
+      "en": "Shock alarm",
+      "nl": "Schokalarm"
     },
     "hint": {
-      "en": "Motion sensor can send a tamper alarm when a vibration / shock is detected.",
-      "nl": "Motion sensor kan een trillingsalarm versturen wanneer een trilling / schok gedetecteerd wordt."
+      "en": "Parameter 17. Turns on the tamper alarm when the sensor is moved or hit.",
+      "nl": "Parameter 17. Zet het sabotagealarm aan als de sensor wordt verplaatst of geraakt."
     }
   },
   {
@@ -122,12 +123,12 @@
       "max": 50
     },
     "label": {
-      "en": "LOW Battery level",
-      "nl": "Waarschuwingsniveau batterij"
+      "en": "Low battery level (%)",
+      "nl": "Niveau lege batterij (%)"
     },
     "hint": {
-      "en": "Define a battery level as the “low battery”.",
-      "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt."
+      "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
     }
   }
 ]

@@ -7,8 +7,8 @@
         "nl": "Meter waarden resetten"
       },
       "hint": {
-        "en": "Reset the accumulated power usage (kWh). Can not be reversed.",
-        "nl": "Reset de stroomverbruik (kWh) waarden. Kan niet ongedaan gemaakt worden. "
+        "en": "Sets the energy meter (kWh) of the plug to 0. This cannot be undone.",
+        "nl": "Zet de energiemeter (kWh) van de stekker op 0. Dit kan niet ongedaan worden gemaakt."
       },
       "args": []
     }

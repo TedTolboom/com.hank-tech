@@ -11,25 +11,25 @@
       {
         "id": "0",
         "label": {
-          "en": "BASIC_SET is not send during alarm (default)",
-          "nl": "BASIC_SET wordt niet gestuurd tijdens een alarm (standaard)"
+          "en": "Off (default)",
+          "nl": "Uit (standaard)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "BASIC_SET is send during alarm",
-          "nl": "BASIC_SET wordt gestuurd tijdens een alarm"
+          "en": "On",
+          "nl": "Aan"
         }
       }
     ],
     "label": {
-      "en": "Enable BASIC SET command",
-      "nl": "BASIC SET command inschakelen"
+      "en": "Basic Set to group 2",
+      "nl": "Basic Set naar groep 2"
     },
     "hint": {
-      "en": "Door/Window Sensor can send BASIC SET command to nodes associated with group 2.",
-      "nl": "Door/Window Sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+      "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when the contact opens or closes.\nDefault: off",
+      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als het contact opent of sluit.\nStandaard: uit"
     }
   },
   {
@@ -44,25 +44,25 @@
       {
         "id": "0",
         "label": {
-          "en": "ON when contact opened, OFF when closed (default)",
-          "nl": "AAN bij open contact, UIT bij gesloten (standaard)"
+          "en": "On (255) when opened, off (0) when closed (default)",
+          "nl": "Aan (255) bij openen, uit (0) bij sluiten (standaard)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "OFF when contact opened, ON when closed",
-          "nl": "UIT bij open contact, AAN bij gesloten"
+          "en": "Off (0) when opened, on (255) when closed",
+          "nl": "Uit (0) bij openen, aan (255) bij sluiten"
         }
       }
     ],
     "label": {
-      "en": "Reverse BASIC SET command",
-      "nl": "BASIC SET command logica"
+      "en": "Basic Set value",
+      "nl": "Basic Set-waarde"
     },
     "hint": {
-      "en": "Door/Window Sensor can reverse its value of BASIC SET when the alarm is triggered.",
-      "nl": "Door/Window Sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+      "en": "Parameter 15. The value sent to association group 2.",
+      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
     }
   },
   {
@@ -78,12 +78,12 @@
       "max": 50
     },
     "label": {
-      "en": "Low battery warning level",
-      "nl": "Waarschuwingsniveau batterij"
+      "en": "Low battery level (%)",
+      "nl": "Niveau lege batterij (%)"
     },
     "hint": {
-      "en": "This parameter defines a battery level to trigger the battery alarm.\nDefault: 20 %, Range: 10 - 50 %",
-      "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt.\nStandaard: 20 %, Bereik: 10 - 50 %"
+      "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
     }
   }
 ]

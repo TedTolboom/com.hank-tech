@@ -40,14 +40,14 @@
     "associationGroupsOptions": {
       "1": {
         "hint": {
-          "en": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor will send Notification Report to the associated nodes when the PIR is triggered.\r\n3. Battery Report.\r\nMotion sensor will send Battery Report when the battery level is low and the battery report’s value is 0xFF.\r\n4. Device Reset Locally Notification.\r\n",
-          "nl": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor stuurt het Notification report naar de gekoppelde nodes wanneer de PIR geactiveerd wordt.\r\n3. Battery Report.\r\nMotion sensor stuurt het Battery Report wanneer het battery niveau te laag is.\r\n4. Device Reset Locally Notification.\r\n"
+          "en": "Lifeline: motion, tamper and battery reports to Homey. Keep Homey (node 1) in this group.",
+          "nl": "Lifeline: bewegings-, sabotage- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
         }
       },
       "2": {
         "hint": {
-          "en": "1. Basic Set\r\nMotion sensor will send Basic Set to associated nodes when the PIR is triggered.",
-          "nl": "1. Basic Set\r\nMotion sensor stuurt Basic Set commando naar de gekoppelde nodes wanneer de PIR geactiveerd is."
+          "en": "Basic Set when motion is detected or ends (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+          "nl": "Basic Set als beweging begint of eindigt (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
         }
       }
     },

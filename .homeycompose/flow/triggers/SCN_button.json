@@ -1,12 +1,12 @@
 {
   "id": "SCN_button",
   "title": {
-    "en": "A button has been pressed",
-    "nl": "Een knop is ingedrukt"
+    "en": "Any button is pressed, held or released",
+    "nl": "Een willekeurige knop is ingedrukt, vastgehouden of losgelaten"
   },
   "hint": {
-    "en": "This card will trigger on any button pressed and provides the button and scene tokens.",
-    "nl": "Deze kaart wordt geactiveerd bij iedere knop die ingedrukt wordt en biedt de knop en scene tokens aan."
+    "en": "Runs on every button action. The tokens give the button number and the action.",
+    "nl": "Start bij elke knopactie. De tokens geven het knopnummer en de actie."
   },
   "args": [
     {

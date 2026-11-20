@@ -102,12 +102,12 @@
       {
         "id": "SCN_button",
         "title": {
-          "en": "A button has been pressed",
-          "nl": "Een knop is ingedrukt"
+          "en": "Any button is pressed, held or released",
+          "nl": "Een willekeurige knop is ingedrukt, vastgehouden of losgelaten"
         },
         "hint": {
-          "en": "This card will trigger on any button pressed and provides the button and scene tokens.",
-          "nl": "Deze kaart wordt geactiveerd bij iedere knop die ingedrukt wordt en biedt de knop en scene tokens aan."
+          "en": "Runs on every button action. The tokens give the button number and the action.",
+          "nl": "Start bij elke knopactie. De tokens geven het knopnummer en de actie."
         },
         "args": [
           {
@@ -140,16 +140,16 @@
       {
         "id": "SCN01_scene",
         "title": {
-          "en": "Scene is activated",
-          "nl": "Scene is geactiveerd"
+          "en": "A button is pressed, held or released",
+          "nl": "Een knop is ingedrukt, vastgehouden of losgelaten"
         },
         "titleFormatted": {
-          "en": "A scene ([[scene]]) has been activated with [[button]]",
-          "nl": "Een scene ([[scene]]) is geactiveerd met [[button]]"
+          "en": "[[button]] is [[scene]]",
+          "nl": "[[button]] is [[scene]]"
         },
         "hint": {
-          "en": "This card will only get triggered if the button and scene match the state of the dropdown fields.",
-          "nl": "Deze kaart wordt alleen geactiveerd wanneer de knop en scene overeenkomen met de toestand van de gekozen opties."
+          "en": "Runs when the chosen button and action happen.",
+          "nl": "Start als de gekozen knop en actie plaatsvinden."
         },
         "args": [
           {
@@ -185,22 +185,22 @@
               {
                 "id": "Key Pressed 1 time",
                 "label": {
-                  "en": "Pressed 1x",
-                  "nl": "1x ingedrukt"
+                  "en": "pressed",
+                  "nl": "ingedrukt"
                 }
               },
               {
                 "id": "Key Held Down",
                 "label": {
-                  "en": "Held Down",
-                  "nl": "Lang ingedrukt"
+                  "en": "held down",
+                  "nl": "vastgehouden"
                 }
               },
               {
                 "id": "Key Released",
                 "label": {
-                  "en": "Released",
-                  "nl": "Losgelaten"
+                  "en": "released",
+                  "nl": "losgelaten"
                 }
               }
             ]
@@ -210,16 +210,16 @@
       {
         "id": "SCN04_scene",
         "title": {
-          "en": "Scene is activated",
-          "nl": "Scene is geactiveerd"
+          "en": "A button is pressed, held or released",
+          "nl": "Een knop is ingedrukt, vastgehouden of losgelaten"
         },
         "titleFormatted": {
-          "en": "A scene ([[scene]]) has been activated with [[button]]",
-          "nl": "Een scene ([[scene]]) is geactiveerd met [[button]]"
+          "en": "[[button]] is [[scene]]",
+          "nl": "[[button]] is [[scene]]"
         },
         "hint": {
-          "en": "This card will only get triggered if the button and scene match the state of the dropdown fields.",
-          "nl": "Deze kaart wordt alleen geactiveerd wanneer de knop en scene overeenkomen met de toestand van de gekozen opties."
+          "en": "Runs when the chosen button and action happen.",
+          "nl": "Start als de gekozen knop en actie plaatsvinden."
         },
         "args": [
           {
@@ -276,22 +276,22 @@
               {
                 "id": "Key Pressed 1 time",
                 "label": {
-                  "en": "Pressed 1x",
-                  "nl": "1x ingedrukt"
+                  "en": "pressed",
+                  "nl": "ingedrukt"
                 }
               },
               {
                 "id": "Key Held Down",
                 "label": {
-                  "en": "Held Down",
-                  "nl": "Lang ingedrukt"
+                  "en": "held down",
+                  "nl": "vastgehouden"
                 }
               },
               {
                 "id": "Key Released",
                 "label": {
-                  "en": "Released",
-                  "nl": "Losgelaten"
+                  "en": "released",
+                  "nl": "losgelaten"
                 }
               }
             ]
@@ -303,16 +303,16 @@
       {
         "id": "action_dim_startLevelChange",
         "title": {
-          "en": "Start dim level change",
-          "nl": "Start helderheid transitie"
+          "en": "Start dimming",
+          "nl": "Start dimmen"
         },
         "titleFormatted": {
-          "en": "Start dim level change with [[direction]]",
-          "nl": "Start helderheid transitie met [[direction]]"
+          "en": "Start dimming [[direction]]",
+          "nl": "Start dimmen [[direction]]"
         },
         "hint": {
-          "en": "This action card will trigger the start of a dim level change in the set direction. \nDuration (for the change in dim-level from 0-100%) can be set by using the transition symbol. \nIf not set, factory default duration is used.",
-          "nl": "Deze actie kaart start een helderheids transitie in de ingestelde richting. \nTransitie duur (voor de transitie in helderheid van 0-100%) kan ingesteld worden met behulp van de transitie symbool. \nWanneer niet ingesteld, dan wordt de standaard duur gebruikt."
+          "en": "Starts a continuous dim change until the card \"Stop dimming\". The duration is the time for 0 – 100 %; without a duration the bulb uses its own default.",
+          "nl": "Start een doorlopende dimverandering tot de kaart \"Stop dimmen\". De duur is de tijd voor 0 – 100 %; zonder duur gebruikt de lamp zijn eigen standaard."
         },
         "duration": true,
         "args": [
@@ -332,15 +332,15 @@
               {
                 "id": "0",
                 "label": {
-                  "en": "increasing dim level",
-                  "nl": "oenemende helderheid"
+                  "en": "up (brighter)",
+                  "nl": "omhoog (helderder)"
                 }
               },
               {
                 "id": "1",
                 "label": {
-                  "en": "decreasing dim level",
-                  "nl": "afnemende helderheid"
+                  "en": "down (darker)",
+                  "nl": "omlaag (donkerder)"
                 }
               }
             ]
@@ -350,12 +350,12 @@
       {
         "id": "action_dim_stopLevelChange",
         "title": {
-          "en": "Stop dim level change",
-          "nl": "Stop helderheid transitie"
+          "en": "Stop dimming",
+          "nl": "Stop dimmen"
         },
         "hint": {
-          "en": "This action card will trigger the stop of a dim level change.",
-          "nl": "Deze actie kaart start een helderheids transitie in de ingestelde richting."
+          "en": "Stops the dim change started with \"Start dimming\".",
+          "nl": "Stopt de dimverandering die met \"Start dimmen\" is gestart."
         },
         "args": [
           {
@@ -372,8 +372,8 @@
           "nl": "Meter waarden resetten"
         },
         "hint": {
-          "en": "Reset the accumulated power usage (kWh). Can not be reversed.",
-          "nl": "Reset de stroomverbruik (kWh) waarden. Kan niet ongedaan gemaakt worden. "
+          "en": "Sets the energy meter (kWh) of the plug to 0. This cannot be undone.",
+          "nl": "Zet de energiemeter (kWh) van de stekker op 0. Dit kan niet ongedaan worden gemaakt."
         },
         "args": [
           {
@@ -430,14 +430,14 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "Door/Window Sensor will send notification report and battery report to the associated nodes. (Z-wave lifeline)",
-              "nl": "Door/Window Sensor stuurt notification report en battery report naar de gekoppelde nodes. (Z-wave lifeline)"
+              "en": "Lifeline: contact, tamper and battery reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: contact-, sabotage- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           },
           "2": {
             "hint": {
-              "en": "Door/Window Sensor will send Basic Set command to the associated nodes when the sensor body and magnet removed or combined.",
-              "nl": "Door/Window Sensor stuurt Basic Set commando naar de gekoppelde nodes wanneer het contact alarm af gaat of reset."
+              "en": "Basic Set when the contact opens or closes (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als het contact opent of sluit (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           }
         }
@@ -473,25 +473,25 @@
             {
               "id": "0",
               "label": {
-                "en": "BASIC_SET is not send during alarm (default)",
-                "nl": "BASIC_SET wordt niet gestuurd tijdens een alarm (standaard)"
+                "en": "Off (default)",
+                "nl": "Uit (standaard)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "BASIC_SET is send during alarm",
-                "nl": "BASIC_SET wordt gestuurd tijdens een alarm"
+                "en": "On",
+                "nl": "Aan"
               }
             }
           ],
           "label": {
-            "en": "Enable BASIC SET command",
-            "nl": "BASIC SET command inschakelen"
+            "en": "Basic Set to group 2",
+            "nl": "Basic Set naar groep 2"
           },
           "hint": {
-            "en": "Door/Window Sensor can send BASIC SET command to nodes associated with group 2.",
-            "nl": "Door/Window Sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+            "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when the contact opens or closes.\nDefault: off",
+            "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als het contact opent of sluit.\nStandaard: uit"
           }
         },
         {
@@ -506,25 +506,25 @@
             {
               "id": "0",
               "label": {
-                "en": "ON when contact opened, OFF when closed (default)",
-                "nl": "AAN bij open contact, UIT bij gesloten (standaard)"
+                "en": "On (255) when opened, off (0) when closed (default)",
+                "nl": "Aan (255) bij openen, uit (0) bij sluiten (standaard)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "OFF when contact opened, ON when closed",
-                "nl": "UIT bij open contact, AAN bij gesloten"
+                "en": "Off (0) when opened, on (255) when closed",
+                "nl": "Uit (0) bij openen, aan (255) bij sluiten"
               }
             }
           ],
           "label": {
-            "en": "Reverse BASIC SET command",
-            "nl": "BASIC SET command logica"
+            "en": "Basic Set value",
+            "nl": "Basic Set-waarde"
           },
           "hint": {
-            "en": "Door/Window Sensor can reverse its value of BASIC SET when the alarm is triggered.",
-            "nl": "Door/Window Sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+            "en": "Parameter 15. The value sent to association group 2.",
+            "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
           }
         },
         {
@@ -540,12 +540,12 @@
             "max": 50
           },
           "label": {
-            "en": "Low battery warning level",
-            "nl": "Waarschuwingsniveau batterij"
+            "en": "Low battery level (%)",
+            "nl": "Niveau lege batterij (%)"
           },
           "hint": {
-            "en": "This parameter defines a battery level to trigger the battery alarm.\nDefault: 20 %, Range: 10 - 50 %",
-            "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt.\nStandaard: 20 %, Bereik: 10 - 50 %"
+            "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+            "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
           }
         }
       ]
@@ -595,14 +595,14 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor will send Notification Report to the associated nodes when Flood Sensor is removed or/and sensor is triggered.\r\n3. Sensor Multilevel Report.\r\nFlood Sensor will send Sensor Multilevel Report to the associated nodes at setting interval.\r\n4. Battery Report.\r\nFlood Sensor will send Battery Report when the battery level is low and the battery report’s value is 0xFF.\r\n5. Device Reset Locally Notification.\r\n",
-              "nl": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor stuurt het Notification report naar de gekoppelde nodes wanneer de Flood Sensor verplaatst wordt en of de sensor geactiveerd wordt.\r\n3. Sensor Multilevel Report.\r\nFlood Sensor stuur het Sensor Multilevel Report naar de gekoppelde nodes op de ingestelde intervallen.\r\n4. Battery Report.\r\nFlood Sensor stuurt het Battery Report wanneer het battery niveau te laag is.\r\n5. Device Reset Locally Notification.\r\n"
+              "en": "Lifeline: alarm, temperature and battery reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: alarm-, temperatuur- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           },
           "2": {
             "hint": {
-              "en": "1. Basic Set\r\nFlood Sensor will send Basic Set to associated nodes when the sensor is triggered.",
-              "nl": "1. Basic Set\r\nFlood Sensor stuurt Basic Set commando naar de gekoppelde nodes wanneer de sensor geactiveerd is."
+              "en": "Basic Set when flooding is detected or ends (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als een overstroming begint of eindigt (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           }
         }
@@ -636,12 +636,12 @@
           "type": "checkbox",
           "value": false,
           "label": {
-            "en": "Enable BASIC_SET command",
-            "nl": "BASIC SET command inschakelen"
+            "en": "Basic Set to group 2",
+            "nl": "Basic Set naar groep 2"
           },
           "hint": {
-            "en": "Flood Sensor can send BASIC ON/OFF COMMAND CLASS to nodes associated with group 2.",
-            "nl": "Flood Sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+            "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when flooding is detected or ends.\nDefault: off",
+            "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als een overstroming begint of eindigt.\nStandaard: uit"
           }
         },
         {
@@ -656,25 +656,25 @@
             {
               "id": "0",
               "label": {
-                "en": "ON when motion alarm triggered, OFF when canceled (default)",
-                "nl": "AAN bij bewegingsdetectie, UIT bij annulering (standaard)"
+                "en": "On (255) at flooding, off (0) when it ends (default)",
+                "nl": "Aan (255) bij overstroming, uit (0) als die eindigt (standaard)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "OFF when motion alarm triggered, ON when canceled (default)",
-                "nl": "UIT bij bewegingsdetectie, AAN bij annulering (standaard)"
+                "en": "Off (0) at flooding, on (255) when it ends",
+                "nl": "Uit (0) bij overstroming, aan (255) als die eindigt"
               }
             }
           ],
           "label": {
-            "en": "Reverse BASIC SET command",
-            "nl": "BASIC SET command logica"
+            "en": "Basic Set value",
+            "nl": "Basic Set-waarde"
           },
           "hint": {
-            "en": "Flood Sensor can reverse its value of BASIC SET when the alarm is triggered.",
-            "nl": "Flood Sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+            "en": "Parameter 15. The value sent to association group 2.",
+            "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
           }
         },
         {
@@ -703,12 +703,12 @@
           "type": "checkbox",
           "value": true,
           "label": {
-            "en": "Enable Tamper alarm",
-            "nl": "Trillingsalarm inschakelen"
+            "en": "Shock alarm",
+            "nl": "Schokalarm"
           },
           "hint": {
-            "en": "Motion sensor can send a tamper alarm when a vibration / shock is detected.",
-            "nl": "Motion sensor kan een trillingsalarm versturen wanneer een trilling / schok gedetecteerd wordt."
+            "en": "Parameter 18. Turns on the tamper alarm when the sensor is moved or hit.",
+            "nl": "Parameter 18. Zet het sabotagealarm aan als de sensor wordt verplaatst of geraakt."
           }
         },
         {
@@ -809,12 +809,12 @@
           "type": "checkbox",
           "value": true,
           "label": {
-            "en": "Enable LED on alarm",
-            "nl": "LED inschakelen bij alarm"
+            "en": "Blink the LED on an alarm",
+            "nl": "LED knippert bij alarm"
           },
           "hint": {
-            "en": "Enable the LED when an alarm is activated.",
-            "nl": "Schakel de LED in wanneer een alarm geactiveerd is."
+            "en": "Parameter 24. The LED blinks while an alarm is active.\nDefault: on",
+            "nl": "Parameter 24. De LED knippert zolang een alarm actief is.\nStandaard: aan"
           }
         },
         {
@@ -830,12 +830,12 @@
             "max": 50
           },
           "label": {
-            "en": "LOW Battery level",
-            "nl": "Waarschuwingsniveau batterij"
+            "en": "Low battery level (%)",
+            "nl": "Niveau lege batterij (%)"
           },
           "hint": {
-            "en": "Define a battery level as the “low battery”.",
-            "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt."
+            "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+            "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
           }
         }
       ]
@@ -884,14 +884,14 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor will send Notification Report to the associated nodes when Multisensor is removed or/and PIR is triggered.\r\n3. Sensor Multilevel Report.\r\nMultisensor will send Sensor Multilevel Report to the associated nodes at setting interval.\r\n4. Battery Report.\r\nMultisensor will send Battery Report when the battery level is low and the battery report’s value is 0xFF.\r\n5. Device Reset Locally Notification.\r\n",
-              "nl": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor stuurt het Notification report naar de gekoppelde nodes wanneer de Multisensor verplaatst wordt en or de PIR geactiveerd wordt.\r\n3. Sensor Multilevel Report.\r\nMultisensor stuur het Sensor Multilevel Report naar de gekoppelde nodes op de ingestelde intervallen.\r\n4. Battery Report.\r\nMultisensor stuurt het Battery Report wanneer het battery niveau te laag is.\r\n5. Device Reset Locally Notification.\r\n"
+              "en": "Lifeline: motion, tamper, sensor and battery reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: bewegings-, sabotage-, sensor- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           },
           "2": {
             "hint": {
-              "en": "1. Basic Set\r\nMultisensor will send Basic Set to associated nodes when the PIR is triggered.",
-              "nl": "1. Basic Set\r\nMultisensor stuurt Basic Set commando naar de gekoppelde nodes wanneer de PIR geactiveerd is."
+              "en": "Basic Set when motion is detected or ends (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als beweging begint of eindigt (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           }
         }
@@ -930,11 +930,12 @@
             "max": 8
           },
           "label": {
-            "en": "Motion sensor sensitivity.",
-            "nl": "Motion sensor gevoeligheid."
+            "en": "Motion sensitivity",
+            "nl": "Gevoeligheid bewegingssensor"
           },
           "hint": {
-            "en": "Hoe hoger de waarde is, hoe gevoeliger de PIR sensor reageert.\nStandaard: 8\nBereik: 0 (uitgeschakeld), 1 - 8"
+            "en": "Parameter 12. The higher the value, the more sensitive the motion sensor.\nDefault: 8, range: 0 (off) – 8",
+            "nl": "Parameter 12. Hoe hoger de waarde, hoe gevoeliger de bewegingssensor.\nStandaard: 8, bereik: 0 (uit) – 8"
           },
           "_size": 1
         },
@@ -950,11 +951,12 @@
             "max": 28800
           },
           "label": {
-            "en": "Motion sensor blinde tijd (s)"
+            "en": "Motion blind time (s)",
+            "nl": "Blinde tijd bewegingssensor (s)"
           },
           "hint": {
-            "en": "Period of time through which the PIR sensor is “blind” (insensitive) to motion. After this time period the PIR sensor will be again able to detect motion. \nThe longer the insensitivity period, the longer the battery life. If the sensor is required to detect motion quickly, the time period may be shortened.\ntime (seconds) = value (3-60), time (minutes) = value/60 (61-28800)",
-            "nl": "Tijdsperiode waarin de PIR 'blind' (ongevoelig) is voor beweging. Na deze tijdsperiode is de PIR sensor weer in staat om beweging te detecteren. \nDe levensduur van de batterij neemt toe bij een hogere ongevoeligheid. Wanneer het nodig is dat de sensor beweging snel detecteert kan de tijdsperiode verkort worden\ntime (seconds) = value (3-60), time (minutes) = value/60 (61-28800)"
+            "en": "Parameter 13. Time after a detection during which the sensor ignores motion. A longer time saves battery.\nDefault: 30 s, range: 3 – 28800 s",
+            "nl": "Parameter 13. Tijd na een detectie waarin de sensor beweging negeert. Een langere tijd spaart de batterij.\nStandaard: 30 s, bereik: 3 – 28800 s"
           },
           "_size": 2,
           "type": "number"
@@ -968,12 +970,12 @@
           "type": "checkbox",
           "value": false,
           "label": {
-            "en": "Enable BASIC_SET command",
-            "nl": "BASIC SET command inschakelen"
+            "en": "Basic Set to group 2",
+            "nl": "Basic Set naar groep 2"
           },
           "hint": {
-            "en": "Multisensor can send BASIC ON/OFF COMMAND CLASS to nodes associated with group 2.",
-            "nl": "Multisensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+            "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when motion is detected or ends.\nDefault: off",
+            "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als beweging begint of eindigt.\nStandaard: uit"
           }
         },
         {
@@ -988,25 +990,25 @@
             {
               "id": "0",
               "label": {
-                "en": "ON when motion alarm triggered, OFF when canceled (default)",
-                "nl": "AAN bij bewegingsdetectie, UIT bij annulering (standaard)"
+                "en": "On (255) at motion, off (0) when it ends (default)",
+                "nl": "Aan (255) bij beweging, uit (0) als die eindigt (standaard)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "OFF when motion alarm triggered, ON when canceled (default)",
-                "nl": "UIT bij bewegingsdetectie, AAN bij annulering (standaard)"
+                "en": "Off (0) at motion, on (255) when it ends",
+                "nl": "Uit (0) bij beweging, aan (255) als die eindigt"
               }
             }
           ],
           "label": {
-            "en": "Reverse BASIC SET command",
-            "nl": "BASIC SET command logica"
+            "en": "Basic Set value",
+            "nl": "Basic Set-waarde"
           },
           "hint": {
-            "en": "Multisensor can reverse its value of BASIC SET when the alarm is triggered.",
-            "nl": "Multisensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+            "en": "Parameter 15. The value sent to association group 2.",
+            "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
           }
         },
         {
@@ -1022,12 +1024,12 @@
             "max": 50
           },
           "label": {
-            "en": "LOW Battery level",
-            "nl": "Waarschuwingsniveau batterij"
+            "en": "Low battery level (%)",
+            "nl": "Niveau lege batterij (%)"
           },
           "hint": {
-            "en": "Define a battery level as the “low battery”.",
-            "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt."
+            "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+            "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
           }
         },
         {
@@ -1043,11 +1045,12 @@
             "max": 2678400
           },
           "label": {
-            "en": " Batterij rapportage interval (s)"
+            "en": "Battery level report interval (s)",
+            "nl": "Rapportage-interval batterijstatus (s)"
           },
           "hint": {
-            "en": "The interval of sending battery report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the battery level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-            "nl": "Het interval waarop batterij reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer het batterijniveau ongewijzigd is.\nStandaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+            "en": "Parameter 171. Sends the battery level at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 171. Stuurt de batterijstatus met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit"
           }
         },
         {
@@ -1064,11 +1067,11 @@
           },
           "label": {
             "en": "Temperature report interval (s)",
-            "nl": "Temperature rapportage interval (s)"
+            "nl": "Rapportage-interval temperatuur (s)"
           },
           "hint": {
-            "en": "The interval of sending temperature report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the temperature level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-            "nl": "Het interval waarop temperatuur reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de temperatuur ongewijzigd is.\nStandaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+            "en": "Parameter 172. Sends the temperature at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 172. Stuurt de temperatuur met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit"
           }
         },
         {
@@ -1085,11 +1088,11 @@
           },
           "label": {
             "en": "Humidity report interval (s)",
-            "nl": "Luchtvochtigheids rapportage interval (s)"
+            "nl": "Rapportage-interval luchtvochtigheid (s)"
           },
           "hint": {
-            "en": "The interval of sending Humidity report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the humidity level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-            "nl": "Het interval waarop luchtvochtigheid reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de luchtvochtigheid ongewijzigd is.\nStandaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+            "en": "Parameter 173. Sends the humidity at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 173. Stuurt de luchtvochtigheid met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit"
           }
         },
         {
@@ -1106,11 +1109,11 @@
           },
           "label": {
             "en": "Luminance report interval (s)",
-            "nl": "Lichtsterkte rapportage interval (s)"
+            "nl": "Rapportage-interval lichtsterkte (s)"
           },
           "hint": {
-            "en": "The interval of sending luminance report to association device (Group Lifeline). The reports are sent even if there are no changes in the luminance level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-            "nl": "Het interval waarop luchtvochtigheid reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de luchtvochtigheid ongewijzigd is.\n Standaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+            "en": "Parameter 174. Sends the luminance at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 174. Stuurt de lichtsterkte met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit"
           }
         },
         {
@@ -1127,11 +1130,11 @@
           },
           "label": {
             "en": "Battery report threshold (%)",
-            "nl": "Battery report drempelwaarde (%)"
+            "nl": "Rapportagedrempel batterij (%)"
           },
           "hint": {
-            "en": "Change in battery level resulting in battery report being sent to the main controller.\nDefault: 10 %, Range: 0  = disabled, 1 - 100 %",
-            "nl": "Verandering van batterijniveau dat resulteert in een batterij rapportage naar de hoofd controller.\nStandaard: 10 %, Bereik: 0  = uitgeschakeld, 1 - 100 %"
+            "en": "Parameter 181. Change in battery level that sends a report.\nDefault: 10 %, range: 1 – 100 %, 0 = off",
+            "nl": "Parameter 181. Verandering van het batterijniveau waarbij een rapport wordt gestuurd.\nStandaard: 10 %, bereik: 1 – 100 %, 0 = uit"
           }
         },
         {
@@ -1148,12 +1151,12 @@
             "max": 255
           },
           "label": {
-            "en": "Temperature report threshold (°C)",
-            "nl": "Temperatuur rapportage drempelwaarde (°C)"
+            "en": "Temperature report threshold (× 0.1 °C)",
+            "nl": "Rapportagedrempel temperatuur (× 0,1 °C)"
           },
           "hint": {
-            "en": "Change in temperature level resulting in battery report being sent to the main controller.\nDefault: 20 (2,0 °C), Range: 0  = disabled, 1 - 255 (0.1 - 25,5 °C)",
-            "nl": "Verandering van temperatuur dat resulteert in een rapportage naar de hoofd controller.\nStandaard: 20 (2,0 °C), Bereik: 0  = uitgeschakeld, 1 - 255 (0.1 - 25,5 °C)"
+            "en": "Parameter 182. Change in temperature that sends a report, in steps of 0.1 °C.\nDefault: 20 (2.0 °C), range: 1 – 255 (0.1 – 25.5 °C), 0 = off",
+            "nl": "Parameter 182. Verandering van de temperatuur waarbij een rapport wordt gestuurd, in stappen van 0,1 °C.\nStandaard: 20 (2,0 °C), bereik: 1 – 255 (0,1 – 25,5 °C), 0 = uit"
           }
         },
         {
@@ -1171,11 +1174,11 @@
           },
           "label": {
             "en": "Humidity report threshold (%)",
-            "nl": "Luchtvochtigheids rapportage drempelwaarde (%)"
+            "nl": "Rapportagedrempel luchtvochtigheid (%)"
           },
           "hint": {
-            "en": "The parameter determines the change in humidity level resulting in humidity report being sent to the main controller.\nDefault: 5 %, Range: 0 = disabled, 1 - 255 %",
-            "nl": "Verandering van luchtvochtigheid dat resulteert in een rapportage naar de hoofd controller.\nStandaard: 5 %, Bereik: 0  = uitgeschakeld, 1 - 255 %"
+            "en": "Parameter 183. Change in humidity that sends a report.\nDefault: 5 %, range: 1 – 255 %, 0 = off",
+            "nl": "Parameter 183. Verandering van de luchtvochtigheid waarbij een rapport wordt gestuurd.\nStandaard: 5 %, bereik: 1 – 255 %, 0 = uit"
           }
         },
         {
@@ -1192,12 +1195,12 @@
             "max": 65535
           },
           "label": {
-            "en": "Illumination report threshold (LUX)",
-            "nl": "Lichtsterkte rapportage drempelwaarde (LUX)"
+            "en": "Luminance report threshold (lux)",
+            "nl": "Rapportagedrempel lichtsterkte (lux)"
           },
           "hint": {
-            "en": "The parameter determines the change in luminance level resulting in luminance report being sent to the main controller.\nDefault: 200 Lux, Range: 0 = disabled, 1 - 65535 Lux",
-            "nl": "Verandering van lichtsterkte dat resulteert in een rapportage naar de hoofd controller.\nStandaard: 200 Lux, Bereik: 0  = uitgeschakeld, 1 - 65535 Lux"
+            "en": "Parameter 184. Change in luminance that sends a report.\nDefault: 200 lux, range: 1 – 65535 lux, 0 = off",
+            "nl": "Parameter 184. Verandering van de lichtsterkte waarbij een rapport wordt gestuurd.\nStandaard: 200 lux, bereik: 1 – 65535 lux, 0 = uit"
           }
         }
       ]
@@ -1248,14 +1251,14 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor will send Notification Report to the associated nodes when the PIR is triggered.\r\n3. Battery Report.\r\nMotion sensor will send Battery Report when the battery level is low and the battery report’s value is 0xFF.\r\n4. Device Reset Locally Notification.\r\n",
-              "nl": "1. Z-wave lifeline.\n\n2. Notification Report.\r\nSensor stuurt het Notification report naar de gekoppelde nodes wanneer de PIR geactiveerd wordt.\r\n3. Battery Report.\r\nMotion sensor stuurt het Battery Report wanneer het battery niveau te laag is.\r\n4. Device Reset Locally Notification.\r\n"
+              "en": "Lifeline: motion, tamper and battery reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: bewegings-, sabotage- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           },
           "2": {
             "hint": {
-              "en": "1. Basic Set\r\nMotion sensor will send Basic Set to associated nodes when the PIR is triggered.",
-              "nl": "1. Basic Set\r\nMotion sensor stuurt Basic Set commando naar de gekoppelde nodes wanneer de PIR geactiveerd is."
+              "en": "Basic Set when motion is detected or ends (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als beweging begint of eindigt (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           }
         },
@@ -1303,11 +1306,12 @@
             "max": 8
           },
           "label": {
-            "en": "Motion sensor sensitivity.",
-            "nl": "Motion sensor gevoeligheid."
+            "en": "Motion sensitivity",
+            "nl": "Gevoeligheid bewegingssensor"
           },
           "hint": {
-            "en": "Hoe hoger de waarde is, hoe gevoeliger de PIR sensor reageert.\nStandaard: 8\nBereik: 0 (uitgeschakeld), 1 - 8"
+            "en": "Parameter 12. The higher the value, the more sensitive the motion sensor.\nDefault: 8, range: 0 (off) – 8",
+            "nl": "Parameter 12. Hoe hoger de waarde, hoe gevoeliger de bewegingssensor.\nStandaard: 8, bereik: 0 (uit) – 8"
           },
           "_size": 1
         },
@@ -1320,8 +1324,8 @@
           },
           "type": "number",
           "label": {
-            "en": "Motion alarm cancellation delay (seconds)",
-            "nl": "Bewegingsalarm annuleringsperiode vertraging (seconden)"
+            "en": "Motion alarm off delay (s)",
+            "nl": "Vertraging bewegingsalarm uit (s)"
           },
           "value": 0,
           "attr": {
@@ -1329,8 +1333,8 @@
             "max": 65535
           },
           "hint": {
-            "en": "The Motion alarm will be cancelled in Homey and the associated devices after 3 seconds. The alarm cancellation can be delayed by this parameter. \nAny motion detected during the cancellation delay time countdown will result in the countdown being restarted. \nRange: 0 - 65535 \ndefault value: 0",
-            "nl": "Het bewegingsalarm wordt in Homey en de gekoppelde apparaten geannuleerd na 3 secondsn. Het annuleren kan worden vertraagd door deze parameter. \nIedere beweging die tijdens deze tijd gedetecteerd wordt, reset the timer. \nBereik: 0 - 65535, standaard value: 0."
+            "en": "Parameter 18. The motion alarm turns off 3 seconds after the last motion; this adds a delay. New motion restarts the countdown.\nDefault: 0 s, range: 0 – 65535 s",
+            "nl": "Parameter 18. Het bewegingsalarm gaat 3 seconden na de laatste beweging uit; dit voegt een vertraging toe. Nieuwe beweging start het aftellen opnieuw.\nStandaard: 0 s, bereik: 0 – 65535 s"
           }
         },
         {
@@ -1342,12 +1346,12 @@
           "type": "checkbox",
           "value": true,
           "label": {
-            "en": "Enable BASIC_SET command",
-            "nl": "BASIC SET command inschakelen"
+            "en": "Basic Set to group 2",
+            "nl": "Basic Set naar groep 2"
           },
           "hint": {
-            "en": "Motion sensor can send BASIC ON/OFF COMMAND CLASS to nodes associated with group 2.",
-            "nl": "Motion sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+            "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when motion is detected or ends.\nDefault: on",
+            "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als beweging begint of eindigt.\nStandaard: aan"
           }
         },
         {
@@ -1362,25 +1366,25 @@
             {
               "id": "0",
               "label": {
-                "en": "ON when motion alarm triggered, OFF when canceled (default)",
-                "nl": "AAN bij bewegingsdetectie, UIT bij annulering (standaard)"
+                "en": "On (255) at motion, off (0) when it ends (default)",
+                "nl": "Aan (255) bij beweging, uit (0) als die eindigt (standaard)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "OFF when motion alarm triggered, ON when canceled (default)",
-                "nl": "UIT bij bewegingsdetectie, AAN bij annulering (standaard)"
+                "en": "Off (0) at motion, on (255) when it ends",
+                "nl": "Uit (0) bij beweging, aan (255) als die eindigt"
               }
             }
           ],
           "label": {
-            "en": "Reverse BASIC SET command",
-            "nl": "BASIC SET command logica"
+            "en": "Basic Set value",
+            "nl": "Basic Set-waarde"
           },
           "hint": {
-            "en": "Motion sensor can reverse its value of BASIC SET when the alarm is triggered.",
-            "nl": "Motion sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+            "en": "Parameter 15. The value sent to association group 2.",
+            "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
           }
         },
         {
@@ -1392,12 +1396,12 @@
           "type": "checkbox",
           "value": true,
           "label": {
-            "en": "Enable Tamper alarm",
-            "nl": "Trillingsalarm inschakelen"
+            "en": "Shock alarm",
+            "nl": "Schokalarm"
           },
           "hint": {
-            "en": "Motion sensor can send a tamper alarm when a vibration / shock is detected.",
-            "nl": "Motion sensor kan een trillingsalarm versturen wanneer een trilling / schok gedetecteerd wordt."
+            "en": "Parameter 17. Turns on the tamper alarm when the sensor is moved or hit.",
+            "nl": "Parameter 17. Zet het sabotagealarm aan als de sensor wordt verplaatst of geraakt."
           }
         },
         {
@@ -1413,12 +1417,12 @@
             "max": 50
           },
           "label": {
-            "en": "LOW Battery level",
-            "nl": "Waarschuwingsniveau batterij"
+            "en": "Low battery level (%)",
+            "nl": "Niveau lege batterij (%)"
           },
           "hint": {
-            "en": "Define a battery level as the “low battery”.",
-            "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt."
+            "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+            "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
           }
         }
       ]
@@ -1467,8 +1471,8 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "RGB Bulb will send it's state to these associated node(s). (Z-wave lifeline)",
-              "nl": "RGB Lamp verstuurt zijn status naar deze gekoppelde node(s). (Z-wave lifeline)"
+              "en": "Lifeline: state reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: statusrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           }
         }
@@ -1512,20 +1516,20 @@
             "size": 1
           },
           "label": {
-            "en": "State after power failure",
-            "nl": "Status na stroom herstel"
+            "en": "State after a power failure",
+            "nl": "Toestand na stroomuitval"
           },
           "hint": {
-            "en": "Define the state the RGB bulb will be in after power has resumed.",
-            "nl": "Bepaal de staat van de RGB lamp bij het herstellen van de spanning."
+            "en": "Parameter 21. State of the bulb when the power returns.",
+            "nl": "Parameter 21. Toestand van de lamp als de stroom terugkomt."
           },
           "value": "0",
           "values": [
             {
               "id": "0",
               "label": {
-                "en": "Previous state",
-                "nl": "Laatste status"
+                "en": "Previous state (default)",
+                "nl": "Vorige toestand (standaard)"
               }
             },
             {
@@ -1552,34 +1556,34 @@
             "size": 1
           },
           "label": {
-            "en": "Report own state",
-            "nl": "Verzend eigen status"
+            "en": "Report state changes",
+            "nl": "Statuswijzigingen melden"
           },
           "hint": {
-            "en": "Define when the RGB bulb will send it's own state to Homey.",
-            "nl": "Bepaal wanneer de RGB lamp zijn status verstuurd naar Homey."
+            "en": "Parameter 24. When the bulb reports its state to Homey.",
+            "nl": "Parameter 24. Wanneer de lamp zijn toestand aan Homey meldt."
           },
           "value": "1",
           "values": [
             {
               "id": "0",
               "label": {
-                "en": "Don't send",
-                "nl": "Niet verzenden"
+                "en": "Never",
+                "nl": "Nooit"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "Always send on change",
-                "nl": "Altijd verzenden bij veranderen"
+                "en": "On every change (default)",
+                "nl": "Bij elke wijziging (standaard)"
               }
             },
             {
               "id": "2",
               "label": {
-                "en": "Only send when not changed by Z-Wave command(s)",
-                "nl": "Alleen verzenden wanneer veranderd met niet Z-Wave commando(s)"
+                "en": "Only when not changed by Z-Wave (wall switch)",
+                "nl": "Alleen als niet via Z-Wave gewijzigd (wandschakelaar)"
               }
             }
           ]
@@ -1630,20 +1634,20 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "Scene Controller sends the central scene notification command and battery report command to the associated nodes.",
-              "nl": "Scene Controller stuurt decentral scene notification command en battery reportage naar de gekoppelde nodes."
+              "en": "Lifeline: scene and battery reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: scène- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           },
           "2": {
             "hint": {
-              "en": "Scene Controller will send Basic Set command to the associated nodes.",
-              "nl": "Scene Controller stuurt Basic Set commando naar de gekoppelde nodes."
+              "en": "Basic Set when the button is pressed. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als de knop wordt ingedrukt. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "3": {
             "hint": {
-              "en": "Scene Controller will send switch multilevel set, the multilevel start level change and multilevel stop level change command to the associated nodes.",
-              "nl": "Scene Controller stuurt switch multilevel set, de multilevel start level change en de multilevel stop level change command naar de gekoppelde nodes."
+              "en": "Dim commands: set when pressed, start level change when held, stop when released. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Dimcommando's: instellen bij indrukken, dimmen starten bij vasthouden, stoppen bij loslaten. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           }
         }
@@ -1727,56 +1731,56 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "Scene Controller sends the central scene notification command and battery report command to the associated nodes.",
-              "nl": "Scene Controller stuurt decentral scene notification command en battery reportage naar de gekoppelde nodes."
+              "en": "Lifeline: scene and battery reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: scène- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           },
           "2": {
             "hint": {
-              "en": "Scene Controller will send 'Basic Set' command to the associated nodes when button 1 is pressed.",
-              "nl": "Scene Controller stuurt 'Basic Set' commando naar de gekoppelde nodes wanneer knop 1 ingedrukt is."
+              "en": "Basic Set when button 1 is pressed. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als knop 1 wordt ingedrukt. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "3": {
             "hint": {
-              "en": "Scene Controller will send 'switch multilevel set', the 'multilevel start level change' and 'multilevel stop level change' command to the associated nodes if button 1 is pressed, hold and released, respectively.",
-              "nl": "Scene Controller stuurt 'switch multilevel set', the 'multilevel start level change' en 'multilevel stop level change' commando naar de gekoppelde nodes wanneer knop 1 respectivelijk ingedrukt is, vastgehouden wordt en losgelaten wordt."
+              "en": "Dim commands from button 1: set when pressed, start level change when held, stop when released. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Dimcommando's van knop 1: instellen bij indrukken, dimmen starten bij vasthouden, stoppen bij loslaten. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "4": {
             "hint": {
-              "en": "Scene Controller will send 'Basic Set' command to the associated nodes when button 2 is pressed.",
-              "nl": "Scene Controller stuurt 'Basic Set' commando naar de gekoppelde nodes wanneer knop 2 ingedrukt is."
+              "en": "Basic Set when button 2 is pressed. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als knop 2 wordt ingedrukt. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "5": {
             "hint": {
-              "en": "Scene Controller will send 'switch multilevel set', the 'multilevel start level change' and 'multilevel stop level change' command to the associated nodes if button 2 is pressed, hold and released, respectively.",
-              "nl": "Scene Controller stuurt 'switch multilevel set', the 'multilevel start level change' en 'multilevel stop level change' commando naar de gekoppelde nodes wanneer knop 2 respectivelijk ingedrukt is, vastgehouden wordt en losgelaten wordt."
+              "en": "Dim commands from button 2: set when pressed, start level change when held, stop when released. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Dimcommando's van knop 2: instellen bij indrukken, dimmen starten bij vasthouden, stoppen bij loslaten. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "6": {
             "hint": {
-              "en": "Scene Controller will send 'Basic Set' command to the associated nodes when button 3 is pressed.",
-              "nl": "Scene Controller stuurt 'Basic Set' commando naar de gekoppelde nodes wanneer knop 3 ingedrukt is."
+              "en": "Basic Set when button 3 is pressed. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als knop 3 wordt ingedrukt. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "7": {
             "hint": {
-              "en": "Scene Controller will send 'switch multilevel set', the 'multilevel start level change' and 'multilevel stop level change' command to the associated nodes if button 3 is pressed, hold and released, respectively.",
-              "nl": "Scene Controller stuurt 'switch multilevel set', the 'multilevel start level change' en 'multilevel stop level change' commando naar de gekoppelde nodes wanneer knop 3 respectivelijk ingedrukt is, vastgehouden wordt en losgelaten wordt."
+              "en": "Dim commands from button 3: set when pressed, start level change when held, stop when released. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Dimcommando's van knop 3: instellen bij indrukken, dimmen starten bij vasthouden, stoppen bij loslaten. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "8": {
             "hint": {
-              "en": "Scene Controller will send 'Basic Set' command to the associated nodes when button 4 is pressed.",
-              "nl": "Scene Controller stuurt 'Basic Set' commando naar de gekoppelde nodes wanneer knop 4 ingedrukt is."
+              "en": "Basic Set when button 4 is pressed. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Basic Set als knop 4 wordt ingedrukt. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           },
           "9": {
             "hint": {
-              "en": "Scene Controller will send 'switch multilevel set', the 'multilevel start level change' and 'multilevel stop level change' command to the associated nodes if button 3 is pressed, hold and released, respectively.",
-              "nl": "Scene Controller stuurt 'switch multilevel set', the 'multilevel start level change' en 'multilevel stop level change' commando naar de gekoppelde nodes wanneer knop 3 respectivelijk ingedrukt is, vastgehouden wordt en losgelaten wordt."
+              "en": "Dim commands from button 4: set when pressed, start level change when held, stop when released. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+              "nl": "Dimcommando's van knop 4: instellen bij indrukken, dimmen starten bij vasthouden, stoppen bij loslaten. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
             }
           }
         }
@@ -1860,7 +1864,8 @@
         "associationGroupsOptions": {
           "1": {
             "hint": {
-              "en": "Z-Wave Plus Lifeline"
+              "en": "Lifeline: switch state and meter reports to Homey. Keep Homey (node 1) in this group.",
+              "nl": "Lifeline: schakel- en meterrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
             }
           }
         }
@@ -1888,12 +1893,12 @@
           "type": "checkbox",
           "value": true,
           "label": {
-            "en": "Overcurrent protection",
-            "nl": "Overspannings beveiliging"
+            "en": "Overload protection",
+            "nl": "Overbelastingsbeveiliging"
           },
           "hint": {
-            "en": "Smart Plug keep detecting the load power, once the AC current exceeds 16.5A for more than 5s, smart plug's relay will turn off.",
-            "nl": "Smart Plug houdt actief de belasting in de gaten, wanneer de belasting 16.5A overschrijd wordt de smart plug preventief uitgeschakeld."
+            "en": "Parameter 20. Switches the relay off when the current exceeds 16.5 A for more than 5 seconds.\nDefault: on",
+            "nl": "Parameter 20. Schakelt het relais uit als de stroom langer dan 5 seconden boven 16,5 A komt.\nStandaard: aan"
           }
         },
         {
@@ -1905,33 +1910,33 @@
           "type": "dropdown",
           "value": "0",
           "label": {
-            "en": "State after power loss",
-            "nl": "Toestand na spanningsuitval"
+            "en": "State after a power failure",
+            "nl": "Toestand na stroomuitval"
           },
           "hint": {
-            "en": "Define how the Plug reacts after the power supply is back on.",
-            "nl": "Bepaal hoe de Plug reageert na een spanningsuitval."
+            "en": "Parameter 21. State of the plug when the power returns.",
+            "nl": "Parameter 21. Toestand van de stekker als de stroom terugkomt."
           },
           "values": [
             {
               "id": "0",
               "label": {
-                "en": "Restores state after a power failure (default)",
-                "nl": "Herstelt toestand na spanningsuitval (default)"
+                "en": "Previous state (default)",
+                "nl": "Vorige toestand (standaard)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "ON after a power failure",
-                "nl": "AAN na spanningsuitval"
+                "en": "On",
+                "nl": "Aan"
               }
             },
             {
               "id": "2",
               "label": {
-                "en": "OFF after a power failure",
-                "nl": "UIT na spanningsuitval"
+                "en": "Off",
+                "nl": "Uit"
               }
             }
           ]
@@ -1945,32 +1950,33 @@
           "type": "dropdown",
           "value": "1",
           "label": {
-            "en": "Notification when Load status change",
-            "nl": "Notificatie bij wijziging belasting"
+            "en": "Report state changes",
+            "nl": "Statuswijzigingen melden"
           },
           "hint": {
-            "en": "Smart Plug sends notifications to association device (Group Lifeline) when state of smart plug’s load change.",
-            "nl": "Smart Plug stuurt notifications naar de gekoppelde nodes (Group Lifeline) wanner de belastingstoestand veranderd."
+            "en": "Parameter 24. When the plug reports its on / off state to Homey.",
+            "nl": "Parameter 24. Wanneer de stekker zijn aan/uit-toestand aan Homey meldt."
           },
           "values": [
             {
               "id": "0",
               "label": {
-                "en": "Disabled (default)",
-                "nl": "Uitgeschakeld (standaard)"
+                "en": "Never",
+                "nl": "Nooit"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "Send BASIC report",
-                "nl": "Stuur BASIC reportage"
+                "en": "On every change (default)",
+                "nl": "Bij elke wijziging (standaard)"
               }
             },
             {
               "id": "2",
               "label": {
-                "en": "Stuur BASIC report alleen wanneer de toestand handmatig is aangepast (knop ingedrukt ipv Z-wave commando)"
+                "en": "Only when switched with the button, not by Z-Wave",
+                "nl": "Alleen bij schakelen met de knop, niet via Z-Wave"
               }
             }
           ]
@@ -1984,26 +1990,26 @@
           "type": "dropdown",
           "value": "0",
           "label": {
-            "en": "RGB indicator modes",
-            "nl": "RGB indicator modus"
+            "en": "LED indicator",
+            "nl": "LED-indicator"
           },
           "hint": {
-            "en": "RGB LED indicator will indicate the situation of load.",
-            "nl": "RGB LED indicator geeft belastingstoestand aan."
+            "en": "Parameter 27. How the LED shows the state of the load.",
+            "nl": "Parameter 27. Hoe de LED de toestand van de belasting toont."
           },
           "values": [
             {
               "id": "0",
               "label": {
-                "en": "Smart plug will work in indicator mode (default)",
-                "nl": "Smart plug werkt indicator modus (default)"
+                "en": "Always (default)",
+                "nl": "Altijd (standaard)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "Smart plug will work in indicator mode for 5 seconds after a load change",
-                "nl": "Smart plug werkt in indicator mode voor 5 seconds na een wijziging van de belasting"
+                "en": "For 5 seconds after a change",
+                "nl": "5 seconden na een wijziging"
               }
             }
           ]
@@ -2023,11 +2029,11 @@
           },
           "label": {
             "en": "Power report threshold (W)",
-            "nl": "Vermogen rapportage drempelwaarde (W)"
+            "nl": "Rapportagedrempel vermogen (W)"
           },
           "hint": {
-            "en": "Change value of load power exceeds the setting threshold, the smart plug will send meter report to associated device (Group Lifeline).\nDefault: 50, Range: 5 - 65535, 0 = disabled (W)",
-            "nl": "Minimale Veranderingvan vermogen overschrijd de ingestelde drempelwaarde, de smart plug stuurt een meter raport naar de gekoppelde nodes (Group Lifeline).\nStandaard: 50, Bereik: 5 - 65535, 0 = uitgeschakeld (W)"
+            "en": "Parameter 151. Change in power that sends a report.\nDefault: 50 W, range: 1 – 65535 W, 0 = off",
+            "nl": "Parameter 151. Verandering van het vermogen waarbij een rapport wordt gestuurd.\nStandaard: 50 W, bereik: 1 – 65535 W, 0 = uit"
           }
         },
         {
@@ -2044,11 +2050,11 @@
           },
           "label": {
             "en": "Power report threshold (%)",
-            "nl": "Vermogen rapportage drempelwaarde (%)"
+            "nl": "Rapportagedrempel vermogen (%)"
           },
           "hint": {
-            "en": "Change value of load power exceeds the setting threshold, the smart plug will send meter report to associated device (Group Lifeline).\nDefault: 10, Range: 5 - 100, 0 = disabled (%)",
-            "nl": "Minimale Veranderingvan vermogen overschrijd de ingestelde drempelwaarde, de smart plug stuurt een meter raport naar de gekoppelde nodes (Group Lifeline).\nStandaard: 10, Bereik: 5 - 100, 0 = uitgeschakeld (%)"
+            "en": "Parameter 152. Relative change in power that sends a report.\nDefault: 10 %, range: 1 – 100 %, 0 = off",
+            "nl": "Parameter 152. Relatieve verandering van het vermogen waarbij een rapport wordt gestuurd.\nStandaard: 10 %, bereik: 1 – 100 %, 0 = uit"
           }
         },
         {
@@ -2065,11 +2071,11 @@
           },
           "label": {
             "en": "Power report interval (s)",
-            "nl": "Vermogen rapportage interval (s)"
+            "nl": "Rapportage-interval vermogen (s)"
           },
           "hint": {
-            "en": "The interval of sending meter report(in term of wattage) to associated device (Group Lifeline). \nDefault: 30, Range: 5 - 2678400, 0 = disabled (s)",
-            "nl": "Het interval voor het versturen van meter report (in termen van wattage) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 30, Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+            "en": "Parameter 171. Sends the power at this interval, also when it did not change.\nDefault: 30 s, range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 171. Stuurt de vermogen met dit interval, ook als die niet is veranderd.\nStandaard: 30 s, bereik: 5 – 2678400 s, 0 = uit"
           }
         },
         {
@@ -2085,12 +2091,12 @@
             "max": 2678400
           },
           "label": {
-            "en": "Meter report interval (s)",
-            "nl": "Meter rapportage interval (s)"
+            "en": "Energy (kWh) report interval (s)",
+            "nl": "Rapportage-interval energie (kWh) (s)"
           },
           "hint": {
-            "en": "The interval of sending meter report(in term of kWh) to associated device (Group Lifeline).\nDefault: 300, Range: 5 - 2678400, 0 = disabled (s)",
-            "nl": "Het interval voor het versturen van meter report (in termen van kWh) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 300, Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+            "en": "Parameter 172. Sends the energy (kWh) at this interval, also when it did not change.\nDefault: 300 s, range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 172. Stuurt de energie (kWh) met dit interval, ook als die niet is veranderd.\nStandaard: 300 s, bereik: 5 – 2678400 s, 0 = uit"
           }
         },
         {
@@ -2106,12 +2112,12 @@
             "max": 2678400
           },
           "label": {
-            "en": "Voltage report interval (s).",
-            "nl": "Voltage rapportage interval (s)"
+            "en": "Voltage report interval (s)",
+            "nl": "Rapportage-interval spanning (s)"
           },
           "hint": {
-            "en": "The interval of sending meter report(in term of voltage) to associated device (Group Lifeline).\nDefault: 0 (disabled), Range: 5 - 2678400, 0 = disabled (s)",
-            "nl": "Het interval voor het versturen van meter report (in termen van voltage) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 0 (uitgeschakeld), Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+            "en": "Parameter 173. Sends the voltage at this interval, also when it did not change.\nDefault: 0 (off), range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 173. Stuurt de spanning met dit interval, ook als die niet is veranderd.\nStandaard: 0 (off), bereik: 5 – 2678400 s, 0 = uit"
           }
         },
         {
@@ -2127,12 +2133,12 @@
             "max": 2678400
           },
           "label": {
-            "en": "Current report interval (s).",
-            "nl": "Stroom rapportage interval (s)"
+            "en": "Current report interval (s)",
+            "nl": "Rapportage-interval stroom (s)"
           },
           "hint": {
-            "en": "The interval of sending meter report(in term of current) to associated device (Group Lifeline).\nDefault: 0 (disabled), Range: 5 - 2678400, 0 = disabled (s)",
-            "nl": "Het interval voor het versturen van meter report (in termen van stroom) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 0 (uitgeschakeld), Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+            "en": "Parameter 174. Sends the current at this interval, also when it did not change.\nDefault: 0 (off), range: 5 – 2678400 s, 0 = off",
+            "nl": "Parameter 174. Stuurt de stroom met dit interval, ook als die niet is veranderd.\nStandaard: 0 (off), bereik: 5 – 2678400 s, 0 = uit"
           }
         }
       ]

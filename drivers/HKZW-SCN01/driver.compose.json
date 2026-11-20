@@ -38,20 +38,20 @@
     "associationGroupsOptions": {
       "1": {
         "hint": {
-          "en": "Scene Controller sends the central scene notification command and battery report command to the associated nodes.",
-          "nl": "Scene Controller stuurt decentral scene notification command en battery reportage naar de gekoppelde nodes."
+          "en": "Lifeline: scene and battery reports to Homey. Keep Homey (node 1) in this group.",
+          "nl": "Lifeline: scène- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
         }
       },
       "2": {
         "hint": {
-          "en": "Scene Controller will send Basic Set command to the associated nodes.",
-          "nl": "Scene Controller stuurt Basic Set commando naar de gekoppelde nodes."
+          "en": "Basic Set when the button is pressed. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+          "nl": "Basic Set als de knop wordt ingedrukt. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
         }
       },
       "3": {
         "hint": {
-          "en": "Scene Controller will send switch multilevel set, the multilevel start level change and multilevel stop level change command to the associated nodes.",
-          "nl": "Scene Controller stuurt switch multilevel set, de multilevel start level change en de multilevel stop level change command naar de gekoppelde nodes."
+          "en": "Dim commands: set when pressed, start level change when held, stop when released. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+          "nl": "Dimcommando's: instellen bij indrukken, dimmen starten bij vasthouden, stoppen bij loslaten. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
         }
       }
     }

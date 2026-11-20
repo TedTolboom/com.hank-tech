@@ -8,12 +8,12 @@
     "type": "checkbox",
     "value": false,
     "label": {
-      "en": "Enable BASIC_SET command",
-      "nl": "BASIC SET command inschakelen"
+      "en": "Basic Set to group 2",
+      "nl": "Basic Set naar groep 2"
     },
     "hint": {
-      "en": "Flood Sensor can send BASIC ON/OFF COMMAND CLASS to nodes associated with group 2.",
-      "nl": "Flood Sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+      "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when flooding is detected or ends.\nDefault: off",
+      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als een overstroming begint of eindigt.\nStandaard: uit"
     }
   },
   {
@@ -28,25 +28,25 @@
       {
         "id": "0",
         "label": {
-          "en": "ON when motion alarm triggered, OFF when canceled (default)",
-          "nl": "AAN bij bewegingsdetectie, UIT bij annulering (standaard)"
+          "en": "On (255) at flooding, off (0) when it ends (default)",
+          "nl": "Aan (255) bij overstroming, uit (0) als die eindigt (standaard)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "OFF when motion alarm triggered, ON when canceled (default)",
-          "nl": "UIT bij bewegingsdetectie, AAN bij annulering (standaard)"
+          "en": "Off (0) at flooding, on (255) when it ends",
+          "nl": "Uit (0) bij overstroming, aan (255) als die eindigt"
         }
       }
     ],
     "label": {
-      "en": "Reverse BASIC SET command",
-      "nl": "BASIC SET command logica"
+      "en": "Basic Set value",
+      "nl": "Basic Set-waarde"
     },
     "hint": {
-      "en": "Flood Sensor can reverse its value of BASIC SET when the alarm is triggered.",
-      "nl": "Flood Sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+      "en": "Parameter 15. The value sent to association group 2.",
+      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
     }
   },
   {
@@ -75,12 +75,12 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Enable Tamper alarm",
-      "nl": "Trillingsalarm inschakelen"
+      "en": "Shock alarm",
+      "nl": "Schokalarm"
     },
     "hint": {
-      "en": "Motion sensor can send a tamper alarm when a vibration / shock is detected.",
-      "nl": "Motion sensor kan een trillingsalarm versturen wanneer een trilling / schok gedetecteerd wordt."
+      "en": "Parameter 18. Turns on the tamper alarm when the sensor is moved or hit.",
+      "nl": "Parameter 18. Zet het sabotagealarm aan als de sensor wordt verplaatst of geraakt."
     }
   },
   {
@@ -181,12 +181,12 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Enable LED on alarm",
-      "nl": "LED inschakelen bij alarm"
+      "en": "Blink the LED on an alarm",
+      "nl": "LED knippert bij alarm"
     },
     "hint": {
-      "en": "Enable the LED when an alarm is activated.",
-      "nl": "Schakel de LED in wanneer een alarm geactiveerd is."
+      "en": "Parameter 24. The LED blinks while an alarm is active.\nDefault: on",
+      "nl": "Parameter 24. De LED knippert zolang een alarm actief is.\nStandaard: aan"
     }
   },
   {
@@ -202,12 +202,12 @@
       "max": 50
     },
     "label": {
-      "en": "LOW Battery level",
-      "nl": "Waarschuwingsniveau batterij"
+      "en": "Low battery level (%)",
+      "nl": "Niveau lege batterij (%)"
     },
     "hint": {
-      "en": "Define a battery level as the “low battery”.",
-      "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt."
+      "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
     }
   }
 ]

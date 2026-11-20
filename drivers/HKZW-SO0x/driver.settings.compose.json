@@ -8,12 +8,12 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Overcurrent protection",
-      "nl": "Overspannings beveiliging"
+      "en": "Overload protection",
+      "nl": "Overbelastingsbeveiliging"
     },
     "hint": {
-      "en": "Smart Plug keep detecting the load power, once the AC current exceeds 16.5A for more than 5s, smart plug's relay will turn off.",
-      "nl": "Smart Plug houdt actief de belasting in de gaten, wanneer de belasting 16.5A overschrijd wordt de smart plug preventief uitgeschakeld."
+      "en": "Parameter 20. Switches the relay off when the current exceeds 16.5 A for more than 5 seconds.\nDefault: on",
+      "nl": "Parameter 20. Schakelt het relais uit als de stroom langer dan 5 seconden boven 16,5 A komt.\nStandaard: aan"
     }
   },
   {
@@ -25,33 +25,33 @@
     "type": "dropdown",
     "value": "0",
     "label": {
-      "en": "State after power loss",
-      "nl": "Toestand na spanningsuitval"
+      "en": "State after a power failure",
+      "nl": "Toestand na stroomuitval"
     },
     "hint": {
-      "en": "Define how the Plug reacts after the power supply is back on.",
-      "nl": "Bepaal hoe de Plug reageert na een spanningsuitval."
+      "en": "Parameter 21. State of the plug when the power returns.",
+      "nl": "Parameter 21. Toestand van de stekker als de stroom terugkomt."
     },
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Restores state after a power failure (default)",
-          "nl": "Herstelt toestand na spanningsuitval (default)"
+          "en": "Previous state (default)",
+          "nl": "Vorige toestand (standaard)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "ON after a power failure",
-          "nl": "AAN na spanningsuitval"
+          "en": "On",
+          "nl": "Aan"
         }
       },
       {
         "id": "2",
         "label": {
-          "en": "OFF after a power failure",
-          "nl": "UIT na spanningsuitval"
+          "en": "Off",
+          "nl": "Uit"
         }
       }
     ]
@@ -65,32 +65,33 @@
     "type": "dropdown",
     "value": "1",
     "label": {
-      "en": "Notification when Load status change",
-      "nl": "Notificatie bij wijziging belasting"
+      "en": "Report state changes",
+      "nl": "Statuswijzigingen melden"
     },
     "hint": {
-      "en": "Smart Plug sends notifications to association device (Group Lifeline) when state of smart plug’s load change.",
-      "nl": "Smart Plug stuurt notifications naar de gekoppelde nodes (Group Lifeline) wanner de belastingstoestand veranderd."
+      "en": "Parameter 24. When the plug reports its on / off state to Homey.",
+      "nl": "Parameter 24. Wanneer de stekker zijn aan/uit-toestand aan Homey meldt."
     },
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Disabled (default)",
-          "nl": "Uitgeschakeld (standaard)"
+          "en": "Never",
+          "nl": "Nooit"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "Send BASIC report",
-          "nl": "Stuur BASIC reportage"
+          "en": "On every change (default)",
+          "nl": "Bij elke wijziging (standaard)"
         }
       },
       {
         "id": "2",
         "label": {
-          "en": "Stuur BASIC report alleen wanneer de toestand handmatig is aangepast (knop ingedrukt ipv Z-wave commando)"
+          "en": "Only when switched with the button, not by Z-Wave",
+          "nl": "Alleen bij schakelen met de knop, niet via Z-Wave"
         }
       }
     ]
@@ -104,26 +105,26 @@
     "type": "dropdown",
     "value": "0",
     "label": {
-      "en": "RGB indicator modes",
-      "nl": "RGB indicator modus"
+      "en": "LED indicator",
+      "nl": "LED-indicator"
     },
     "hint": {
-      "en": "RGB LED indicator will indicate the situation of load.",
-      "nl": "RGB LED indicator geeft belastingstoestand aan."
+      "en": "Parameter 27. How the LED shows the state of the load.",
+      "nl": "Parameter 27. Hoe de LED de toestand van de belasting toont."
     },
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Smart plug will work in indicator mode (default)",
-          "nl": "Smart plug werkt indicator modus (default)"
+          "en": "Always (default)",
+          "nl": "Altijd (standaard)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "Smart plug will work in indicator mode for 5 seconds after a load change",
-          "nl": "Smart plug werkt in indicator mode voor 5 seconds na een wijziging van de belasting"
+          "en": "For 5 seconds after a change",
+          "nl": "5 seconden na een wijziging"
         }
       }
     ]
@@ -143,11 +144,11 @@
     },
     "label": {
       "en": "Power report threshold (W)",
-      "nl": "Vermogen rapportage drempelwaarde (W)"
+      "nl": "Rapportagedrempel vermogen (W)"
     },
     "hint": {
-      "en": "Change value of load power exceeds the setting threshold, the smart plug will send meter report to associated device (Group Lifeline).\nDefault: 50, Range: 5 - 65535, 0 = disabled (W)",
-      "nl": "Minimale Veranderingvan vermogen overschrijd de ingestelde drempelwaarde, de smart plug stuurt een meter raport naar de gekoppelde nodes (Group Lifeline).\nStandaard: 50, Bereik: 5 - 65535, 0 = uitgeschakeld (W)"
+      "en": "Parameter 151. Change in power that sends a report.\nDefault: 50 W, range: 1 – 65535 W, 0 = off",
+      "nl": "Parameter 151. Verandering van het vermogen waarbij een rapport wordt gestuurd.\nStandaard: 50 W, bereik: 1 – 65535 W, 0 = uit"
     }
   },
   {
@@ -164,11 +165,11 @@
     },
     "label": {
       "en": "Power report threshold (%)",
-      "nl": "Vermogen rapportage drempelwaarde (%)"
+      "nl": "Rapportagedrempel vermogen (%)"
     },
     "hint": {
-      "en": "Change value of load power exceeds the setting threshold, the smart plug will send meter report to associated device (Group Lifeline).\nDefault: 10, Range: 5 - 100, 0 = disabled (%)",
-      "nl": "Minimale Veranderingvan vermogen overschrijd de ingestelde drempelwaarde, de smart plug stuurt een meter raport naar de gekoppelde nodes (Group Lifeline).\nStandaard: 10, Bereik: 5 - 100, 0 = uitgeschakeld (%)"
+      "en": "Parameter 152. Relative change in power that sends a report.\nDefault: 10 %, range: 1 – 100 %, 0 = off",
+      "nl": "Parameter 152. Relatieve verandering van het vermogen waarbij een rapport wordt gestuurd.\nStandaard: 10 %, bereik: 1 – 100 %, 0 = uit"
     }
   },
   {
@@ -185,11 +186,11 @@
     },
     "label": {
       "en": "Power report interval (s)",
-      "nl": "Vermogen rapportage interval (s)"
+      "nl": "Rapportage-interval vermogen (s)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of wattage) to associated device (Group Lifeline). \nDefault: 30, Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van wattage) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 30, Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 171. Sends the power at this interval, also when it did not change.\nDefault: 30 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 171. Stuurt de vermogen met dit interval, ook als die niet is veranderd.\nStandaard: 30 s, bereik: 5 – 2678400 s, 0 = uit"
     }
   },
   {
@@ -205,12 +206,12 @@
       "max": 2678400
     },
     "label": {
-      "en": "Meter report interval (s)",
-      "nl": "Meter rapportage interval (s)"
+      "en": "Energy (kWh) report interval (s)",
+      "nl": "Rapportage-interval energie (kWh) (s)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of kWh) to associated device (Group Lifeline).\nDefault: 300, Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van kWh) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 300, Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 172. Sends the energy (kWh) at this interval, also when it did not change.\nDefault: 300 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 172. Stuurt de energie (kWh) met dit interval, ook als die niet is veranderd.\nStandaard: 300 s, bereik: 5 – 2678400 s, 0 = uit"
     }
   },
   {
@@ -226,12 +227,12 @@
       "max": 2678400
     },
     "label": {
-      "en": "Voltage report interval (s).",
-      "nl": "Voltage rapportage interval (s)"
+      "en": "Voltage report interval (s)",
+      "nl": "Rapportage-interval spanning (s)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of voltage) to associated device (Group Lifeline).\nDefault: 0 (disabled), Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van voltage) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 0 (uitgeschakeld), Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 173. Sends the voltage at this interval, also when it did not change.\nDefault: 0 (off), range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 173. Stuurt de spanning met dit interval, ook als die niet is veranderd.\nStandaard: 0 (off), bereik: 5 – 2678400 s, 0 = uit"
     }
   },
   {
@@ -247,12 +248,12 @@
       "max": 2678400
     },
     "label": {
-      "en": "Current report interval (s).",
-      "nl": "Stroom rapportage interval (s)"
+      "en": "Current report interval (s)",
+      "nl": "Rapportage-interval stroom (s)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of current) to associated device (Group Lifeline).\nDefault: 0 (disabled), Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van stroom) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 0 (uitgeschakeld), Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 174. Sends the current at this interval, also when it did not change.\nDefault: 0 (off), range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 174. Stuurt de stroom met dit interval, ook als die niet is veranderd.\nStandaard: 0 (off), bereik: 5 – 2678400 s, 0 = uit"
     }
   }
 ]
