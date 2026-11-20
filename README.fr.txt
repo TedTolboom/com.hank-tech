@@ -1,0 +1,3 @@
+Pilotez vos flows avec les appareils Z-Wave de Hank : contrôleurs de scènes, détecteurs, une prise connectée et une ampoule RGB.
+
+Les contrôleurs de scènes HKZW-SCN01 et HKZW-SCN04 lancent des flows avec 1 ou 4 boutons qui réagissent chacun à l’appui, au maintien et au relâchement. Le détecteur de porte/fenêtre HKZW-DWS01, le détecteur d’inondation HKZW-FLD01, le multicapteur HKZW-MS01 et le détecteur de mouvement HKZW-MS02 signalent contact, eau, mouvement, température, humidité, luminosité et sabotage. La prise connectée HKZW-SO0x commute et mesure la puissance, l’énergie, la tension et le courant, et l’ampoule RGB HKZW-RGB01 se règle en intensité, en couleur et en ton de blanc.

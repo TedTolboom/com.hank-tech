@@ -1,0 +1,3 @@
+Control your flows with Hank Z-Wave devices: scene controllers, sensors, a smart plug and an RGB bulb.
+
+The scene controllers HKZW-SCN01 and HKZW-SCN04 start flows with 1 or 4 buttons that each react to pressing, holding and releasing. The door / window sensor HKZW-DWS01, the flood sensor HKZW-FLD01, the multisensor HKZW-MS01 and the motion sensor HKZW-MS02 report contact, water, motion, temperature, humidity, luminance and tampering. The smart plug HKZW-SO0x switches and measures power, energy, voltage and current, and the RGB bulb HKZW-RGB01 can be dimmed and set to a colour or a white tone.

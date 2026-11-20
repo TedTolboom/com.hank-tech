@@ -1,0 +1,3 @@
+Steruj swoimi flow za pomocą urządzeń Z-Wave firmy Hank: kontrolerów scen, czujników, inteligentnego gniazdka i żarówki RGB.
+
+Kontrolery scen HKZW-SCN01 i HKZW-SCN04 uruchamiają flow za pomocą 1 lub 4 przycisków, z których każdy reaguje na naciśnięcie, przytrzymanie i zwolnienie. Czujnik drzwi/okna HKZW-DWS01, czujnik zalania HKZW-FLD01, multisensor HKZW-MS01 i czujnik ruchu HKZW-MS02 zgłaszają kontakt, wodę, ruch, temperaturę, wilgotność, natężenie światła i sabotaż. Inteligentne gniazdko HKZW-SO0x przełącza i mierzy moc, energię, napięcie i prąd, a żarówkę RGB HKZW-RGB01 można ściemniać i ustawiać na kolor lub odcień bieli.

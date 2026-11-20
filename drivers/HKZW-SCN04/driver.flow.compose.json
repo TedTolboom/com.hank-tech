@@ -4,22 +4,66 @@
       "id": "SCN04_scene",
       "title": {
         "en": "A button is pressed, held or released",
-        "nl": "Een knop is ingedrukt, vastgehouden of losgelaten"
+        "nl": "Een knop is ingedrukt, vastgehouden of losgelaten",
+        "de": "Eine Taste wird gedrückt, gehalten oder losgelassen",
+        "fr": "Un bouton est appuyé, maintenu ou relâché",
+        "it": "Un pulsante viene premuto, tenuto premuto o rilasciato",
+        "sv": "En knapp trycks, hålls in eller släpps",
+        "no": "En knapp trykkes, holdes inne eller slippes",
+        "es": "Se pulsa, mantiene o suelta un botón",
+        "da": "En knap trykkes, holdes inde eller slippes",
+        "ru": "Кнопка нажата, удерживается или отпущена",
+        "pl": "Przycisk został naciśnięty, przytrzymany lub zwolniony",
+        "ko": "버튼이 눌림, 길게 눌림 또는 놓임",
+        "ar": "تم ضغط زر أو الاستمرار بالضغط عليه أو تحريره"
       },
       "titleFormatted": {
         "en": "[[button]] is [[scene]]",
-        "nl": "[[button]] is [[scene]]"
+        "nl": "[[button]] is [[scene]]",
+        "de": "[[button]] wird [[scene]]",
+        "fr": "[[button]] est [[scene]]",
+        "it": "[[button]] è [[scene]]",
+        "sv": "[[button]] är [[scene]]",
+        "no": "[[button]] er [[scene]]",
+        "es": "[[button]] se ha [[scene]]",
+        "da": "[[button]] er [[scene]]",
+        "ru": "[[button]]: [[scene]]",
+        "pl": "[[button]]: [[scene]]",
+        "ko": "[[button]]: [[scene]]",
+        "ar": "[[button]]: [[scene]]"
       },
       "hint": {
         "en": "Runs when the chosen button and action happen.",
-        "nl": "Start als de gekozen knop en actie plaatsvinden."
+        "nl": "Start als de gekozen knop en actie plaatsvinden.",
+        "de": "Startet, wenn die gewählte Taste und Aktion auftreten.",
+        "fr": "Se déclenche quand le bouton et l’action choisis se produisent.",
+        "it": "Si attiva quando si verificano il pulsante e l’azione scelti.",
+        "sv": "Körs när den valda knappen och åtgärden inträffar.",
+        "no": "Kjører når den valgte knappen og handlingen skjer.",
+        "es": "Se ejecuta cuando ocurren el botón y la acción elegidos.",
+        "da": "Kører, når den valgte knap og handling sker.",
+        "ru": "Срабатывает при выбранной кнопке и действии.",
+        "pl": "Uruchamia się, gdy wystąpią wybrany przycisk i akcja.",
+        "ko": "선택한 버튼과 동작이 발생하면 실행됩니다.",
+        "ar": "يعمل عند حدوث الزر والإجراء المختارين."
       },
       "args": [
         {
           "name": "button",
           "title": {
             "en": "button",
-            "nl": "knop"
+            "nl": "knop",
+            "de": "Taste",
+            "fr": "bouton",
+            "it": "pulsante",
+            "sv": "knapp",
+            "no": "knapp",
+            "es": "botón",
+            "da": "knap",
+            "ru": "кнопка",
+            "pl": "przycisk",
+            "ko": "버튼",
+            "ar": "الزر"
           },
           "type": "dropdown",
           "values": [
@@ -27,28 +71,72 @@
               "id": "1",
               "label": {
                 "en": "Button 1 (Night)",
-                "nl": "Knop 1 (Nacht)"
+                "nl": "Knop 1 (Nacht)",
+                "de": "Taste 1 (Nacht)",
+                "fr": "Bouton 1 (Nuit)",
+                "it": "Pulsante 1 (Notte)",
+                "sv": "Knapp 1 (Natt)",
+                "no": "Knapp 1 (Natt)",
+                "es": "Botón 1 (Noche)",
+                "da": "Knap 1 (Nat)",
+                "ru": "Кнопка 1 (Ночь)",
+                "pl": "Przycisk 1 (Noc)",
+                "ko": "버튼 1(밤)",
+                "ar": "الزر 1 (ليل)"
               }
             },
             {
               "id": "2",
               "label": {
                 "en": "Button 2 (People)",
-                "nl": "Knop 2 (Mensen)"
+                "nl": "Knop 2 (Mensen)",
+                "de": "Taste 2 (Personen)",
+                "fr": "Bouton 2 (Personnes)",
+                "it": "Pulsante 2 (Persone)",
+                "sv": "Knapp 2 (Personer)",
+                "no": "Knapp 2 (Personer)",
+                "es": "Botón 2 (Personas)",
+                "da": "Knap 2 (Personer)",
+                "ru": "Кнопка 2 (Люди)",
+                "pl": "Przycisk 2 (Ludzie)",
+                "ko": "버튼 2(사람)",
+                "ar": "الزر 2 (أشخاص)"
               }
             },
             {
               "id": "3",
               "label": {
                 "en": "Button 3 (Circle)",
-                "nl": "Knop 3 (Cirkel)"
+                "nl": "Knop 3 (Cirkel)",
+                "de": "Taste 3 (Kreis)",
+                "fr": "Bouton 3 (Cercle)",
+                "it": "Pulsante 3 (Cerchio)",
+                "sv": "Knapp 3 (Cirkel)",
+                "no": "Knapp 3 (Sirkel)",
+                "es": "Botón 3 (Círculo)",
+                "da": "Knap 3 (Cirkel)",
+                "ru": "Кнопка 3 (Круг)",
+                "pl": "Przycisk 3 (Koło)",
+                "ko": "버튼 3(원)",
+                "ar": "الزر 3 (دائرة)"
               }
             },
             {
               "id": "4",
               "label": {
                 "en": "Button 4 (Power)",
-                "nl": "Knop 4 (Power)"
+                "nl": "Knop 4 (Power)",
+                "de": "Taste 4 (Power)",
+                "fr": "Bouton 4 (Marche)",
+                "it": "Pulsante 4 (Accensione)",
+                "sv": "Knapp 4 (Ström)",
+                "no": "Knapp 4 (Strøm)",
+                "es": "Botón 4 (Encendido)",
+                "da": "Knap 4 (Tænd/sluk)",
+                "ru": "Кнопка 4 (Питание)",
+                "pl": "Przycisk 4 (Zasilanie)",
+                "ko": "버튼 4(전원)",
+                "ar": "الزر 4 (تشغيل)"
               }
             }
           ]
@@ -57,7 +145,18 @@
           "name": "scene",
           "title": {
             "en": "scene",
-            "nl": "scene"
+            "nl": "scene",
+            "de": "Szene",
+            "fr": "scène",
+            "it": "scena",
+            "sv": "scen",
+            "no": "scene",
+            "es": "escena",
+            "da": "scene",
+            "ru": "сцена",
+            "pl": "scena",
+            "ko": "장면",
+            "ar": "المشهد"
           },
           "type": "dropdown",
           "values": [
@@ -65,21 +164,54 @@
               "id": "Key Pressed 1 time",
               "label": {
                 "en": "pressed",
-                "nl": "ingedrukt"
+                "nl": "ingedrukt",
+                "de": "gedrückt",
+                "fr": "appuyé",
+                "it": "premuto",
+                "sv": "tryckt",
+                "no": "trykket",
+                "es": "pulsado",
+                "da": "trykket",
+                "ru": "нажата",
+                "pl": "naciśnięty",
+                "ko": "눌림",
+                "ar": "مضغوط"
               }
             },
             {
               "id": "Key Held Down",
               "label": {
                 "en": "held down",
-                "nl": "vastgehouden"
+                "nl": "vastgehouden",
+                "de": "gehalten",
+                "fr": "maintenu",
+                "it": "tenuto premuto",
+                "sv": "intryckt",
+                "no": "holdt inne",
+                "es": "mantenido",
+                "da": "holdt inde",
+                "ru": "удерживается",
+                "pl": "przytrzymany",
+                "ko": "길게 눌림",
+                "ar": "مضغوط باستمرار"
               }
             },
             {
               "id": "Key Released",
               "label": {
                 "en": "released",
-                "nl": "losgelaten"
+                "nl": "losgelaten",
+                "de": "losgelassen",
+                "fr": "relâché",
+                "it": "rilasciato",
+                "sv": "släppt",
+                "no": "sluppet",
+                "es": "soltado",
+                "da": "sluppet",
+                "ru": "отпущена",
+                "pl": "zwolniony",
+                "ko": "놓임",
+                "ar": "محرَّر"
               }
             }
           ]

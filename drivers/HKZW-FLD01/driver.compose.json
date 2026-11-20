@@ -1,9 +1,25 @@
 {
   "name": {
-    "en": "Flood Sensor"
+    "en": "Flood Sensor",
+    "nl": "Overstromingssensor",
+    "de": "Wassersensor",
+    "fr": "Détecteur d’inondation",
+    "it": "Sensore di allagamento",
+    "sv": "Översvämningssensor",
+    "no": "Oversvømmelsessensor",
+    "es": "Sensor de inundación",
+    "da": "Oversvømmelsessensor",
+    "ru": "Датчик протечки",
+    "pl": "Czujnik zalania",
+    "ko": "누수 센서",
+    "ar": "مستشعر الفيضان"
   },
-  "platforms": ["local"],
-	"connectivity": [ "zwave" ],
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "zwave"
+  ],
   "zwave": {
     "manufacturerId": [
       520
@@ -22,14 +38,36 @@
       "image": "/drivers/HKZW-FLD01/assets/learnmode.svg",
       "instruction": {
         "en": "Open the cover. Press the Z-button once or 3 times quickly. The LED blinks fast in blue.",
-        "nl": "Open de behuizing. Druk één keer of 3 keer snel op de Z-knop. De LED knippert snel blauw."
+        "nl": "Open de behuizing. Druk één keer of 3 keer snel op de Z-knop. De LED knippert snel blauw.",
+        "de": "Öffne das Gehäuse. Drücke die Z-Taste einmal oder 3-mal schnell. Die LED blinkt schnell blau.",
+        "fr": "Ouvrez le boîtier. Appuyez une fois ou 3 fois rapidement sur le bouton Z. La LED clignote rapidement en bleu.",
+        "it": "Apri il coperchio. Premi il pulsante Z una volta o 3 volte rapidamente. Il LED lampeggia rapidamente in blu.",
+        "sv": "Öppna höljet. Tryck på Z-knappen en gång eller 3 gånger snabbt. Lysdioden blinkar snabbt blått.",
+        "no": "Åpne dekselet. Trykk på Z-knappen én gang eller 3 ganger raskt. Lysdioden blinker raskt blått.",
+        "es": "Abre la tapa. Pulsa el botón Z una vez o 3 veces rápidamente. El LED parpadea rápidamente en azul.",
+        "da": "Åbn dækslet. Tryk på Z-knappen én gang eller 3 gange hurtigt. LED’en blinker hurtigt blåt.",
+        "ru": "Откройте крышку. Нажмите кнопку Z один раз или 3 раза быстро. Светодиод быстро мигает синим.",
+        "pl": "Otwórz obudowę. Naciśnij przycisk Z raz lub 3 razy szybko. Dioda LED szybko miga na niebiesko.",
+        "ko": "덮개를 여세요. Z 버튼을 한 번 또는 빠르게 3번 누르세요. LED가 파란색으로 빠르게 깜박입니다.",
+        "ar": "افتح الغطاء. اضغط زر Z مرة واحدة أو 3 مرات بسرعة. يومض مؤشر LED بسرعة باللون الأزرق."
       }
     },
     "unlearnmode": {
       "image": "/drivers/HKZW-FLD01/assets/learnmode.svg",
       "instruction": {
         "en": "Open the cover. Press the Z-button 3 times quickly. The LED blinks fast in orange.\nFactory reset (only when Homey can no longer reach the sensor): hold the Z-button for more than 20 seconds. The LED stays on for 2 seconds when the reset is done.",
-        "nl": "Open de behuizing. Druk 3 keer snel op de Z-knop. De LED knippert snel oranje.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED blijft 2 seconden aan als de reset klaar is."
+        "nl": "Open de behuizing. Druk 3 keer snel op de Z-knop. De LED knippert snel oranje.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED blijft 2 seconden aan als de reset klaar is.",
+        "de": "Öffne das Gehäuse. Drücke die Z-Taste 3-mal schnell. Die LED blinkt schnell orange.\nWerksreset (nur wenn Homey den Sensor nicht mehr erreicht): Halte die Z-Taste länger als 20 Sekunden gedrückt. Die LED leuchtet 2 Sekunden, wenn der Reset abgeschlossen ist.",
+        "fr": "Ouvrez le boîtier. Appuyez 3 fois rapidement sur le bouton Z. La LED clignote rapidement en orange.\nRéinitialisation d’usine (uniquement si Homey ne joint plus le détecteur) : maintenez le bouton Z plus de 20 secondes. La LED reste allumée 2 secondes quand la réinitialisation est terminée.",
+        "it": "Apri il coperchio. Premi il pulsante Z 3 volte rapidamente. Il LED lampeggia rapidamente in arancione.\nRipristino di fabbrica (solo se Homey non raggiunge più il sensore): tieni premuto il pulsante Z per più di 20 secondi. Il LED resta acceso 2 secondi quando il ripristino è completato.",
+        "sv": "Öppna höljet. Tryck på Z-knappen 3 gånger snabbt. Lysdioden blinkar snabbt orange.\nFabriksåterställning (bara när Homey inte längre når sensorn): håll Z-knappen intryckt i mer än 20 sekunder. Lysdioden lyser i 2 sekunder när återställningen är klar.",
+        "no": "Åpne dekselet. Trykk på Z-knappen 3 ganger raskt. Lysdioden blinker raskt oransje.\nFabrikktilbakestilling (bare når Homey ikke lenger når sensoren): hold Z-knappen inne i mer enn 20 sekunder. Lysdioden lyser i 2 sekunder når tilbakestillingen er ferdig.",
+        "es": "Abre la tapa. Pulsa el botón Z 3 veces rápidamente. El LED parpadea rápidamente en naranja.\nRestablecimiento de fábrica (solo si Homey ya no alcanza el sensor): mantén pulsado el botón Z más de 20 segundos. El LED queda encendido 2 segundos cuando el restablecimiento ha terminado.",
+        "da": "Åbn dækslet. Tryk på Z-knappen 3 gange hurtigt. LED’en blinker hurtigt orange.\nFabriksnulstilling (kun når Homey ikke længere kan nå sensoren): hold Z-knappen inde i mere end 20 sekunder. LED’en lyser i 2 sekunder, når nulstillingen er færdig.",
+        "ru": "Откройте крышку. Нажмите кнопку Z 3 раза быстро. Светодиод быстро мигает оранжевым.\nСброс к заводским настройкам (только если Homey больше не видит датчик): удерживайте кнопку Z более 20 секунд. Светодиод горит 2 секунды, когда сброс завершён.",
+        "pl": "Otwórz obudowę. Naciśnij przycisk Z 3 razy szybko. Dioda LED szybko miga na pomarańczowo.\nReset fabryczny (tylko gdy Homey nie łączy się już z czujnikiem): przytrzymaj przycisk Z dłużej niż 20 sekund. Dioda LED świeci przez 2 sekundy po zakończeniu resetu.",
+        "ko": "덮개를 여세요. Z 버튼을 빠르게 3번 누르세요. LED가 주황색으로 빠르게 깜박입니다.\n공장 초기화(Homey가 더 이상 센서에 연결할 수 없을 때만): Z 버튼을 20초 이상 누르세요. 초기화가 끝나면 LED가 2초 동안 켜져 있습니다.",
+        "ar": "افتح الغطاء. اضغط زر Z ثلاث مرات بسرعة. يومض مؤشر LED بسرعة باللون البرتقالي.\nإعادة ضبط المصنع (فقط عندما يتعذر على Homey الوصول إلى المستشعر): اضغط مع الاستمرار على زر Z لأكثر من 20 ثانية. يبقى مؤشر LED مضاءً ثانيتين عند انتهاء إعادة الضبط."
       }
     },
     "wakeUpInterval": 0,
@@ -40,13 +78,35 @@
       "1": {
         "hint": {
           "en": "Lifeline: alarm, temperature and battery reports to Homey. Keep Homey (node 1) in this group.",
-          "nl": "Lifeline: alarm-, temperatuur- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
+          "nl": "Lifeline: alarm-, temperatuur- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan.",
+          "de": "Lifeline: Alarm-, Temperatur- und Batterieberichte an Homey. Lass Homey (Node 1) in dieser Gruppe.",
+          "fr": "Lifeline : rapports d’alarme, de température et de batterie vers Homey. Laissez Homey (nœud 1) dans ce groupe.",
+          "it": "Lifeline: report di allarme, temperatura e batteria a Homey. Lascia Homey (nodo 1) in questo gruppo.",
+          "sv": "Lifeline: larm-, temperatur- och batterirapporter till Homey. Behåll Homey (nod 1) i den här gruppen.",
+          "no": "Lifeline: alarm-, temperatur- og batterirapporter til Homey. Behold Homey (node 1) i denne gruppen.",
+          "es": "Lifeline: informes de alarma, temperatura y batería a Homey. Deja Homey (nodo 1) en este grupo.",
+          "da": "Lifeline: alarm-, temperatur- og batterirapporter til Homey. Behold Homey (node 1) i denne gruppe.",
+          "ru": "Lifeline: отчёты о тревоге, температуре и батарее для Homey. Оставьте Homey (узел 1) в этой группе.",
+          "pl": "Lifeline: raporty alarmów, temperatury i baterii do Homey. Pozostaw Homey (węzeł 1) w tej grupie.",
+          "ko": "Lifeline: 경보, 온도 및 배터리 보고를 Homey로 보냅니다. Homey(노드 1)를 이 그룹에 그대로 두세요.",
+          "ar": "Lifeline: تقارير الإنذار ودرجة الحرارة والبطارية إلى Homey. أبقِ Homey (العقدة 1) في هذه المجموعة."
         }
       },
       "2": {
         "hint": {
           "en": "Basic Set when flooding is detected or ends (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
-          "nl": "Basic Set als een overstroming begint of eindigt (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1."
+          "nl": "Basic Set als een overstroming begint of eindigt (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1.",
+          "de": "Basic Set, wenn eine Überflutung beginnt oder endet (Parameter 14 und 15). Wecke das Gerät vor dem Speichern auf. Reagiert das Zielgerät nicht, gib seine Node-ID mit Endpunkt ein, z. B. 25.1.",
+          "fr": "Basic Set quand une inondation commence ou se termine (paramètres 14 et 15). Réveillez l’appareil avant d’enregistrer. Si l’appareil cible ne réagit pas, saisissez son ID de nœud avec le point de terminaison, p. ex. 25.1.",
+          "it": "Basic Set quando un allagamento inizia o termina (parametri 14 e 15). Riattiva il dispositivo prima di salvare. Se il dispositivo di destinazione non risponde, inserisci il suo ID nodo con l’endpoint, ad es. 25.1.",
+          "sv": "Basic Set när en översvämning börjar eller slutar (parameter 14 och 15). Väck enheten innan du sparar. Om målenheten inte svarar anger du dess nod-ID med slutpunkt, t.ex. 25.1.",
+          "no": "Basic Set når en oversvømmelse starter eller slutter (parameter 14 og 15). Vekk enheten før du lagrer. Hvis målenheten ikke svarer, skriver du inn node-ID-en med endepunkt, f.eks. 25.1.",
+          "es": "Basic Set cuando una inundación empieza o termina (parámetros 14 y 15). Despierta el dispositivo antes de guardar. Si el dispositivo de destino no responde, introduce su ID de nodo con el endpoint, p. ej. 25.1.",
+          "da": "Basic Set, når en oversvømmelse starter eller slutter (parameter 14 og 15). Væk enheden, før du gemmer. Hvis målenheden ikke reagerer, skal du indtaste dens node-id med endepunkt, f.eks. 25.1.",
+          "ru": "Basic Set при начале или окончании протечки (параметры 14 и 15). Перед сохранением разбудите устройство. Если целевое устройство не отвечает, введите его ID узла с конечной точкой, например 25.1.",
+          "pl": "Basic Set, gdy zalanie się zaczyna lub kończy (parametry 14 i 15). Wybudź urządzenie przed zapisaniem. Jeśli urządzenie docelowe nie reaguje, wpisz jego ID węzła z punktem końcowym, np. 25.1.",
+          "ko": "누수가 시작되거나 끝날 때 Basic Set(파라미터 14 및 15). 저장하기 전에 기기를 깨우세요. 대상 기기가 반응하지 않으면 노드 ID를 엔드포인트와 함께 입력하세요(예: 25.1).",
+          "ar": "Basic Set عند بدء الفيضان أو انتهائه (المعلمتان 14 و15). أيقظ الجهاز قبل الحفظ. إذا لم يستجب الجهاز الهدف، فأدخل معرّف العقدة مع نقطة النهاية، مثل 25.1."
         }
       }
     }
@@ -61,7 +121,9 @@
     "measure_battery"
   ],
   "energy": {
-    "batteries": [ "LS14250"]
+    "batteries": [
+      "LS14250"
+    ]
   },
   "images": {
     "large": "/drivers/HKZW-FLD01/assets/images/large.png",

@@ -13,11 +13,33 @@
     },
     "label": {
       "en": "Motion sensitivity",
-      "nl": "Gevoeligheid bewegingssensor"
+      "nl": "Gevoeligheid bewegingssensor",
+      "de": "Bewegungsempfindlichkeit",
+      "fr": "Sensibilité au mouvement",
+      "it": "Sensibilità al movimento",
+      "sv": "Rörelsekänslighet",
+      "no": "Bevegelsesfølsomhet",
+      "es": "Sensibilidad al movimiento",
+      "da": "Bevægelsesfølsomhed",
+      "ru": "Чувствительность к движению",
+      "pl": "Czułość czujnika ruchu",
+      "ko": "동작 감도",
+      "ar": "حساسية الحركة"
     },
     "hint": {
       "en": "Parameter 12. The higher the value, the more sensitive the motion sensor.\nDefault: 8, range: 0 (off) – 8",
-      "nl": "Parameter 12. Hoe hoger de waarde, hoe gevoeliger de bewegingssensor.\nStandaard: 8, bereik: 0 (uit) – 8"
+      "nl": "Parameter 12. Hoe hoger de waarde, hoe gevoeliger de bewegingssensor.\nStandaard: 8, bereik: 0 (uit) – 8",
+      "de": "Parameter 12. Je höher der Wert, desto empfindlicher der Bewegungssensor.\nStandard: 8, Bereich: 0 (aus) – 8",
+      "fr": "Paramètre 12. Plus la valeur est élevée, plus le détecteur de mouvement est sensible.\nPar défaut : 8, plage : 0 (désactivé) – 8",
+      "it": "Parametro 12. Più alto è il valore, più sensibile è il sensore di movimento.\nPredefinito: 8, intervallo: 0 (disattivato) – 8",
+      "sv": "Parameter 12. Ju högre värde, desto känsligare rörelsesensor.\nStandard: 8, intervall: 0 (av) – 8",
+      "no": "Parameter 12. Jo høyere verdi, desto mer følsom er bevegelsessensoren.\nStandard: 8, område: 0 (av) – 8",
+      "es": "Parámetro 12. Cuanto mayor es el valor, más sensible es el sensor de movimiento.\nPredeterminado: 8, rango: 0 (desactivado) – 8",
+      "da": "Parameter 12. Jo højere værdi, desto mere følsom er bevægelsessensoren.\nStandard: 8, område: 0 (fra) – 8",
+      "ru": "Параметр 12. Чем больше значение, тем чувствительнее датчик движения.\nПо умолчанию: 8, диапазон: 0 (выкл.) – 8",
+      "pl": "Parametr 12. Im wyższa wartość, tym czulszy czujnik ruchu.\nDomyślnie: 8, zakres: 0 (wył.) – 8",
+      "ko": "파라미터 12. 값이 높을수록 동작 센서가 더 민감합니다.\n기본값: 8, 범위: 0(끔) – 8",
+      "ar": "المعلمة 12. كلما زادت القيمة، زادت حساسية مستشعر الحركة.\nالافتراضي: 8، النطاق: 0 (إيقاف) – 8"
     },
     "_size": 1
   },
@@ -31,7 +53,18 @@
     "type": "number",
     "label": {
       "en": "Motion alarm off delay (s)",
-      "nl": "Vertraging bewegingsalarm uit (s)"
+      "nl": "Vertraging bewegingsalarm uit (s)",
+      "de": "Ausschaltverzögerung Bewegungsalarm (s)",
+      "fr": "Délai d’arrêt de l’alarme de mouvement (s)",
+      "it": "Ritardo spegnimento allarme movimento (s)",
+      "sv": "Fördröjning innan rörelselarmet slås av (s)",
+      "no": "Forsinkelse før bevegelsesalarmen slås av (s)",
+      "es": "Retardo de apagado de la alarma de movimiento (s)",
+      "da": "Forsinkelse før bevægelsesalarmen slås fra (s)",
+      "ru": "Задержка выключения тревоги движения (с)",
+      "pl": "Opóźnienie wyłączenia alarmu ruchu (s)",
+      "ko": "동작 경보 해제 지연(초)",
+      "ar": "تأخير إيقاف إنذار الحركة (ث)"
     },
     "value": 0,
     "attr": {
@@ -40,7 +73,18 @@
     },
     "hint": {
       "en": "Parameter 18. The motion alarm turns off 3 seconds after the last motion; this adds a delay. New motion restarts the countdown.\nDefault: 0 s, range: 0 – 65535 s",
-      "nl": "Parameter 18. Het bewegingsalarm gaat 3 seconden na de laatste beweging uit; dit voegt een vertraging toe. Nieuwe beweging start het aftellen opnieuw.\nStandaard: 0 s, bereik: 0 – 65535 s"
+      "nl": "Parameter 18. Het bewegingsalarm gaat 3 seconden na de laatste beweging uit; dit voegt een vertraging toe. Nieuwe beweging start het aftellen opnieuw.\nStandaard: 0 s, bereik: 0 – 65535 s",
+      "de": "Parameter 18. Der Bewegungsalarm geht 3 Sekunden nach der letzten Bewegung aus; dies fügt eine Verzögerung hinzu. Neue Bewegung startet den Countdown neu.\nStandard: 0 s, Bereich: 0 – 65535 s",
+      "fr": "Paramètre 18. L’alarme de mouvement s’arrête 3 secondes après le dernier mouvement ; ce paramètre ajoute un délai. Un nouveau mouvement relance le compte à rebours.\nPar défaut : 0 s, plage : 0 – 65535 s",
+      "it": "Parametro 18. L’allarme movimento si spegne 3 secondi dopo l’ultimo movimento; questo aggiunge un ritardo. Un nuovo movimento fa ripartire il conto alla rovescia.\nPredefinito: 0 s, intervallo: 0 – 65535 s",
+      "sv": "Parameter 18. Rörelselarmet slås av 3 sekunder efter den senaste rörelsen; detta lägger till en fördröjning. Ny rörelse startar om nedräkningen.\nStandard: 0 s, intervall: 0 – 65535 s",
+      "no": "Parameter 18. Bevegelsesalarmen slås av 3 sekunder etter siste bevegelse; dette legger til en forsinkelse. Ny bevegelse starter nedtellingen på nytt.\nStandard: 0 s, område: 0 – 65535 s",
+      "es": "Parámetro 18. La alarma de movimiento se apaga 3 segundos después del último movimiento; esto añade un retardo. Un nuevo movimiento reinicia la cuenta atrás.\nPredeterminado: 0 s, rango: 0 – 65535 s",
+      "da": "Parameter 18. Bevægelsesalarmen slås fra 3 sekunder efter den sidste bevægelse; dette tilføjer en forsinkelse. Ny bevægelse starter nedtællingen forfra.\nStandard: 0 s, område: 0 – 65535 s",
+      "ru": "Параметр 18. Тревога движения выключается через 3 секунды после последнего движения; этот параметр добавляет задержку. Новое движение перезапускает отсчёт.\nПо умолчанию: 0 с, диапазон: 0 – 65535 с",
+      "pl": "Parametr 18. Alarm ruchu wyłącza się 3 sekundy po ostatnim ruchu; ten parametr dodaje opóźnienie. Nowy ruch uruchamia odliczanie od nowa.\nDomyślnie: 0 s, zakres: 0 – 65535 s",
+      "ko": "파라미터 18. 동작 경보는 마지막 동작 후 3초 뒤에 꺼지며, 이 값만큼 지연이 추가됩니다. 새 동작이 있으면 카운트다운이 다시 시작됩니다.\n기본값: 0초, 범위: 0 – 65535초",
+      "ar": "المعلمة 18. يتوقف إنذار الحركة بعد 3 ثوانٍ من آخر حركة؛ وتضيف هذه المعلمة تأخيرًا. أي حركة جديدة تعيد بدء العد التنازلي.\nالافتراضي: 0 ث، النطاق: 0 – 65535 ث"
     }
   },
   {
@@ -53,11 +97,33 @@
     "value": true,
     "label": {
       "en": "Basic Set to group 2",
-      "nl": "Basic Set naar groep 2"
+      "nl": "Basic Set naar groep 2",
+      "de": "Basic Set an Gruppe 2",
+      "fr": "Basic Set vers le groupe 2",
+      "it": "Basic Set al gruppo 2",
+      "sv": "Basic Set till grupp 2",
+      "no": "Basic Set til gruppe 2",
+      "es": "Basic Set al grupo 2",
+      "da": "Basic Set til gruppe 2",
+      "ru": "Basic Set в группу 2",
+      "pl": "Basic Set do grupy 2",
+      "ko": "그룹 2로 Basic Set",
+      "ar": "Basic Set إلى المجموعة 2"
     },
     "hint": {
       "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when motion is detected or ends.\nDefault: on",
-      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als beweging begint of eindigt.\nStandaard: aan"
+      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als beweging begint of eindigt.\nStandaard: aan",
+      "de": "Parameter 14. Sendet einen Basic-Set-Befehl an die Geräte in Assoziationsgruppe 2, wenn eine Bewegung beginnt oder endet.\nStandard: ein",
+      "fr": "Paramètre 14. Envoie une commande Basic Set aux appareils du groupe d’association 2 quand un mouvement commence ou se termine.\nPar défaut : activé",
+      "it": "Parametro 14. Invia un comando Basic Set ai dispositivi del gruppo di associazione 2 quando un movimento inizia o termina.\nPredefinito: attivato",
+      "sv": "Parameter 14. Skickar ett Basic Set-kommando till enheterna i associationsgrupp 2 när en rörelse börjar eller slutar.\nStandard: på",
+      "no": "Parameter 14. Sender en Basic Set-kommando til enhetene i assosiasjonsgruppe 2 når en bevegelse starter eller slutter.\nStandard: på",
+      "es": "Parámetro 14. Envía un comando Basic Set a los dispositivos del grupo de asociación 2 cuando un movimiento empieza o termina.\nPredeterminado: activado",
+      "da": "Parameter 14. Sender en Basic Set-kommando til enhederne i associationsgruppe 2, når en bevægelse starter eller slutter.\nStandard: til",
+      "ru": "Параметр 14. Отправляет команду Basic Set устройствам группы ассоциации 2 при начале или окончании движения.\nПо умолчанию: вкл.",
+      "pl": "Parametr 14. Wysyła polecenie Basic Set do urządzeń w grupie asocjacji 2, gdy ruch się zaczyna lub kończy.\nDomyślnie: wł.",
+      "ko": "파라미터 14. 동작이 시작되거나 끝날 때 연결 그룹 2의 기기에 Basic Set 명령을 보냅니다.\n기본값: 켬",
+      "ar": "المعلمة 14. ترسل أمر Basic Set إلى الأجهزة في مجموعة الربط 2 عند بدء الحركة أو انتهائها.\nالافتراضي: تشغيل"
     }
   },
   {
@@ -73,24 +139,68 @@
         "id": "0",
         "label": {
           "en": "On (255) at motion, off (0) when it ends (default)",
-          "nl": "Aan (255) bij beweging, uit (0) als die eindigt (standaard)"
+          "nl": "Aan (255) bij beweging, uit (0) als die eindigt (standaard)",
+          "de": "Ein (255) bei Bewegung, aus (0) wenn sie endet (Standard)",
+          "fr": "Activé (255) en cas de mouvement, désactivé (0) à la fin (par défaut)",
+          "it": "Acceso (255) al movimento, spento (0) quando termina (predefinito)",
+          "sv": "På (255) vid rörelse, av (0) när den slutar (standard)",
+          "no": "På (255) ved bevegelse, av (0) når den slutter (standard)",
+          "es": "Encendido (255) con movimiento, apagado (0) cuando termina (predeterminado)",
+          "da": "Til (255) ved bevægelse, fra (0) når den slutter (standard)",
+          "ru": "Вкл. (255) при движении, выкл. (0) после его окончания (по умолчанию)",
+          "pl": "Wł. (255) przy ruchu, wył. (0) gdy się kończy (domyślnie)",
+          "ko": "동작 시 켬(255), 끝나면 끔(0)(기본값)",
+          "ar": "تشغيل (255) عند الحركة، إيقاف (0) عند انتهائها (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
           "en": "Off (0) at motion, on (255) when it ends",
-          "nl": "Uit (0) bij beweging, aan (255) als die eindigt"
+          "nl": "Uit (0) bij beweging, aan (255) als die eindigt",
+          "de": "Aus (0) bei Bewegung, ein (255) wenn sie endet",
+          "fr": "Désactivé (0) en cas de mouvement, activé (255) à la fin",
+          "it": "Spento (0) al movimento, acceso (255) quando termina",
+          "sv": "Av (0) vid rörelse, på (255) när den slutar",
+          "no": "Av (0) ved bevegelse, på (255) når den slutter",
+          "es": "Apagado (0) con movimiento, encendido (255) cuando termina",
+          "da": "Fra (0) ved bevægelse, til (255) når den slutter",
+          "ru": "Выкл. (0) при движении, вкл. (255) после его окончания",
+          "pl": "Wył. (0) przy ruchu, wł. (255) gdy się kończy",
+          "ko": "동작 시 끔(0), 끝나면 켬(255)",
+          "ar": "إيقاف (0) عند الحركة، تشغيل (255) عند انتهائها"
         }
       }
     ],
     "label": {
       "en": "Basic Set value",
-      "nl": "Basic Set-waarde"
+      "nl": "Basic Set-waarde",
+      "de": "Basic-Set-Wert",
+      "fr": "Valeur Basic Set",
+      "it": "Valore Basic Set",
+      "sv": "Basic Set-värde",
+      "no": "Basic Set-verdi",
+      "es": "Valor de Basic Set",
+      "da": "Basic Set-værdi",
+      "ru": "Значение Basic Set",
+      "pl": "Wartość Basic Set",
+      "ko": "Basic Set 값",
+      "ar": "قيمة Basic Set"
     },
     "hint": {
       "en": "Parameter 15. The value sent to association group 2.",
-      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd."
+      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd.",
+      "de": "Parameter 15. Der Wert, der an Assoziationsgruppe 2 gesendet wird.",
+      "fr": "Paramètre 15. La valeur envoyée au groupe d’association 2.",
+      "it": "Parametro 15. Il valore inviato al gruppo di associazione 2.",
+      "sv": "Parameter 15. Värdet som skickas till associationsgrupp 2.",
+      "no": "Parameter 15. Verdien som sendes til assosiasjonsgruppe 2.",
+      "es": "Parámetro 15. El valor que se envía al grupo de asociación 2.",
+      "da": "Parameter 15. Den værdi, der sendes til associationsgruppe 2.",
+      "ru": "Параметр 15. Значение, отправляемое в группу ассоциации 2.",
+      "pl": "Parametr 15. Wartość wysyłana do grupy asocjacji 2.",
+      "ko": "파라미터 15. 연결 그룹 2로 보내는 값입니다.",
+      "ar": "المعلمة 15. القيمة المرسلة إلى مجموعة الربط 2."
     }
   },
   {
@@ -103,11 +213,33 @@
     "value": true,
     "label": {
       "en": "Shock alarm",
-      "nl": "Schokalarm"
+      "nl": "Schokalarm",
+      "de": "Erschütterungsalarm",
+      "fr": "Alarme de choc",
+      "it": "Allarme urto",
+      "sv": "Stötlarm",
+      "no": "Støtalarm",
+      "es": "Alarma de golpe",
+      "da": "Stødalarm",
+      "ru": "Тревога удара",
+      "pl": "Alarm wstrząsu",
+      "ko": "충격 경보",
+      "ar": "إنذار الصدمة"
     },
     "hint": {
       "en": "Parameter 17. Turns on the tamper alarm when the sensor is moved or hit.",
-      "nl": "Parameter 17. Zet het sabotagealarm aan als de sensor wordt verplaatst of geraakt."
+      "nl": "Parameter 17. Zet het sabotagealarm aan als de sensor wordt verplaatst of geraakt.",
+      "de": "Parameter 17. Schaltet den Sabotagealarm ein, wenn der Sensor bewegt oder angestoßen wird.",
+      "fr": "Paramètre 17. Active l’alarme de sabotage quand le détecteur est déplacé ou heurté.",
+      "it": "Parametro 17. Attiva l’allarme manomissione quando il sensore viene spostato o urtato.",
+      "sv": "Parameter 17. Slår på sabotagelarmet när sensorn flyttas eller utsätts för en stöt.",
+      "no": "Parameter 17. Slår på sabotasjealarmen når sensoren flyttes eller får et støt.",
+      "es": "Parámetro 17. Activa la alarma de manipulación cuando el sensor se mueve o recibe un golpe.",
+      "da": "Parameter 17. Slår sabotagealarmen til, når sensoren flyttes eller får et stød.",
+      "ru": "Параметр 17. Включает тревогу вскрытия, когда датчик перемещают или ударяют.",
+      "pl": "Parametr 17. Włącza alarm sabotażu, gdy czujnik zostanie przesunięty lub uderzony.",
+      "ko": "파라미터 17. 센서가 움직이거나 충격을 받으면 탬퍼 경보를 켭니다.",
+      "ar": "المعلمة 17. تشغّل إنذار العبث عند تحريك المستشعر أو صدمه."
     }
   },
   {
@@ -124,11 +256,33 @@
     },
     "label": {
       "en": "Low battery level (%)",
-      "nl": "Niveau lege batterij (%)"
+      "nl": "Niveau lege batterij (%)",
+      "de": "Niedriger Batteriestand (%)",
+      "fr": "Niveau de batterie faible (%)",
+      "it": "Livello batteria scarica (%)",
+      "sv": "Låg batterinivå (%)",
+      "no": "Lavt batterinivå (%)",
+      "es": "Nivel de batería baja (%)",
+      "da": "Lavt batteriniveau (%)",
+      "ru": "Низкий заряд батареи (%)",
+      "pl": "Niski poziom baterii (%)",
+      "ko": "배터리 부족 수준(%)",
+      "ar": "مستوى البطارية المنخفض (%)"
     },
     "hint": {
       "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
-      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %"
+      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %",
+      "de": "Parameter 32. Batteriestand, bei dem der Batteriealarm einschaltet.\nStandard: 20 %, Bereich: 10 – 50 %",
+      "fr": "Paramètre 32. Niveau de batterie auquel l’alarme de batterie s’active.\nPar défaut : 20 %, plage : 10 – 50 %",
+      "it": "Parametro 32. Livello della batteria al quale si attiva l’allarme batteria.\nPredefinito: 20 %, intervallo: 10 – 50 %",
+      "sv": "Parameter 32. Batterinivå där batterilarmet slås på.\nStandard: 20 %, intervall: 10 – 50 %",
+      "no": "Parameter 32. Batterinivå der batterialarmen slås på.\nStandard: 20 %, område: 10 – 50 %",
+      "es": "Parámetro 32. Nivel de batería al que se activa la alarma de batería.\nPredeterminado: 20 %, rango: 10 – 50 %",
+      "da": "Parameter 32. Batteriniveau, hvor batterialarmen slås til.\nStandard: 20 %, område: 10 – 50 %",
+      "ru": "Параметр 32. Уровень заряда, при котором включается тревога батареи.\nПо умолчанию: 20 %, диапазон: 10 – 50 %",
+      "pl": "Parametr 32. Poziom baterii, przy którym włącza się alarm baterii.\nDomyślnie: 20 %, zakres: 10 – 50 %",
+      "ko": "파라미터 32. 배터리 경보가 켜지는 배터리 수준입니다.\n기본값: 20%, 범위: 10 – 50%",
+      "ar": "المعلمة 32. مستوى البطارية الذي يعمل عنده إنذار البطارية.\nالافتراضي: 20 %، النطاق: 10 – 50 %"
     }
   }
 ]

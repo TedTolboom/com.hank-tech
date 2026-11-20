@@ -1,9 +1,25 @@
 {
   "name": {
-    "en": "Smart Plug"
+    "en": "Smart Plug",
+    "nl": "Slimme stekker",
+    "de": "Zwischenstecker",
+    "fr": "Prise connectée",
+    "it": "Presa intelligente",
+    "sv": "Smart kontakt",
+    "no": "Smartplugg",
+    "es": "Enchufe inteligente",
+    "da": "Smart stik",
+    "ru": "Умная розетка",
+    "pl": "Inteligentne gniazdko",
+    "ko": "스마트 플러그",
+    "ar": "قابس ذكي"
   },
-  "platforms": ["local"],
-	"connectivity": [ "zwave" ],
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "zwave"
+  ],
   "zwave": {
     "manufacturerId": [
       520
@@ -22,14 +38,36 @@
       "image": "/drivers/HKZW-SO0x/assets/learnmode.svg",
       "instruction": {
         "en": "Plug in the smart plug. A new plug is added automatically; otherwise press the Z-button 3 times quickly. The LED blinks fast in blue.",
-        "nl": "Steek de stekker in het stopcontact. Een nieuwe stekker wordt automatisch toegevoegd; druk anders 3 keer snel op de Z-knop. De LED knippert snel blauw."
+        "nl": "Steek de stekker in het stopcontact. Een nieuwe stekker wordt automatisch toegevoegd; druk anders 3 keer snel op de Z-knop. De LED knippert snel blauw.",
+        "de": "Stecke den Zwischenstecker ein. Ein neuer Stecker wird automatisch hinzugefügt; sonst drücke die Z-Taste 3-mal schnell. Die LED blinkt schnell blau.",
+        "fr": "Branchez la prise connectée. Une nouvelle prise est ajoutée automatiquement ; sinon appuyez 3 fois rapidement sur le bouton Z. La LED clignote rapidement en bleu.",
+        "it": "Inserisci la presa intelligente. Una presa nuova viene aggiunta automaticamente; altrimenti premi il pulsante Z 3 volte rapidamente. Il LED lampeggia rapidamente in blu.",
+        "sv": "Sätt i den smarta kontakten. En ny kontakt läggs till automatiskt; annars trycker du på Z-knappen 3 gånger snabbt. Lysdioden blinkar snabbt blått.",
+        "no": "Sett smartpluggen i stikkontakten. En ny plugg legges til automatisk; ellers trykker du på Z-knappen 3 ganger raskt. Lysdioden blinker raskt blått.",
+        "es": "Conecta el enchufe inteligente. Un enchufe nuevo se añade automáticamente; si no, pulsa el botón Z 3 veces rápidamente. El LED parpadea rápidamente en azul.",
+        "da": "Sæt det smarte stik i stikkontakten. Et nyt stik tilføjes automatisk; ellers skal du trykke på Z-knappen 3 gange hurtigt. LED’en blinker hurtigt blåt.",
+        "ru": "Вставьте умную розетку. Новая розетка добавляется автоматически; иначе нажмите кнопку Z 3 раза быстро. Светодиод быстро мигает синим.",
+        "pl": "Włóż inteligentne gniazdko do kontaktu. Nowe gniazdko jest dodawane automatycznie; w przeciwnym razie naciśnij przycisk Z 3 razy szybko. Dioda LED szybko miga na niebiesko.",
+        "ko": "스마트 플러그를 콘센트에 꽂으세요. 새 플러그는 자동으로 추가되며, 그렇지 않으면 Z 버튼을 빠르게 3번 누르세요. LED가 파란색으로 빠르게 깜박입니다.",
+        "ar": "صل القابس الذكي بالمقبس. يُضاف القابس الجديد تلقائيًا؛ وإلا فاضغط زر Z ثلاث مرات بسرعة. يومض مؤشر LED بسرعة باللون الأزرق."
       }
     },
     "unlearnmode": {
       "image": "/drivers/HKZW-SO0x/assets/learnmode.svg",
       "instruction": {
         "en": "Press the Z-button 3 times quickly. The LED blinks orange and then stays orange for 3 seconds when the plug is removed.\nFactory reset (only when Homey can no longer reach the plug): hold the Z-button for more than 20 seconds. The LED turns yellow for 2 seconds when the reset is done.",
-        "nl": "Druk 3 keer snel op de Z-knop. De LED knippert oranje en blijft daarna 3 seconden oranje als de stekker is verwijderd.\nFabrieksreset (alleen als Homey de stekker niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED wordt 2 seconden geel als de reset klaar is."
+        "nl": "Druk 3 keer snel op de Z-knop. De LED knippert oranje en blijft daarna 3 seconden oranje als de stekker is verwijderd.\nFabrieksreset (alleen als Homey de stekker niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt. De LED wordt 2 seconden geel als de reset klaar is.",
+        "de": "Drücke die Z-Taste 3-mal schnell. Die LED blinkt orange und leuchtet dann 3 Sekunden orange, wenn der Stecker entfernt ist.\nWerksreset (nur wenn Homey den Stecker nicht mehr erreicht): Halte die Z-Taste länger als 20 Sekunden gedrückt. Die LED leuchtet 2 Sekunden gelb, wenn der Reset abgeschlossen ist.",
+        "fr": "Appuyez 3 fois rapidement sur le bouton Z. La LED clignote en orange puis reste orange 3 secondes quand la prise est supprimée.\nRéinitialisation d’usine (uniquement si Homey ne joint plus la prise) : maintenez le bouton Z plus de 20 secondes. La LED devient jaune 2 secondes quand la réinitialisation est terminée.",
+        "it": "Premi il pulsante Z 3 volte rapidamente. Il LED lampeggia in arancione e poi resta arancione 3 secondi quando la presa è rimossa.\nRipristino di fabbrica (solo se Homey non raggiunge più la presa): tieni premuto il pulsante Z per più di 20 secondi. Il LED diventa giallo per 2 secondi quando il ripristino è completato.",
+        "sv": "Tryck på Z-knappen 3 gånger snabbt. Lysdioden blinkar orange och lyser sedan orange i 3 sekunder när kontakten har tagits bort.\nFabriksåterställning (bara när Homey inte längre når kontakten): håll Z-knappen intryckt i mer än 20 sekunder. Lysdioden lyser gult i 2 sekunder när återställningen är klar.",
+        "no": "Trykk på Z-knappen 3 ganger raskt. Lysdioden blinker oransje og lyser deretter oransje i 3 sekunder når pluggen er fjernet.\nFabrikktilbakestilling (bare når Homey ikke lenger når pluggen): hold Z-knappen inne i mer enn 20 sekunder. Lysdioden lyser gult i 2 sekunder når tilbakestillingen er ferdig.",
+        "es": "Pulsa el botón Z 3 veces rápidamente. El LED parpadea en naranja y luego queda naranja 3 segundos cuando el enchufe se ha eliminado.\nRestablecimiento de fábrica (solo si Homey ya no alcanza el enchufe): mantén pulsado el botón Z más de 20 segundos. El LED se pone amarillo 2 segundos cuando el restablecimiento ha terminado.",
+        "da": "Tryk på Z-knappen 3 gange hurtigt. LED’en blinker orange og lyser derefter orange i 3 sekunder, når stikket er fjernet.\nFabriksnulstilling (kun når Homey ikke længere kan nå stikket): hold Z-knappen inde i mere end 20 sekunder. LED’en lyser gult i 2 sekunder, når nulstillingen er færdig.",
+        "ru": "Нажмите кнопку Z 3 раза быстро. Светодиод мигает оранжевым, а затем горит оранжевым 3 секунды, когда розетка удалена.\nСброс к заводским настройкам (только если Homey больше не видит розетку): удерживайте кнопку Z более 20 секунд. Светодиод загорается жёлтым на 2 секунды, когда сброс завершён.",
+        "pl": "Naciśnij przycisk Z 3 razy szybko. Dioda LED miga na pomarańczowo, a potem świeci na pomarańczowo przez 3 sekundy, gdy gniazdko zostanie usunięte.\nReset fabryczny (tylko gdy Homey nie łączy się już z gniazdkiem): przytrzymaj przycisk Z dłużej niż 20 sekund. Dioda LED świeci na żółto przez 2 sekundy po zakończeniu resetu.",
+        "ko": "Z 버튼을 빠르게 3번 누르세요. 플러그가 제거되면 LED가 주황색으로 깜박인 후 3초 동안 주황색으로 켜져 있습니다.\n공장 초기화(Homey가 더 이상 플러그에 연결할 수 없을 때만): Z 버튼을 20초 이상 누르세요. 초기화가 끝나면 LED가 2초 동안 노란색으로 켜집니다.",
+        "ar": "اضغط زر Z ثلاث مرات بسرعة. يومض مؤشر LED بالبرتقالي ثم يبقى برتقاليًا 3 ثوانٍ عند إزالة القابس.\nإعادة ضبط المصنع (فقط عندما يتعذر على Homey الوصول إلى القابس): اضغط مع الاستمرار على زر Z لأكثر من 20 ثانية. يضيء مؤشر LED بالأصفر ثانيتين عند انتهاء إعادة الضبط."
       }
     },
     "associationGroups": [
@@ -39,7 +77,18 @@
       "1": {
         "hint": {
           "en": "Lifeline: switch state and meter reports to Homey. Keep Homey (node 1) in this group.",
-          "nl": "Lifeline: schakel- en meterrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
+          "nl": "Lifeline: schakel- en meterrapporten naar Homey. Laat Homey (node 1) in deze groep staan.",
+          "de": "Lifeline: Schaltzustand- und Zählerberichte an Homey. Lass Homey (Node 1) in dieser Gruppe.",
+          "fr": "Lifeline : rapports d’état de commutation et de compteur vers Homey. Laissez Homey (nœud 1) dans ce groupe.",
+          "it": "Lifeline: report di stato di commutazione e del contatore a Homey. Lascia Homey (nodo 1) in questo gruppo.",
+          "sv": "Lifeline: kopplingsläge- och mätarrapporter till Homey. Behåll Homey (nod 1) i den här gruppen.",
+          "no": "Lifeline: koblingstilstand- og målerrapporter til Homey. Behold Homey (node 1) i denne gruppen.",
+          "es": "Lifeline: informes de estado de conmutación y de contador a Homey. Deja Homey (nodo 1) en este grupo.",
+          "da": "Lifeline: koblingstilstand- og målerrapporter til Homey. Behold Homey (node 1) i denne gruppe.",
+          "ru": "Lifeline: отчёты о состоянии переключения и счётчике для Homey. Оставьте Homey (узел 1) в этой группе.",
+          "pl": "Lifeline: raporty stanu przełączenia i licznika do Homey. Pozostaw Homey (węzeł 1) w tej grupie.",
+          "ko": "Lifeline: 스위치 상태 및 계량 보고를 Homey로 보냅니다. Homey(노드 1)를 이 그룹에 그대로 두세요.",
+          "ar": "Lifeline: تقارير حالة التبديل والعداد إلى Homey. أبقِ Homey (العقدة 1) في هذه المجموعة."
         }
       }
     }

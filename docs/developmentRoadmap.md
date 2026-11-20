@@ -65,7 +65,7 @@ and Node 22.
 | Lint clean | ✅ | `hasOwnProperty` → `Object.prototype.hasOwnProperty.call`, tabs, unused `Homey` imports, class names |
 | Wrong texts | ✅ | MS01 `productDocumentation` links to the **HKZW-SO05** manual; English labels in Dutch (MS01 "blinde tijd", "Batterij rapportage interval", PIR hint; FLD01 "Overstromings alarm…"; SO0x option 2 of parameter 24); SO0x parameter 24 marks option 0 as "(default)" while the default is 1; MS01 temperature threshold label says °C, the unit is 0.1 °C; pairing texts of SCN01 / SCN04 say "O button" (manual: Z-button); `.homeychangelog.json` 1.3.0 and 1.3.1 have the same text |
 | Migration of existing devices (decision 1) | ✅ 🔍 | one-time step in `onNodeInit`, guarded by a store flag (`migration_1_4_0`, `lib/migrateSettings.js`): copy the stored values of the old setting ids to the new ids and write the correct parameters. FLD01: 17 = `flooding_alarm` (on), 19 = `temperature_interval`, 20 / 22 = old `temperature_alarm_high` / `_low` × 10 (21 is not written: the device default is unclear). If Homey has dropped the old setting values, the defaults are written. A failed write leaves the flag unset and is retried at the next start; the values are copied only once. SCN01 / SCN04: 254 = 0 (unlock). Battery devices receive it at the next wake-up; log the result, never block `onNodeInit` |
-| Translations (decision 3) | open | all Homey languages as the Aqara and DoorBird apps (da, de, es, fr, it, ko, nl, no, pl, ru, sv), including the pairing texts, setting hints and flow cards (now en / partly nl) |
+| Translations (decision 3) | ✅ | all Homey languages as the Aqara and DoorBird apps (da, de, es, fr, it, ko, nl, no, pl, ru, sv), including the pairing texts, setting hints and flow cards (now en / partly nl) |
 | SO0x power threshold default | ✅ | `Power_Threshold_W` default 0 (off); the hint, the manuals and Z-Wave JS say 50 W. Only the default for new devices changes |
 | Hints and model numbers | 🚧 | factory reset (hold Z-button 20 s) in the hints; model numbers in the changelog (Aqara changelog style) |
 
@@ -190,7 +190,7 @@ Homey).
 | 1.6 | 1 | `.catch()`, dim duration encoding (`Buffer.from` done in 0.3) | no |
 | 1.7 | 1 | SO0x: no `approximated`, threshold default 50 W | no |
 | 1.8 | 1 | texts, hints (factory reset, Z-button), MS01 manual link | no |
-| 1.9 | 1 | translations in all Homey languages | no |
+| 1.9 | 1 | translations in all Homey languages (also ar, as the Remotec app), store readme per language | no |
 | 1.10 | 1 | changelog with model numbers, version bump v1.4.0, test version in the App Store, request testers in topic #162 | no |
 | 2.1 | 2 | `lib/HankSceneController`, `lib/HankBatterySensor`, card listeners to driver `onInit` | no |
 | 2.2 | 2 | scene duplicate filter, `wakeUpInterval: 0` on SCN01 / SCN04, battery `INTERNAL` (SCN04), hints (beeps, range test, `<node>.1` associations) | SCN01 / SCN04 |

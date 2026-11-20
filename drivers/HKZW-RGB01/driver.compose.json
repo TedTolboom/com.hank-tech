@@ -1,9 +1,25 @@
 {
   "name": {
-    "en": "RGB Color Bulb"
+    "en": "RGB Color Bulb",
+    "nl": "RGB-kleurenlamp",
+    "de": "RGB-Farblampe",
+    "fr": "Ampoule couleur RGB",
+    "it": "Lampadina a colori RGB",
+    "sv": "RGB-färglampa",
+    "no": "RGB-fargepære",
+    "es": "Bombilla de color RGB",
+    "da": "RGB-farvepære",
+    "ru": "Цветная RGB-лампа",
+    "pl": "Kolorowa żarówka RGB",
+    "ko": "RGB 컬러 전구",
+    "ar": "مصباح ملوّن RGB"
   },
-  "platforms": ["local"],
-	"connectivity": [ "zwave" ],
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "zwave"
+  ],
   "zwave": {
     "manufacturerId": [
       520
@@ -22,14 +38,36 @@
       "image": "/drivers/HKZW-RGB01/assets/learnmode.svg",
       "instruction": {
         "en": "Screw in the bulb and switch it on. Switch the wall switch off and on 3 times within 3 seconds, ending with on. The bulb blinks fast in blue (or green when added securely) and then stays on for 3 seconds.",
-        "nl": "Draai de lamp in en zet hem aan. Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel blauw (of groen bij een beveiligde koppeling) en blijft daarna 3 seconden aan."
+        "nl": "Draai de lamp in en zet hem aan. Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel blauw (of groen bij een beveiligde koppeling) en blijft daarna 3 seconden aan.",
+        "de": "Schraube die Lampe ein und schalte sie ein. Schalte den Wandschalter innerhalb von 3 Sekunden 3-mal aus und ein, zuletzt auf ein. Die Lampe blinkt schnell blau (grün bei sicherer Kopplung) und leuchtet dann 3 Sekunden.",
+        "fr": "Vissez l’ampoule et allumez-la. Éteignez et rallumez l’interrupteur mural 3 fois en 3 secondes, en terminant sur allumé. L’ampoule clignote rapidement en bleu (en vert pour un ajout sécurisé) puis reste allumée 3 secondes.",
+        "it": "Avvita la lampadina e accendila. Spegni e riaccendi l’interruttore a parete 3 volte entro 3 secondi, terminando su acceso. La lampadina lampeggia rapidamente in blu (in verde con aggiunta sicura) e poi resta accesa 3 secondi.",
+        "sv": "Skruva i lampan och tänd den. Slå av och på väggbrytaren 3 gånger inom 3 sekunder och avsluta med på. Lampan blinkar snabbt blått (grönt vid säker anslutning) och lyser sedan i 3 sekunder.",
+        "no": "Skru inn pæren og slå den på. Slå veggbryteren av og på 3 ganger innen 3 sekunder, og avslutt med på. Pæren blinker raskt blått (grønt ved sikker tilkobling) og lyser deretter i 3 sekunder.",
+        "es": "Enrosca la bombilla y enciéndela. Apaga y enciende el interruptor de pared 3 veces en 3 segundos, terminando en encendido. La bombilla parpadea rápidamente en azul (en verde al añadirla de forma segura) y luego queda encendida 3 segundos.",
+        "da": "Skru pæren i, og tænd den. Slå vægkontakten fra og til 3 gange inden for 3 sekunder, og slut med til. Pæren blinker hurtigt blåt (grønt ved sikker tilføjelse) og lyser derefter i 3 sekunder.",
+        "ru": "Вкрутите лампу и включите её. Выключите и включите настенный выключатель 3 раза за 3 секунды, закончив во включённом положении. Лампа быстро мигает синим (зелёным при защищённом добавлении), а затем горит 3 секунды.",
+        "pl": "Wkręć żarówkę i włącz ją. Wyłącz i włącz wyłącznik ścienny 3 razy w ciągu 3 sekund, kończąc na włączonym. Żarówka szybko miga na niebiesko (na zielono przy bezpiecznym dodaniu), a potem świeci przez 3 sekundy.",
+        "ko": "전구를 끼우고 켜세요. 벽 스위치를 3초 안에 3번 껐다 켜고, 마지막은 켠 상태로 두세요. 전구가 파란색(보안 추가 시 초록색)으로 빠르게 깜박인 후 3초 동안 켜져 있습니다.",
+        "ar": "ركّب المصباح وشغّله. أطفئ مفتاح الحائط وشغّله 3 مرات خلال 3 ثوانٍ، وانتهِ بوضع التشغيل. يومض المصباح بسرعة باللون الأزرق (أو الأخضر عند الإضافة الآمنة) ثم يبقى مضاءً 3 ثوانٍ."
       }
     },
     "unlearnmode": {
       "image": "/drivers/HKZW-RGB01/assets/learnmode.svg",
       "instruction": {
         "en": "Switch the wall switch off and on 3 times within 3 seconds, ending with on. The bulb blinks fast in orange and then stays on in warm white. This also resets the bulb to its factory settings.",
-        "nl": "Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel oranje en blijft daarna warmwit aan. Hiermee wordt de lamp ook teruggezet naar de fabrieksinstellingen."
+        "nl": "Zet de wandschakelaar binnen 3 seconden 3 keer uit en aan, en eindig met aan. De lamp knippert snel oranje en blijft daarna warmwit aan. Hiermee wordt de lamp ook teruggezet naar de fabrieksinstellingen.",
+        "de": "Schalte den Wandschalter innerhalb von 3 Sekunden 3-mal aus und ein, zuletzt auf ein. Die Lampe blinkt schnell orange und leuchtet dann warmweiß. Dadurch wird die Lampe auch auf die Werkseinstellungen zurückgesetzt.",
+        "fr": "Éteignez et rallumez l’interrupteur mural 3 fois en 3 secondes, en terminant sur allumé. L’ampoule clignote rapidement en orange puis reste allumée en blanc chaud. L’ampoule revient aussi à ses réglages d’usine.",
+        "it": "Spegni e riaccendi l’interruttore a parete 3 volte entro 3 secondi, terminando su acceso. La lampadina lampeggia rapidamente in arancione e poi resta accesa in bianco caldo. In questo modo la lampadina torna anche alle impostazioni di fabbrica.",
+        "sv": "Slå av och på väggbrytaren 3 gånger inom 3 sekunder och avsluta med på. Lampan blinkar snabbt orange och lyser sedan varmvitt. Detta återställer också lampan till fabriksinställningarna.",
+        "no": "Slå veggbryteren av og på 3 ganger innen 3 sekunder, og avslutt med på. Pæren blinker raskt oransje og lyser deretter varmhvitt. Dette tilbakestiller også pæren til fabrikkinnstillingene.",
+        "es": "Apaga y enciende el interruptor de pared 3 veces en 3 segundos, terminando en encendido. La bombilla parpadea rápidamente en naranja y luego queda encendida en blanco cálido. Esto también restablece la bombilla a los valores de fábrica.",
+        "da": "Slå vægkontakten fra og til 3 gange inden for 3 sekunder, og slut med til. Pæren blinker hurtigt orange og lyser derefter varmhvidt. Dette nulstiller også pæren til fabriksindstillingerne.",
+        "ru": "Выключите и включите настенный выключатель 3 раза за 3 секунды, закончив во включённом положении. Лампа быстро мигает оранжевым, а затем горит тёплым белым. Это также сбрасывает лампу к заводским настройкам.",
+        "pl": "Wyłącz i włącz wyłącznik ścienny 3 razy w ciągu 3 sekund, kończąc na włączonym. Żarówka szybko miga na pomarańczowo, a potem świeci ciepłą bielą. Przywraca to też ustawienia fabryczne żarówki.",
+        "ko": "벽 스위치를 3초 안에 3번 껐다 켜고, 마지막은 켠 상태로 두세요. 전구가 주황색으로 빠르게 깜박인 후 따뜻한 흰색으로 켜져 있습니다. 이렇게 하면 전구도 공장 설정으로 초기화됩니다.",
+        "ar": "أطفئ مفتاح الحائط وشغّله 3 مرات خلال 3 ثوانٍ، وانتهِ بوضع التشغيل. يومض المصباح بسرعة باللون البرتقالي ثم يبقى مضاءً بالأبيض الدافئ. يعيد هذا أيضًا المصباح إلى إعدادات المصنع."
       }
     },
     "associationGroups": [
@@ -39,7 +77,18 @@
       "1": {
         "hint": {
           "en": "Lifeline: state reports to Homey. Keep Homey (node 1) in this group.",
-          "nl": "Lifeline: statusrapporten naar Homey. Laat Homey (node 1) in deze groep staan."
+          "nl": "Lifeline: statusrapporten naar Homey. Laat Homey (node 1) in deze groep staan.",
+          "de": "Lifeline: Statusberichte an Homey. Lass Homey (Node 1) in dieser Gruppe.",
+          "fr": "Lifeline : rapports d’état vers Homey. Laissez Homey (nœud 1) dans ce groupe.",
+          "it": "Lifeline: report di stato a Homey. Lascia Homey (nodo 1) in questo gruppo.",
+          "sv": "Lifeline: statusrapporter till Homey. Behåll Homey (nod 1) i den här gruppen.",
+          "no": "Lifeline: statusrapporter til Homey. Behold Homey (node 1) i denne gruppen.",
+          "es": "Lifeline: informes de estado a Homey. Deja Homey (nodo 1) en este grupo.",
+          "da": "Lifeline: statusrapporter til Homey. Behold Homey (node 1) i denne gruppe.",
+          "ru": "Lifeline: отчёты о состоянии для Homey. Оставьте Homey (узел 1) в этой группе.",
+          "pl": "Lifeline: raporty stanu do Homey. Pozostaw Homey (węzeł 1) w tej grupie.",
+          "ko": "Lifeline: 상태 보고를 Homey로 보냅니다. Homey(노드 1)를 이 그룹에 그대로 두세요.",
+          "ar": "Lifeline: تقارير الحالة إلى Homey. أبقِ Homey (العقدة 1) في هذه المجموعة."
         }
       }
     }

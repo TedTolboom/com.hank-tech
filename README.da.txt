@@ -1,0 +1,3 @@
+Styr dine flows med Z-Wave-enheder fra Hank: scenecontrollere, sensorer, et smart stik og en RGB-pære.
+
+Scenecontrollerne HKZW-SCN01 og HKZW-SCN04 starter flows med 1 eller 4 knapper, der hver reagerer på tryk, hold inde og slip. Dør-/vinduessensoren HKZW-DWS01, oversvømmelsessensoren HKZW-FLD01, multisensoren HKZW-MS01 og bevægelsessensoren HKZW-MS02 rapporterer kontakt, vand, bevægelse, temperatur, luftfugtighed, lysstyrke og sabotage. Det smarte stik HKZW-SO0x kobler og måler effekt, energi, spænding og strøm, og RGB-pæren HKZW-RGB01 kan dæmpes og indstilles til en farve eller en hvid tone.

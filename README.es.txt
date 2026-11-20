@@ -1,0 +1,3 @@
+Controla tus flujos con dispositivos Z-Wave de Hank: controladores de escenas, sensores, un enchufe inteligente y una bombilla RGB.
+
+Los controladores de escenas HKZW-SCN01 y HKZW-SCN04 inician flujos con 1 o 4 botones que reaccionan cada uno al pulsar, mantener y soltar. El sensor de puerta/ventana HKZW-DWS01, el sensor de inundación HKZW-FLD01, el multisensor HKZW-MS01 y el sensor de movimiento HKZW-MS02 informan de contacto, agua, movimiento, temperatura, humedad, luminosidad y manipulación. El enchufe inteligente HKZW-SO0x conmuta y mide potencia, energía, tensión y corriente, y la bombilla RGB HKZW-RGB01 se puede regular y ajustar a un color o a un tono de blanco.
