@@ -39,9 +39,9 @@ class FloodSensorFLD01 extends ZwaveDevice {
     this.registerCapability('alarm_battery', 'BATTERY');
     this.registerCapability('measure_battery', 'BATTERY');
 
-    // register a settings parser
-    this.registerSetting('temperature_alarm_high', value => value * 10);
-    this.registerSetting('temperature_alarm_low', value => value * 10);
+    // the temperature alarm thresholds are sent in 0.1 °C (parameters 20 and 22)
+    this.registerSetting('high_temperature_alarm_value', value => Math.round(value * 10));
+    this.registerSetting('low_temperature_alarm_value', value => Math.round(value * 10));
   }
 
 }

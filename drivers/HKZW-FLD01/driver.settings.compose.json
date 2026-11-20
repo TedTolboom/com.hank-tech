@@ -50,24 +50,20 @@
     }
   },
   {
-    "id": "flooding_alarm_interval",
+    "id": "flooding_alarm",
     "zwave": {
       "index": 17,
-      "size": 1,
-      "signed": false
+      "size": 1
     },
-    "type": "number",
-    "value": 5,
-    "attr": {
-      "min": 1,
-      "max": 255
-    },
+    "type": "checkbox",
+    "value": true,
     "label": {
-      "en": " Overstromings alarm rapportage interval (min)"
+      "en": "Flooding alarm",
+      "nl": "Overstromingsalarm"
     },
     "hint": {
-      "en": "The interval of sending flooding alarm report to association device (Group Lifeline). \nDefault: 5 min, Range: 1 - 255 min",
-      "nl": "Het interval waarop het overstromings alarm naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \nStandaard: 5 min, Bereik: 1 - 255 min"
+      "en": "Parameter 17. Turns the flooding alarm on or off.\nDefault: on",
+      "nl": "Parameter 17. Zet het overstromingsalarm aan of uit.\nStandaard: aan"
     }
   },
   {
@@ -101,54 +97,79 @@
       "max": 240
     },
     "label": {
-      "en": "Temperature report interval (min)",
-      "nl": "Temperature rapportage interval (min)"
+      "en": "Temperature report interval (× 10 min)",
+      "nl": "Temperatuur rapportage-interval (× 10 min)"
     },
     "hint": {
-      "en": "The interval of sending temperature report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the temperature level.\nDefault: 10 min, Range: 1 - 255 min",
-      "nl": "Het interval waarop temperatuur reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de temperatuur ongewijzigd is.\nStandaard: 10 min, Bereik: 1 - 255 min"
+      "en": "Parameter 19. The sensor measures the temperature every 10 minutes and reports a change of 1 °C. It also reports at least once per interval, in steps of 10 minutes.\nDefault: 144 (24 hours), range: 3 – 240 (30 minutes – 40 hours)",
+      "nl": "Parameter 19. De sensor meet de temperatuur elke 10 minuten en meldt een wijziging van 1 °C. Daarnaast meldt hij minstens één keer per interval, in stappen van 10 minuten.\nStandaard: 144 (24 uur), bereik: 3 – 240 (30 minuten – 40 uur)"
     }
   },
   {
-    "id": "temperature_alarm_high",
+    "id": "high_temperature_alarm_value",
     "zwave": {
-      "index": 19,
+      "index": 20,
       "size": 2
     },
     "type": "number",
     "value": 40,
     "attr": {
       "min": -55,
-      "max": 125
+      "max": 125,
+      "step": 0.1
+    },
+    "units": {
+      "en": "°C"
     },
     "label": {
-      "en": "Temperature alarm high threshold",
-      "nl": "Temperature alarm hoge grenswaarde"
+      "en": "High temperature alarm threshold",
+      "nl": "Drempel hoge-temperatuuralarm"
     },
     "hint": {
-      "en": "The high threshold of sending temperature alarm to association device (Group Lifeline). \nDefault: 40 degrees, Range: -55 - 125 degrees",
-      "nl": "Het hoge grenswaarde waarop temperatuur alarm naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \nStandaard: 40 graden, Bereik: -55 - 125 graden"
+      "en": "Parameter 20. Temperature above which the heat alarm is sent.\nDefault: 40 °C, range: -55 – 125 °C",
+      "nl": "Parameter 20. Temperatuur waarboven het hittealarm wordt verstuurd.\nStandaard: 40 °C, bereik: -55 – 125 °C"
     }
   },
   {
-    "id": "temperature_alarm_low",
+    "id": "low_temperature_alarm",
     "zwave": {
-      "index": 20,
+      "index": 21,
+      "size": 1
+    },
+    "type": "checkbox",
+    "value": true,
+    "label": {
+      "en": "Low temperature alarm",
+      "nl": "Lage-temperatuuralarm"
+    },
+    "hint": {
+      "en": "Parameter 21. Turns the low temperature alarm on or off.\nDefault: on",
+      "nl": "Parameter 21. Zet het lage-temperatuuralarm aan of uit.\nStandaard: aan"
+    }
+  },
+  {
+    "id": "low_temperature_alarm_value",
+    "zwave": {
+      "index": 22,
       "size": 2
     },
     "type": "number",
     "value": 0,
     "attr": {
       "min": -55,
-      "max": 125
+      "max": 125,
+      "step": 0.1
+    },
+    "units": {
+      "en": "°C"
     },
     "label": {
-      "en": "Temperature alarm lower threshold",
-      "nl": "Temperature alarm lage grenswaarde"
+      "en": "Low temperature alarm threshold",
+      "nl": "Drempel lage-temperatuuralarm"
     },
     "hint": {
-      "en": "The lower threshold of sending temperature alarm to association device (Group Lifeline). \nDefault: 0 degrees, \nRange: -55 - 125 degrees",
-      "nl": "Het lage grenswaarde waarop temperatuur alarm naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \nStandaard: 0 graden, \nBereik: -55 - 125 graden"
+      "en": "Parameter 22. Temperature below which the low temperature alarm is sent.\nDefault: 0 °C, range: -55 – 125 °C",
+      "nl": "Parameter 22. Temperatuur waaronder het lage-temperatuuralarm wordt verstuurd.\nStandaard: 0 °C, bereik: -55 – 125 °C"
     }
   },
   {
