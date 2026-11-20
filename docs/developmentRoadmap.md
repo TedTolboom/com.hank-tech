@@ -58,7 +58,7 @@ and Node 22.
 | Missing `.catch()` | ✅ | all `trigger()` calls (SCN01 / SCN04) and `setCapabilityValue()` in the RGB01 Basic report listener; an unhandled rejection can stop the app on Node 22 |
 | `new Buffer()` | ✅ | deprecated; `Buffer.from([...])` in `app.js` |
 | Dim level change: duration sent unconverted | ✅ | correction of the review: the card has `"duration": true`, so the duration is set; the app sent `duration / 1000` as is (fractions, > 127 s not in minutes, 0 s → factory default). Now encoded per Z-Wave (0 instant, 1 – 127 s, 0x80 – 0xFE = 1 – 127 min, 0xFF default). A failed command now fails the card instead of being swallowed by `.catch(this.error)` |
-| Smart plug `measure_power` marked approximated | open | `capabilitiesOptions.measure_power.approximated: true`, while the plug measures power. Remove it (the Energy tab then shows the measured value) |
+| Smart plug `measure_power` marked approximated | ✅ 🔍 | `capabilitiesOptions.measure_power.approximated: true` removed: the plug measures power. 🔍 check on a paired plug whether Homey drops the option for existing devices too, or only for new pairings |
 | `homey-zwavedriver` 2.1.10 → 2.2.6 | ✅ | no relevant lib changes (see above) |
 | Node.js 22 | ✅ | `compatibility >=12.9.0` and `engines.node >=22`, as the DoorBird app. Excludes Homey versions below 12.9.0 |
 | `package.json` | ✅ | version in sync with the app, `lint` script (`eslint .`), `start` script as the Aqara app (`homey app run`), `.eslintrc.json` as the Aqara app |
@@ -66,7 +66,7 @@ and Node 22.
 | Wrong texts | open | MS01 `productDocumentation` links to the **HKZW-SO05** manual; English labels in Dutch (MS01 "blinde tijd", "Batterij rapportage interval", PIR hint; FLD01 "Overstromings alarm…"; SO0x option 2 of parameter 24); SO0x parameter 24 marks option 0 as "(default)" while the default is 1; MS01 temperature threshold label says °C, the unit is 0.1 °C; pairing texts of SCN01 / SCN04 say "O button" (manual: Z-button); `.homeychangelog.json` 1.3.0 and 1.3.1 have the same text |
 | Migration of existing devices (decision 1) | ✅ 🔍 | one-time step in `onNodeInit`, guarded by a store flag (`migration_1_4_0`, `lib/migrateSettings.js`): copy the stored values of the old setting ids to the new ids and write the correct parameters. FLD01: 17 = `flooding_alarm` (on), 19 = `temperature_interval`, 20 / 22 = old `temperature_alarm_high` / `_low` × 10 (21 is not written: the device default is unclear). If Homey has dropped the old setting values, the defaults are written. A failed write leaves the flag unset and is retried at the next start; the values are copied only once. SCN01 / SCN04: 254 = 0 (unlock). Battery devices receive it at the next wake-up; log the result, never block `onNodeInit` |
 | Translations (decision 3) | open | all Homey languages as the Aqara and DoorBird apps (da, de, es, fr, it, ko, nl, no, pl, ru, sv), including the pairing texts, setting hints and flow cards (now en / partly nl) |
-| SO0x power threshold default | open | `Power_Threshold_W` default 0 (off); the hint, the manuals and Z-Wave JS say 50 W. Only the default for new devices changes |
+| SO0x power threshold default | ✅ | `Power_Threshold_W` default 0 (off); the hint, the manuals and Z-Wave JS say 50 W. Only the default for new devices changes |
 | Hints and model numbers | open | factory reset (hold Z-button 20 s) in the hints; model numbers in the changelog (Aqara changelog style) |
 
 ## Release 2 — v1.5.0: robustness

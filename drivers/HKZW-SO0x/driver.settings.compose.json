@@ -136,7 +136,7 @@
       "signed": false
     },
     "type": "number",
-    "value": 0,
+    "value": 50,
     "attr": {
       "min": 0,
       "max": 65535

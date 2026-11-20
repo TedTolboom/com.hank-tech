@@ -1874,11 +1874,6 @@
         "measure_current",
         "measure_voltage"
       ],
-      "capabilitiesOptions": {
-        "measure_power": {
-          "approximated": true
-        }
-      },
       "images": {
         "large": "/drivers/HKZW-SO0x/assets/images/large.png",
         "small": "/drivers/HKZW-SO0x/assets/images/small.png"
@@ -2022,7 +2017,7 @@
             "signed": false
           },
           "type": "number",
-          "value": 0,
+          "value": 50,
           "attr": {
             "min": 0,
             "max": 65535
