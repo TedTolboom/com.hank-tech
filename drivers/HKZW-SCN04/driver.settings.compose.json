@@ -1,19 +1,19 @@
 [
   {
-    "id": "enable_configuration",
+    "id": "lock_configuration",
     "zwave": {
       "index": 254,
       "size": 1
     },
     "type": "checkbox",
-    "value": true,
+    "value": false,
     "label": {
-      "en": "Enable configuration command",
-      "nl": "Configuration command inschakelen"
+      "en": "Lock configuration",
+      "nl": "Configuratie vergrendelen"
     },
     "hint": {
-      "en": "Lock/unlock all configuration parameters.",
-      "nl": "In or uitschakelen van alle configuratie parameters."
+      "en": "Parameter 254. When on, the scene controller rejects changes of its configuration parameters. Wake it up (hold the Z-button 3 seconds) before saving.\nDefault: off",
+      "nl": "Parameter 254. Als dit aan staat, weigert de scènecontroller wijzigingen van zijn configuratieparameters. Maak hem wakker (houd de Z-knop 3 seconden ingedrukt) voordat je opslaat.\nStandaard: uit"
     }
   }
 ]
