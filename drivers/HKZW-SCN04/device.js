@@ -45,9 +45,11 @@ class SceneControllerSCN04 extends ZwaveDevice {
         };
         this.log('Triggering sequence:', rawReport['Sequence Number'], 'remoteValue', remoteValue);
         // Trigger the trigger card with 2 dropdown options
-        triggerSceneSCN04.trigger(this, null, remoteValue);
+        triggerSceneSCN04.trigger(this, null, remoteValue)
+          .catch(err => this.error('SCN04_scene trigger failed', err));
         // Trigger the trigger card with tokens
-        triggerButton.trigger(this, remoteValue, null);
+        triggerButton.trigger(this, remoteValue, null)
+          .catch(err => this.error('SCN_button trigger failed', err));
       }
     });
   }

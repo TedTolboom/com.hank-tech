@@ -16,34 +16,53 @@ class HankZwave extends Homey.App {
       .registerRunListener(this._actionStopDimLevelChangeRunListener.bind(this));
   }
 
-  async _actionStartDimLevelChangeRunListener(args, state) {
-    if (!Object.prototype.hasOwnProperty.call(args, 'direction')) return Promise.reject(new Error('direction_property_missing'));
-    args.device.log('FlowCardAction triggered to start dim level change in direction', args.direction);
+  async _actionStartDimLevelChangeRunListener(args) {
+    if (!Object.prototype.hasOwnProperty.call(args, 'direction')) throw new Error('direction_property_missing');
+    const switchMultilevel = args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL;
+    if (!switchMultilevel) throw new Error('unknown_error');
 
-    const nodeCommandClassVersion = parseInt(args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.version, 10);
+    const dimmingDuration = HankZwave.dimmingDuration(args.duration);
+    args.device.log('FlowCardAction triggered to start dim level change in direction', args.direction, 'duration', dimmingDuration);
 
     // decreasing: Up/Down bit set (and Inc/Dec "none" from version 3); increasing: only Ignore Start Level
-    const decreasingFlags = nodeCommandClassVersion > 2 ? 0x68 : 0x60;
+    const decreasingFlags = parseInt(switchMultilevel.version, 10) > 2 ? 0x68 : 0x60;
     const startLevelChangeObj = {
       Properties1: Buffer.from([args.direction === '1' ? decreasingFlags : 0x20]),
       'Start Level': 0,
-      'Dimming Duration': args.duration / 1000 || 255, // if no duration has been set, use factory default (255),
+      'Dimming Duration': dimmingDuration,
       'Step Size': 1,
     };
 
-    if (args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL) {
-      return args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.SWITCH_MULTILEVEL_START_LEVEL_CHANGE(startLevelChangeObj).catch(this.error);
-    }
-    return Promise.reject(new Error('unknown_error'));
+    return switchMultilevel.SWITCH_MULTILEVEL_START_LEVEL_CHANGE(startLevelChangeObj)
+      .catch(err => {
+        args.device.error('start dim level change failed', err);
+        throw err;
+      });
   }
 
-  async _actionStopDimLevelChangeRunListener(args, state) {
+  async _actionStopDimLevelChangeRunListener(args) {
+    const switchMultilevel = args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL;
+    if (!switchMultilevel) throw new Error('unknown_error');
     args.device.log('FlowCardAction triggered to stop dim level change');
 
-    if (args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL) {
-      return args.device.node.CommandClass.COMMAND_CLASS_SWITCH_MULTILEVEL.SWITCH_MULTILEVEL_STOP_LEVEL_CHANGE({}).catch(this.error);
-    }
-    return Promise.reject(new Error('unknown_error'));
+    return switchMultilevel.SWITCH_MULTILEVEL_STOP_LEVEL_CHANGE({})
+      .catch(err => {
+        args.device.error('stop dim level change failed', err);
+        throw err;
+      });
+  }
+
+  /**
+   * Z-Wave dimming duration from the duration of the flow card (ms): 0x00 instant,
+   * 0x01 - 0x7F = 1 - 127 s, 0x80 - 0xFE = 1 - 127 min, 0xFF = factory default (no duration set).
+   * @param {number} [durationMs]
+   * @returns {number}
+   */
+  static dimmingDuration(durationMs) {
+    if (typeof durationMs !== 'number' || Number.isNaN(durationMs) || durationMs < 0) return 0xFF;
+    const seconds = Math.round(durationMs / 1000);
+    if (seconds <= 127) return seconds;
+    return Math.min(0x7F + Math.round(seconds / 60), 0xFE);
   }
 
 }

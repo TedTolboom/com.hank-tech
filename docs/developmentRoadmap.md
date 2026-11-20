@@ -55,9 +55,9 @@ and Node 22.
 | SCN01 / SCN04 configuration lock is inverted | ✅ | parameter 254: 0 unlock, **1 lock**, default 0 (manual, Z-Wave JS). The app shows a checkbox "Enable configuration command" with default **true**, so it writes 1 and locks the configuration. Replace with a checkbox "Lock configuration" (new id, default false) |
 | MS01 `alarm_tamper` never updates | ✅ 🔍 | registered on `SENSOR_MULTILEVEL`, for which `homey-zwavedriver` has no `alarm_tamper` parser: the capability stays empty. Use `NOTIFICATION` with the tamper parser of the MS02 / FLD01 (Event 3 / 9) 🔍 |
 | Trigger card "The battery alarm turned on" is never triggered | ✅ | `battery_alarm` (SCN01 / SCN04) has no `trigger()` anywhere; the system `alarm_battery` card does the same. Trigger it from a capability listener on `alarm_battery` and mark it `deprecated` |
-| Missing `.catch()` | open | all `trigger()` calls (SCN01 / SCN04) and `setCapabilityValue()` in the RGB01 Basic report listener; an unhandled rejection can stop the app on Node 22 |
+| Missing `.catch()` | ✅ | all `trigger()` calls (SCN01 / SCN04) and `setCapabilityValue()` in the RGB01 Basic report listener; an unhandled rejection can stop the app on Node 22 |
 | `new Buffer()` | ✅ | deprecated; `Buffer.from([...])` in `app.js` |
-| Dim level change: duration is never set | open | `action_dim_startLevelChange` reads `args.duration`, but the card has no duration argument: always the factory default (255). Add an optional duration argument or drop the code path |
+| Dim level change: duration sent unconverted | ✅ | correction of the review: the card has `"duration": true`, so the duration is set; the app sent `duration / 1000` as is (fractions, > 127 s not in minutes, 0 s → factory default). Now encoded per Z-Wave (0 instant, 1 – 127 s, 0x80 – 0xFE = 1 – 127 min, 0xFF default). A failed command now fails the card instead of being swallowed by `.catch(this.error)` |
 | Smart plug `measure_power` marked approximated | open | `capabilitiesOptions.measure_power.approximated: true`, while the plug measures power. Remove it (the Energy tab then shows the measured value) |
 | `homey-zwavedriver` 2.1.10 → 2.2.6 | ✅ | no relevant lib changes (see above) |
 | Node.js 22 | ✅ | `compatibility >=12.9.0` and `engines.node >=22`, as the DoorBird app. Excludes Homey versions below 12.9.0 |
@@ -131,7 +131,7 @@ no custom capabilities.
 | `battery_alarm` | trigger (app level, SCN01 / SCN04) | `alarm_battery_true` | release 1: trigger it from a capability listener on `alarm_battery` (only on false → true), so existing flows run again; `"deprecated": true`, so it disappears from the card list |
 | `SCN01_scene`, `SCN04_scene` | trigger with button + key attribute dropdowns | none (the `button` capability is an action capability, class `sensor` has no cards) | keep; card listener to the driver `onInit` (release 2) |
 | `SCN_button` | trigger with button / scene tokens | none | keep |
-| `action_dim_startLevelChange`, `action_dim_stopLevelChange` | actions (RGB01) | none (`dim_relative` is a step, not a level change) | keep; fix the duration argument (release 1) |
+| `action_dim_startLevelChange`, `action_dim_stopLevelChange` | actions (RGB01) | none (`dim_relative` is a step, not a level change) | keep; fix the duration encoding (release 1) |
 | `SO0x_reset_meter` | action | none | keep; card listener to the driver `onInit` (release 2) |
 
 No migration to a major version is needed (unlike the Remotec AC capabilities): only `battery_alarm` overlaps, and it
@@ -187,7 +187,7 @@ Homey).
 | 1.3 | 1 | migration of existing devices (FLD01 values, SCN unlock) | no (🔍 confirm with a tester) |
 | 1.4 | 1 | MS01 `alarm_tamper` via `NOTIFICATION` | no (🔍) |
 | 1.5 | 1 | `battery_alarm` triggered from `alarm_battery`, `deprecated` | no |
-| 1.6 | 1 | `.catch()`, `Buffer.from`, dim duration argument | no |
+| 1.6 | 1 | `.catch()`, dim duration encoding (`Buffer.from` done in 0.3) | no |
 | 1.7 | 1 | SO0x: no `approximated`, threshold default 50 W | no |
 | 1.8 | 1 | texts, hints (factory reset, Z-button), MS01 manual link | no |
 | 1.9 | 1 | translations in all Homey languages | no |
