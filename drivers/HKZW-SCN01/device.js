@@ -53,5 +53,19 @@ class SceneControllerSCN01 extends ZwaveDevice {
     });
   }
 
+  /**
+   * The app card "The battery alarm turned on" (battery_alarm) duplicates the system card of
+   * alarm_battery and was never triggered. It is deprecated, but triggered here so existing flows run.
+   */
+  async setCapabilityValue(capabilityId, value) {
+    const previous = this.getCapabilityValue(capabilityId);
+    await super.setCapabilityValue(capabilityId, value);
+    if (capabilityId === 'alarm_battery' && value === true && previous !== true) {
+      this.homey.flow.getDeviceTriggerCard('battery_alarm').trigger(this)
+        .catch(err => this.error('battery_alarm trigger failed', err));
+    }
+  }
+
 }
+
 module.exports = SceneControllerSCN01;
