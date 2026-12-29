@@ -1,31 +1,31 @@
 {
 	"name": "com.hank-tech",
-	"version": "1.0.0",
+	"version": "1.4.0",
 	"description": "This app adds support for the Z-wave devices made by [HANK](http://www.hank-tech.com).",
 	"main": "app.js",
-	"requires": true,
+	"dependencies": {
+		"homey-zwavedriver": "^2.2.6"
+	},
 	"devDependencies": {
 		"eslint": "^6.8.0",
 		"eslint-config-athom": "^2.1.0"
 	},
 	"scripts": {
-		"run": "homeyConfig compose && athom project --run",
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"lint": "eslint .",
+		"start": "homey app run",
+		"validate": "homey app validate --level publish"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/TedTolboom/com.hank-tech.git"
 	},
 	"engines": {
-		"node": ">=12.16.1"
+		"node": ">=22"
 	},
 	"author": "Ted Tolboom",
-	"license": "ISC",
+	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/TedTolboom/com.hank-tech/issues"
 	},
-	"homepage": "https://forum.athom.com/discussion/3708/",
-	"dependencies": {
-		"homey-zwavedriver": "^2.1.10"
-	}
+	"homepage": "https://community.homey.app/t/162"
 }

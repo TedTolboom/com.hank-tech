@@ -1,0 +1,3 @@
+Styr dina flöden med Z-Wave-enheter från Hank: scenkontroller, sensorer, en smart kontakt och en RGB-lampa.
+
+Scenkontrollerna HKZW-SCN01 och HKZW-SCN04 startar flöden med 1 eller 4 knappar som var och en reagerar på tryck, intryckt läge och släpp. Dörr-/fönstersensorn HKZW-DWS01, översvämningssensorn HKZW-FLD01, multisensorn HKZW-MS01 och rörelsesensorn HKZW-MS02 rapporterar kontakt, vatten, rörelse, temperatur, luftfuktighet, ljusstyrka och sabotage. Den smarta kontakten HKZW-SO0x kopplar och mäter effekt, energi, spänning och ström, och RGB-lampan HKZW-RGB01 kan dimras och ställas in på en färg eller en vit ton.

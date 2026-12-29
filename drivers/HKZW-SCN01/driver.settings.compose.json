@@ -1,19 +1,41 @@
 [
   {
-    "id": "enable_configuration",
+    "id": "lock_configuration",
     "zwave": {
       "index": 254,
       "size": 1
     },
     "type": "checkbox",
-    "value": true,
+    "value": false,
     "label": {
-      "en": "Enable configuration command",
-      "nl": "Configuration command inschakelen"
+      "en": "Lock configuration",
+      "nl": "Configuratie vergrendelen",
+      "de": "Konfiguration sperren",
+      "fr": "Verrouiller la configuration",
+      "it": "Blocca configurazione",
+      "sv": "Lås konfigurationen",
+      "no": "Lås konfigurasjonen",
+      "es": "Bloquear configuración",
+      "da": "Lås konfigurationen",
+      "ru": "Заблокировать конфигурацию",
+      "pl": "Zablokuj konfigurację",
+      "ko": "설정 잠금",
+      "ar": "قفل الإعدادات"
     },
     "hint": {
-      "en": "Lock/unlock all configuration parameters.",
-      "nl": "In or uitschakelen van alle configuratie parameters."
+      "en": "Parameter 254. When on, the scene controller rejects changes of its configuration parameters. Wake it up (hold the Z-button 3 seconds) before saving.\nDefault: off",
+      "nl": "Parameter 254. Als dit aan staat, weigert de scènecontroller wijzigingen van zijn configuratieparameters. Maak hem wakker (houd de Z-knop 3 seconden ingedrukt) voordat je opslaat.\nStandaard: uit",
+      "de": "Parameter 254. Wenn eingeschaltet, lehnt der Szenen-Controller Änderungen seiner Konfigurationsparameter ab. Wecke ihn vor dem Speichern auf (Z-Taste 3 Sekunden halten).\nStandard: aus",
+      "fr": "Paramètre 254. Si activé, le contrôleur de scènes refuse les modifications de ses paramètres de configuration. Réveillez-le (maintenez le bouton Z 3 secondes) avant d’enregistrer.\nPar défaut : désactivé",
+      "it": "Parametro 254. Se attivo, il controller scene rifiuta le modifiche dei suoi parametri di configurazione. Riattivalo (tieni premuto il pulsante Z per 3 secondi) prima di salvare.\nPredefinito: disattivato",
+      "sv": "Parameter 254. När detta är på avvisar scenkontrollen ändringar av sina konfigurationsparametrar. Väck den (håll Z-knappen i 3 sekunder) innan du sparar.\nStandard: av",
+      "no": "Parameter 254. Når dette er på, avviser scenekontrolleren endringer av konfigurasjonsparameterne sine. Vekk den (hold Z-knappen i 3 sekunder) før du lagrer.\nStandard: av",
+      "es": "Parámetro 254. Si está activado, el controlador de escenas rechaza los cambios de sus parámetros de configuración. Despiértalo (mantén pulsado el botón Z 3 segundos) antes de guardar.\nPredeterminado: desactivado",
+      "da": "Parameter 254. Når dette er slået til, afviser scenecontrolleren ændringer af sine konfigurationsparametre. Væk den (hold Z-knappen inde i 3 sekunder), før du gemmer.\nStandard: fra",
+      "ru": "Параметр 254. Если включено, контроллер сцен отклоняет изменения своих параметров конфигурации. Разбудите его (удерживайте кнопку Z 3 секунды) перед сохранением.\nПо умолчанию: выкл.",
+      "pl": "Parametr 254. Gdy włączone, kontroler scen odrzuca zmiany swoich parametrów konfiguracji. Wybudź go (przytrzymaj przycisk Z przez 3 sekundy) przed zapisaniem.\nDomyślnie: wył.",
+      "ko": "파라미터 254. 켜져 있으면 장면 컨트롤러가 설정 파라미터 변경을 거부합니다. 저장하기 전에 깨우세요(Z 버튼을 3초 동안 누름).\n기본값: 끔",
+      "ar": "المعلمة 254. عند التشغيل، ترفض وحدة التحكم بالمشاهد تغييرات معلمات الإعدادات. أيقظها (اضغط مع الاستمرار على زر Z لمدة 3 ثوانٍ) قبل الحفظ.\nالافتراضي: إيقاف"
     }
   }
 ]

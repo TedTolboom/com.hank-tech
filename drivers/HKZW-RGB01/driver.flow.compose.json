@@ -3,16 +3,49 @@
     {
       "id": "action_dim_startLevelChange",
       "title": {
-        "en": "Start dim level change",
-        "nl": "Start helderheid transitie"
+        "en": "Start dimming",
+        "nl": "Start dimmen",
+        "de": "Dimmen starten",
+        "fr": "Démarrer la variation",
+        "it": "Avvia regolazione luminosità",
+        "sv": "Starta dimring",
+        "no": "Start dimming",
+        "es": "Iniciar regulación",
+        "da": "Start dæmpning",
+        "ru": "Начать изменение яркости",
+        "pl": "Rozpocznij ściemnianie",
+        "ko": "디밍 시작",
+        "ar": "بدء التعتيم"
       },
       "titleFormatted": {
-        "en": "Start dim level change with [[direction]]",
-        "nl": "Start helderheid transitie met [[direction]]"
-    	},
+        "en": "Start dimming [[direction]]",
+        "nl": "Start dimmen [[direction]]",
+        "de": "Dimmen starten [[direction]]",
+        "fr": "Démarrer la variation [[direction]]",
+        "it": "Avvia regolazione luminosità [[direction]]",
+        "sv": "Starta dimring [[direction]]",
+        "no": "Start dimming [[direction]]",
+        "es": "Iniciar regulación [[direction]]",
+        "da": "Start dæmpning [[direction]]",
+        "ru": "Начать изменение яркости [[direction]]",
+        "pl": "Rozpocznij ściemnianie [[direction]]",
+        "ko": "디밍 시작 [[direction]]",
+        "ar": "بدء التعتيم [[direction]]"
+      },
       "hint": {
-        "en": "This action card will trigger the start of a dim level change in the set direction. \nDuration (for the change in dim-level from 0-100%) can be set by using the transition symbol. \nIf not set, factory default duration is used.",
-        "nl": "Deze actie kaart start een helderheids transitie in de ingestelde richting. \nTransitie duur (voor de transitie in helderheid van 0-100%) kan ingesteld worden met behulp van de transitie symbool. \nWanneer niet ingesteld, dan wordt de standaard duur gebruikt."
+        "en": "Starts a continuous dim change until the card \"Stop dimming\". The duration is the time for 0 – 100 %; without a duration the bulb uses its own default.",
+        "nl": "Start een doorlopende dimverandering tot de kaart \"Stop dimmen\". De duur is de tijd voor 0 – 100 %; zonder duur gebruikt de lamp zijn eigen standaard.",
+        "de": "Startet eine fortlaufende Dimmänderung bis zur Karte „Dimmen stoppen“. Die Dauer ist die Zeit für 0 – 100 %; ohne Dauer verwendet die Lampe ihren eigenen Standard.",
+        "fr": "Démarre une variation continue jusqu’à la carte « Arrêter la variation ». La durée est le temps pour 0 – 100 % ; sans durée, l’ampoule utilise sa propre valeur par défaut.",
+        "it": "Avvia una variazione continua della luminosità fino alla scheda «Ferma regolazione luminosità». La durata è il tempo per 0 – 100 %; senza durata la lampadina usa il proprio valore predefinito.",
+        "sv": "Startar en kontinuerlig dimring tills kortet ”Stoppa dimring”. Varaktigheten är tiden för 0 – 100 %; utan varaktighet använder lampan sin egen standard.",
+        "no": "Starter en kontinuerlig dimming til kortet «Stopp dimming». Varigheten er tiden for 0 – 100 %; uten varighet bruker pæren sin egen standard.",
+        "es": "Inicia un cambio de brillo continuo hasta la tarjeta «Detener regulación». La duración es el tiempo para 0 – 100 %; sin duración, la bombilla usa su propio valor predeterminado.",
+        "da": "Starter en løbende dæmpning indtil kortet »Stop dæmpning«. Varigheden er tiden for 0 – 100 %; uden varighed bruger pæren sin egen standard.",
+        "ru": "Запускает плавное изменение яркости до карточки «Остановить изменение яркости». Длительность — это время для 0 – 100 %; без длительности лампа использует собственное значение по умолчанию.",
+        "pl": "Rozpoczyna ciągłą zmianę jasności aż do karty „Zatrzymaj ściemnianie”. Czas trwania to czas dla 0 – 100 %; bez czasu trwania żarówka używa własnej wartości domyślnej.",
+        "ko": "\"디밍 중지\" 카드가 실행될 때까지 밝기를 연속으로 바꿉니다. 지속 시간은 0 – 100%에 걸리는 시간이며, 지속 시간이 없으면 전구의 기본값을 사용합니다.",
+        "ar": "يبدأ تغييرًا مستمرًا في السطوع حتى بطاقة \"إيقاف التعتيم\". المدة هي الوقت اللازم لـ 0 – 100 %؛ وبدون مدة يستخدم المصباح قيمته الافتراضية."
       },
       "duration": true,
       "args": [
@@ -20,22 +53,55 @@
           "name": "direction",
           "title": {
             "en": "Direction",
-            "nl": "Richting"
+            "nl": "Richting",
+            "de": "Richtung",
+            "fr": "Sens",
+            "it": "Direzione",
+            "sv": "Riktning",
+            "no": "Retning",
+            "es": "Dirección",
+            "da": "Retning",
+            "ru": "Направление",
+            "pl": "Kierunek",
+            "ko": "방향",
+            "ar": "الاتجاه"
           },
           "type": "dropdown",
           "values": [
             {
               "id": "0",
               "label": {
-                "en": "increasing dim level",
-                "nl": "oenemende helderheid"
+                "en": "up (brighter)",
+                "nl": "omhoog (helderder)",
+                "de": "hoch (heller)",
+                "fr": "vers le haut (plus clair)",
+                "it": "su (più chiaro)",
+                "sv": "upp (ljusare)",
+                "no": "opp (lysere)",
+                "es": "arriba (más brillo)",
+                "da": "op (lysere)",
+                "ru": "вверх (ярче)",
+                "pl": "w górę (jaśniej)",
+                "ko": "위로(더 밝게)",
+                "ar": "للأعلى (أكثر سطوعًا)"
               }
             },
             {
               "id": "1",
               "label": {
-                "en": "decreasing dim level",
-                "nl": "afnemende helderheid"
+                "en": "down (darker)",
+                "nl": "omlaag (donkerder)",
+                "de": "runter (dunkler)",
+                "fr": "vers le bas (plus sombre)",
+                "it": "giù (più scuro)",
+                "sv": "ned (mörkare)",
+                "no": "ned (mørkere)",
+                "es": "abajo (menos brillo)",
+                "da": "ned (mørkere)",
+                "ru": "вниз (темнее)",
+                "pl": "w dół (ciemniej)",
+                "ko": "아래로(더 어둡게)",
+                "ar": "للأسفل (أكثر عتمة)"
               }
             }
           ]
@@ -45,12 +111,34 @@
     {
       "id": "action_dim_stopLevelChange",
       "title": {
-        "en": "Stop dim level change",
-        "nl": "Stop helderheid transitie"
+        "en": "Stop dimming",
+        "nl": "Stop dimmen",
+        "de": "Dimmen stoppen",
+        "fr": "Arrêter la variation",
+        "it": "Ferma regolazione luminosità",
+        "sv": "Stoppa dimring",
+        "no": "Stopp dimming",
+        "es": "Detener regulación",
+        "da": "Stop dæmpning",
+        "ru": "Остановить изменение яркости",
+        "pl": "Zatrzymaj ściemnianie",
+        "ko": "디밍 중지",
+        "ar": "إيقاف التعتيم"
       },
       "hint": {
-        "en": "This action card will trigger the stop of a dim level change.",
-        "nl": "Deze actie kaart start een helderheids transitie in de ingestelde richting."
+        "en": "Stops the dim change started with \"Start dimming\".",
+        "nl": "Stopt de dimverandering die met \"Start dimmen\" is gestart.",
+        "de": "Stoppt die mit „Dimmen starten“ begonnene Dimmänderung.",
+        "fr": "Arrête la variation démarrée avec « Démarrer la variation ».",
+        "it": "Ferma la variazione avviata con «Avvia regolazione luminosità».",
+        "sv": "Stoppar dimringen som startades med ”Starta dimring”.",
+        "no": "Stopper dimmingen som ble startet med «Start dimming».",
+        "es": "Detiene el cambio de brillo iniciado con «Iniciar regulación».",
+        "da": "Stopper den dæmpning, der blev startet med »Start dæmpning«.",
+        "ru": "Останавливает изменение яркости, начатое карточкой «Начать изменение яркости».",
+        "pl": "Zatrzymuje zmianę jasności rozpoczętą kartą „Rozpocznij ściemnianie”.",
+        "ko": "\"디밍 시작\"으로 시작한 밝기 변화를 멈춥니다.",
+        "ar": "يوقف تغيير السطوع الذي بدأ بـ \"بدء التعتيم\"."
       },
       "args": []
     }

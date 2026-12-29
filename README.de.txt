@@ -1,0 +1,3 @@
+Steuere deine Flows mit Hank Z-Wave-Geräten: Szenen-Controller, Sensoren, Zwischenstecker und eine RGB-Lampe.
+
+Die Szenen-Controller HKZW-SCN01 und HKZW-SCN04 starten Flows mit 1 oder 4 Tasten, die jeweils auf Drücken, Halten und Loslassen reagieren. Der Tür-/Fenstersensor HKZW-DWS01, der Wassersensor HKZW-FLD01, der Multisensor HKZW-MS01 und der Bewegungsmelder HKZW-MS02 melden Kontakt, Wasser, Bewegung, Temperatur, Luftfeuchtigkeit, Helligkeit und Sabotage. Der Zwischenstecker HKZW-SO0x schaltet und misst Leistung, Energie, Spannung und Strom, und die RGB-Lampe HKZW-RGB01 lässt sich dimmen und in Farbe und Weißton einstellen.

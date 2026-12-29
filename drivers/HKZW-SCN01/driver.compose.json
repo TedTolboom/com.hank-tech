@@ -1,9 +1,25 @@
 {
   "name": {
-    "en": "Scene Controller 1"
+    "en": "Scene Controller 1",
+    "nl": "Scènecontroller 1",
+    "de": "Szenen-Controller 1",
+    "fr": "Contrôleur de scènes 1",
+    "it": "Controller scene 1",
+    "sv": "Scenkontroll 1",
+    "no": "Scenekontroller 1",
+    "es": "Controlador de escenas 1",
+    "da": "Scenecontroller 1",
+    "ru": "Контроллер сцен 1",
+    "pl": "Kontroler scen 1",
+    "ko": "장면 컨트롤러 1",
+    "ar": "وحدة التحكم بالمشاهد 1"
   },
-  "platforms": ["local"],
-	"connectivity": [ "zwave" ],
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "zwave"
+  ],
   "zwave": {
     "manufacturerId": [
       520
@@ -21,15 +37,37 @@
     "learnmode": {
       "image": "/drivers/HKZW-SCN01/assets/learnmode.svg",
       "instruction": {
-        "en": "1.\tPress and hold the O button for 3 seconds to add the device in secure mode.\n2.\tIf the inclusion is successful, the LED will blink less than 5 seconds and then keep on 3 seconds.\n\tOtherwise, the LED will blink 5 seconds and then turn off",
-        "nl": "1.\tHou de O knop ingedrukt voor 3 seconden om het apparaat in secure modus toe te voegen\n2.\tWanneer het toevoegen succesvol is, zal de LED minder dan 5 seconds knipperen en daarna aanblijven voor 3 seconden.\n\tIndien niet succesvol zal de LED 5 seconden knipperen en daarna uitblijven"
+        "en": "Press the Z-button 3 times quickly (LED blinks blue), or hold it for 3 seconds to add it securely (LED blinks green). The LED blinks for up to 5 seconds and then stays on when the scene controller is added.",
+        "nl": "Druk 3 keer snel op de Z-knop (LED knippert blauw), of houd hem 3 seconden ingedrukt voor een beveiligde koppeling (LED knippert groen). De LED knippert tot 5 seconden en blijft daarna aan als de scènecontroller is toegevoegd.",
+        "de": "Drücke die Z-Taste 3-mal schnell (LED blinkt blau) oder halte sie 3 Sekunden für eine sichere Kopplung (LED blinkt grün). Die LED blinkt bis zu 5 Sekunden und leuchtet dann, wenn der Szenen-Controller hinzugefügt ist.",
+        "fr": "Appuyez 3 fois rapidement sur le bouton Z (la LED clignote en bleu), ou maintenez-le 3 secondes pour un ajout sécurisé (la LED clignote en vert). La LED clignote jusqu’à 5 secondes puis reste allumée quand le contrôleur de scènes est ajouté.",
+        "it": "Premi il pulsante Z 3 volte rapidamente (il LED lampeggia in blu), oppure tienilo premuto 3 secondi per un’aggiunta sicura (il LED lampeggia in verde). Il LED lampeggia fino a 5 secondi e poi resta acceso quando il controller scene è aggiunto.",
+        "sv": "Tryck på Z-knappen 3 gånger snabbt (lysdioden blinkar blått), eller håll den intryckt i 3 sekunder för säker anslutning (lysdioden blinkar grönt). Lysdioden blinkar i upp till 5 sekunder och lyser sedan när scenkontrollen har lagts till.",
+        "no": "Trykk på Z-knappen 3 ganger raskt (lysdioden blinker blått), eller hold den inne i 3 sekunder for sikker tilkobling (lysdioden blinker grønt). Lysdioden blinker i opptil 5 sekunder og lyser deretter når scenekontrolleren er lagt til.",
+        "es": "Pulsa el botón Z 3 veces rápidamente (el LED parpadea en azul), o mantenlo pulsado 3 segundos para añadirlo de forma segura (el LED parpadea en verde). El LED parpadea hasta 5 segundos y luego queda encendido cuando el controlador de escenas se ha añadido.",
+        "da": "Tryk på Z-knappen 3 gange hurtigt (LED’en blinker blåt), eller hold den inde i 3 sekunder for sikker tilføjelse (LED’en blinker grønt). LED’en blinker i op til 5 sekunder og lyser derefter, når scenecontrolleren er tilføjet.",
+        "ru": "Нажмите кнопку Z 3 раза быстро (светодиод мигает синим) или удерживайте её 3 секунды для защищённого добавления (светодиод мигает зелёным). Светодиод мигает до 5 секунд, а затем горит, когда контроллер сцен добавлен.",
+        "pl": "Naciśnij przycisk Z 3 razy szybko (dioda LED miga na niebiesko) lub przytrzymaj go 3 sekundy, aby dodać bezpiecznie (dioda LED miga na zielono). Dioda LED miga do 5 sekund, a potem świeci, gdy kontroler scen zostanie dodany.",
+        "ko": "Z 버튼을 빠르게 3번 누르거나(LED 파란색 깜박임), 보안 추가를 위해 3초 동안 누르세요(LED 초록색 깜박임). 장면 컨트롤러가 추가되면 LED가 최대 5초 동안 깜박인 후 켜져 있습니다.",
+        "ar": "اضغط زر Z ثلاث مرات بسرعة (يومض مؤشر LED بالأزرق)، أو اضغط عليه مع الاستمرار 3 ثوانٍ لإضافته بشكل آمن (يومض مؤشر LED بالأخضر). يومض مؤشر LED لمدة تصل إلى 5 ثوانٍ ثم يبقى مضاءً عند إضافة وحدة التحكم بالمشاهد."
       }
     },
     "unlearnmode": {
       "image": "/drivers/HKZW-SCN01/assets/learnmode.svg",
       "instruction": {
-        "en": "1.\tTriple clicking the  Obutton.\n2.\tIf successful excluded, the LED will turn off within 1 second.\n\tOtherwise, the LED will blink 5 seconds and then turn off.",
-        "nl": "1.\tDruk de O-button drie kee in.\n2.\tWanneer succesvol verwijderd zal zal de LED uit gaan binnen 1 seconde\n\tWanneer niet succesvol, zal de LED 5 seconden knipperen en daarna uitblijven."
+        "en": "Press the Z-button 3 times quickly. The LED blinks orange and then stays on for 3 seconds when the scene controller is removed.\nFactory reset (only when Homey can no longer reach it): hold the Z-button for 20 seconds and release it. While the LED is yellow (3 seconds), press the Z-button once.",
+        "nl": "Druk 3 keer snel op de Z-knop. De LED knippert oranje en blijft daarna 3 seconden aan als de scènecontroller is verwijderd.\nFabrieksreset (alleen als Homey hem niet meer bereikt): houd de Z-knop 20 seconden ingedrukt en laat hem los. Druk één keer op de Z-knop zolang de LED geel is (3 seconden).",
+        "de": "Drücke die Z-Taste 3-mal schnell. Die LED blinkt orange und leuchtet dann 3 Sekunden, wenn der Szenen-Controller entfernt ist.\nWerksreset (nur wenn Homey ihn nicht mehr erreicht): Halte die Z-Taste 20 Sekunden gedrückt und lass sie los. Drücke die Z-Taste einmal, solange die LED gelb ist (3 Sekunden).",
+        "fr": "Appuyez 3 fois rapidement sur le bouton Z. La LED clignote en orange puis reste allumée 3 secondes quand le contrôleur de scènes est supprimé.\nRéinitialisation d’usine (uniquement si Homey ne le joint plus) : maintenez le bouton Z 20 secondes puis relâchez-le. Pendant que la LED est jaune (3 secondes), appuyez une fois sur le bouton Z.",
+        "it": "Premi il pulsante Z 3 volte rapidamente. Il LED lampeggia in arancione e poi resta acceso 3 secondi quando il controller scene è rimosso.\nRipristino di fabbrica (solo se Homey non lo raggiunge più): tieni premuto il pulsante Z per 20 secondi e rilascialo. Mentre il LED è giallo (3 secondi), premi una volta il pulsante Z.",
+        "sv": "Tryck på Z-knappen 3 gånger snabbt. Lysdioden blinkar orange och lyser sedan i 3 sekunder när scenkontrollen har tagits bort.\nFabriksåterställning (bara när Homey inte längre når den): håll Z-knappen intryckt i 20 sekunder och släpp den. Tryck en gång på Z-knappen medan lysdioden är gul (3 sekunder).",
+        "no": "Trykk på Z-knappen 3 ganger raskt. Lysdioden blinker oransje og lyser deretter i 3 sekunder når scenekontrolleren er fjernet.\nFabrikktilbakestilling (bare når Homey ikke lenger når den): hold Z-knappen inne i 20 sekunder og slipp den. Trykk én gang på Z-knappen mens lysdioden er gul (3 sekunder).",
+        "es": "Pulsa el botón Z 3 veces rápidamente. El LED parpadea en naranja y luego queda encendido 3 segundos cuando el controlador de escenas se ha eliminado.\nRestablecimiento de fábrica (solo si Homey ya no lo alcanza): mantén pulsado el botón Z 20 segundos y suéltalo. Mientras el LED está amarillo (3 segundos), pulsa una vez el botón Z.",
+        "da": "Tryk på Z-knappen 3 gange hurtigt. LED’en blinker orange og lyser derefter i 3 sekunder, når scenecontrolleren er fjernet.\nFabriksnulstilling (kun når Homey ikke længere kan nå den): hold Z-knappen inde i 20 sekunder, og slip den. Tryk én gang på Z-knappen, mens LED’en er gul (3 sekunder).",
+        "ru": "Нажмите кнопку Z 3 раза быстро. Светодиод мигает оранжевым, а затем горит 3 секунды, когда контроллер сцен удалён.\nСброс к заводским настройкам (только если Homey больше не видит его): удерживайте кнопку Z 20 секунд и отпустите её. Пока светодиод жёлтый (3 секунды), нажмите кнопку Z один раз.",
+        "pl": "Naciśnij przycisk Z 3 razy szybko. Dioda LED miga na pomarańczowo, a potem świeci przez 3 sekundy, gdy kontroler scen zostanie usunięty.\nReset fabryczny (tylko gdy Homey nie łączy się już z nim): przytrzymaj przycisk Z przez 20 sekund i puść go. Gdy dioda LED jest żółta (3 sekundy), naciśnij raz przycisk Z.",
+        "ko": "Z 버튼을 빠르게 3번 누르세요. 장면 컨트롤러가 제거되면 LED가 주황색으로 깜박인 후 3초 동안 켜져 있습니다.\n공장 초기화(Homey가 더 이상 연결할 수 없을 때만): Z 버튼을 20초 동안 누른 후 놓으세요. LED가 노란색인 동안(3초) Z 버튼을 한 번 누르세요.",
+        "ar": "اضغط زر Z ثلاث مرات بسرعة. يومض مؤشر LED بالبرتقالي ثم يبقى مضاءً 3 ثوانٍ عند إزالة وحدة التحكم بالمشاهد.\nإعادة ضبط المصنع (فقط عندما يتعذر على Homey الوصول إليها): اضغط مع الاستمرار على زر Z لمدة 20 ثانية ثم حرّره. أثناء ظهور مؤشر LED باللون الأصفر (3 ثوانٍ)، اضغط زر Z مرة واحدة."
       }
     },
     "associationGroups": [
@@ -38,20 +76,53 @@
     "associationGroupsOptions": {
       "1": {
         "hint": {
-          "en": "Scene Controller sends the central scene notification command and battery report command to the associated nodes.",
-          "nl": "Scene Controller stuurt decentral scene notification command en battery reportage naar de gekoppelde nodes."
+          "en": "Lifeline: scene and battery reports to Homey. Keep Homey (node 1) in this group.",
+          "nl": "Lifeline: scène- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan.",
+          "de": "Lifeline: Szenen- und Batterieberichte an Homey. Lass Homey (Node 1) in dieser Gruppe.",
+          "fr": "Lifeline : rapports de scène et de batterie vers Homey. Laissez Homey (nœud 1) dans ce groupe.",
+          "it": "Lifeline: report di scena e batteria a Homey. Lascia Homey (nodo 1) in questo gruppo.",
+          "sv": "Lifeline: scen- och batterirapporter till Homey. Behåll Homey (nod 1) i den här gruppen.",
+          "no": "Lifeline: scene- og batterirapporter til Homey. Behold Homey (node 1) i denne gruppen.",
+          "es": "Lifeline: informes de escena y batería a Homey. Deja Homey (nodo 1) en este grupo.",
+          "da": "Lifeline: scene- og batterirapporter til Homey. Behold Homey (node 1) i denne gruppe.",
+          "ru": "Lifeline: отчёты о сценах и батарее для Homey. Оставьте Homey (узел 1) в этой группе.",
+          "pl": "Lifeline: raporty scen i baterii do Homey. Pozostaw Homey (węzeł 1) w tej grupie.",
+          "ko": "Lifeline: 장면 및 배터리 보고를 Homey로 보냅니다. Homey(노드 1)를 이 그룹에 그대로 두세요.",
+          "ar": "Lifeline: تقارير المشاهد والبطارية إلى Homey. أبقِ Homey (العقدة 1) في هذه المجموعة."
         }
       },
       "2": {
         "hint": {
-          "en": "Scene Controller will send Basic Set command to the associated nodes.",
-          "nl": "Scene Controller stuurt Basic Set commando naar de gekoppelde nodes."
+          "en": "Basic Set when the button is pressed. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+          "nl": "Basic Set als de knop wordt ingedrukt. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1.",
+          "de": "Basic Set, wenn die Taste gedrückt wird. Wecke das Gerät vor dem Speichern auf. Reagiert das Zielgerät nicht, gib seine Node-ID mit Endpunkt ein, z. B. 25.1.",
+          "fr": "Basic Set quand le bouton est appuyé. Réveillez l’appareil avant d’enregistrer. Si l’appareil cible ne réagit pas, saisissez son ID de nœud avec le point de terminaison, p. ex. 25.1.",
+          "it": "Basic Set quando il pulsante viene premuto. Riattiva il dispositivo prima di salvare. Se il dispositivo di destinazione non risponde, inserisci il suo ID nodo con l’endpoint, ad es. 25.1.",
+          "sv": "Basic Set när knappen trycks. Väck enheten innan du sparar. Om målenheten inte svarar anger du dess nod-ID med slutpunkt, t.ex. 25.1.",
+          "no": "Basic Set når knappen trykkes. Vekk enheten før du lagrer. Hvis målenheten ikke svarer, skriver du inn node-ID-en med endepunkt, f.eks. 25.1.",
+          "es": "Basic Set cuando se pulsa el botón. Despierta el dispositivo antes de guardar. Si el dispositivo de destino no responde, introduce su ID de nodo con el endpoint, p. ej. 25.1.",
+          "da": "Basic Set, når knappen trykkes. Væk enheden, før du gemmer. Hvis målenheden ikke reagerer, skal du indtaste dens node-id med endepunkt, f.eks. 25.1.",
+          "ru": "Basic Set при нажатии кнопки. Перед сохранением разбудите устройство. Если целевое устройство не отвечает, введите его ID узла с конечной точкой, например 25.1.",
+          "pl": "Basic Set po naciśnięciu przycisku. Wybudź urządzenie przed zapisaniem. Jeśli urządzenie docelowe nie reaguje, wpisz jego ID węzła z punktem końcowym, np. 25.1.",
+          "ko": "버튼을 누르면 Basic Set. 저장하기 전에 기기를 깨우세요. 대상 기기가 반응하지 않으면 노드 ID를 엔드포인트와 함께 입력하세요(예: 25.1).",
+          "ar": "Basic Set عند ضغط الزر. أيقظ الجهاز قبل الحفظ. إذا لم يستجب الجهاز الهدف، فأدخل معرّف العقدة مع نقطة النهاية، مثل 25.1."
         }
       },
       "3": {
         "hint": {
-          "en": "Scene Controller will send switch multilevel set, the multilevel start level change and multilevel stop level change command to the associated nodes.",
-          "nl": "Scene Controller stuurt switch multilevel set, de multilevel start level change en de multilevel stop level change command naar de gekoppelde nodes."
+          "en": "Dim commands: set when pressed, start level change when held, stop when released. Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+          "nl": "Dimcommando's: instellen bij indrukken, dimmen starten bij vasthouden, stoppen bij loslaten. Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1.",
+          "de": "Dimmbefehle: setzen beim Drücken, Dimmen starten beim Halten, stoppen beim Loslassen. Wecke das Gerät vor dem Speichern auf. Reagiert das Zielgerät nicht, gib seine Node-ID mit Endpunkt ein, z. B. 25.1.",
+          "fr": "Commandes de variation : réglage à l’appui, début de variation au maintien, arrêt au relâchement. Réveillez l’appareil avant d’enregistrer. Si l’appareil cible ne réagit pas, saisissez son ID de nœud avec le point de terminaison, p. ex. 25.1.",
+          "it": "Comandi di regolazione: impostazione alla pressione, avvio della variazione alla pressione prolungata, arresto al rilascio. Riattiva il dispositivo prima di salvare. Se il dispositivo di destinazione non risponde, inserisci il suo ID nodo con l’endpoint, ad es. 25.1.",
+          "sv": "Dimringskommandon: ställ in vid tryck, starta dimring när den hålls in, stoppa vid släpp. Väck enheten innan du sparar. Om målenheten inte svarar anger du dess nod-ID med slutpunkt, t.ex. 25.1.",
+          "no": "Dimmekommandoer: still inn ved trykk, start dimming når den holdes inne, stopp ved slipp. Vekk enheten før du lagrer. Hvis målenheten ikke svarer, skriver du inn node-ID-en med endepunkt, f.eks. 25.1.",
+          "es": "Comandos de regulación: ajustar al pulsar, iniciar la regulación al mantener, detener al soltar. Despierta el dispositivo antes de guardar. Si el dispositivo de destino no responde, introduce su ID de nodo con el endpoint, p. ej. 25.1.",
+          "da": "Dæmpningskommandoer: indstil ved tryk, start dæmpning når den holdes inde, stop ved slip. Væk enheden, før du gemmer. Hvis målenheden ikke reagerer, skal du indtaste dens node-id med endepunkt, f.eks. 25.1.",
+          "ru": "Команды диммирования: установка при нажатии, начало изменения яркости при удержании, остановка при отпускании. Перед сохранением разбудите устройство. Если целевое устройство не отвечает, введите его ID узла с конечной точкой, например 25.1.",
+          "pl": "Polecenia ściemniania: ustawienie przy naciśnięciu, rozpoczęcie zmiany jasności przy przytrzymaniu, zatrzymanie przy zwolnieniu. Wybudź urządzenie przed zapisaniem. Jeśli urządzenie docelowe nie reaguje, wpisz jego ID węzła z punktem końcowym, np. 25.1.",
+          "ko": "디밍 명령: 누르면 설정, 길게 누르면 디밍 시작, 놓으면 중지. 저장하기 전에 기기를 깨우세요. 대상 기기가 반응하지 않으면 노드 ID를 엔드포인트와 함께 입력하세요(예: 25.1).",
+          "ar": "أوامر التعتيم: الضبط عند الضغط، بدء التعتيم عند الاستمرار بالضغط، الإيقاف عند التحرير. أيقظ الجهاز قبل الحفظ. إذا لم يستجب الجهاز الهدف، فأدخل معرّف العقدة مع نقطة النهاية، مثل 25.1."
         }
       }
     }
@@ -62,7 +133,9 @@
     "alarm_battery"
   ],
   "energy": {
-    "batteries": [ "CR2450"]
+    "batteries": [
+      "CR2450"
+    ]
   },
   "images": {
     "large": "/drivers/HKZW-SCN01/assets/images/large.png",

@@ -12,11 +12,34 @@
       "max": 8
     },
     "label": {
-      "en": "Motion sensor sensitivity.",
-      "nl": "Motion sensor gevoeligheid."
+      "en": "Motion sensitivity",
+      "nl": "Gevoeligheid bewegingssensor",
+      "de": "Bewegungsempfindlichkeit",
+      "fr": "Sensibilité au mouvement",
+      "it": "Sensibilità al movimento",
+      "sv": "Rörelsekänslighet",
+      "no": "Bevegelsesfølsomhet",
+      "es": "Sensibilidad al movimiento",
+      "da": "Bevægelsesfølsomhed",
+      "ru": "Чувствительность к движению",
+      "pl": "Czułość czujnika ruchu",
+      "ko": "동작 감도",
+      "ar": "حساسية الحركة"
     },
     "hint": {
-      "en": "Hoe hoger de waarde is, hoe gevoeliger de PIR sensor reageert.\nStandaard: 8\nBereik: 0 (uitgeschakeld), 1 - 8"
+      "en": "Parameter 12. The higher the value, the more sensitive the motion sensor.\nDefault: 8, range: 0 (off) – 8",
+      "nl": "Parameter 12. Hoe hoger de waarde, hoe gevoeliger de bewegingssensor.\nStandaard: 8, bereik: 0 (uit) – 8",
+      "de": "Parameter 12. Je höher der Wert, desto empfindlicher der Bewegungssensor.\nStandard: 8, Bereich: 0 (aus) – 8",
+      "fr": "Paramètre 12. Plus la valeur est élevée, plus le détecteur de mouvement est sensible.\nPar défaut : 8, plage : 0 (désactivé) – 8",
+      "it": "Parametro 12. Più alto è il valore, più sensibile è il sensore di movimento.\nPredefinito: 8, intervallo: 0 (disattivato) – 8",
+      "sv": "Parameter 12. Ju högre värde, desto känsligare rörelsesensor.\nStandard: 8, intervall: 0 (av) – 8",
+      "no": "Parameter 12. Jo høyere verdi, desto mer følsom er bevegelsessensoren.\nStandard: 8, område: 0 (av) – 8",
+      "es": "Parámetro 12. Cuanto mayor es el valor, más sensible es el sensor de movimiento.\nPredeterminado: 8, rango: 0 (desactivado) – 8",
+      "da": "Parameter 12. Jo højere værdi, desto mere følsom er bevægelsessensoren.\nStandard: 8, område: 0 (fra) – 8",
+      "ru": "Параметр 12. Чем больше значение, тем чувствительнее датчик движения.\nПо умолчанию: 8, диапазон: 0 (выкл.) – 8",
+      "pl": "Parametr 12. Im wyższa wartość, tym czulszy czujnik ruchu.\nDomyślnie: 8, zakres: 0 (wył.) – 8",
+      "ko": "파라미터 12. 값이 높을수록 동작 센서가 더 민감합니다.\n기본값: 8, 범위: 0(끔) – 8",
+      "ar": "المعلمة 12. كلما زادت القيمة، زادت حساسية مستشعر الحركة.\nالافتراضي: 8، النطاق: 0 (إيقاف) – 8"
     },
     "_size": 1
   },
@@ -32,11 +55,34 @@
       "max": 28800
     },
     "label": {
-      "en": "Motion sensor blinde tijd (s)"
+      "en": "Motion blind time (s)",
+      "nl": "Blinde tijd bewegingssensor (s)",
+      "de": "Blindzeit Bewegungssensor (s)",
+      "fr": "Temps aveugle du détecteur de mouvement (s)",
+      "it": "Tempo cieco sensore di movimento (s)",
+      "sv": "Blindtid för rörelsesensorn (s)",
+      "no": "Blindtid for bevegelsessensoren (s)",
+      "es": "Tiempo ciego del sensor de movimiento (s)",
+      "da": "Blindtid for bevægelsessensoren (s)",
+      "ru": "Слепое время датчика движения (с)",
+      "pl": "Czas ślepoty czujnika ruchu (s)",
+      "ko": "동작 센서 비감지 시간(초)",
+      "ar": "زمن العمى لمستشعر الحركة (ث)"
     },
     "hint": {
-      "en": "Period of time through which the PIR sensor is “blind” (insensitive) to motion. After this time period the PIR sensor will be again able to detect motion. \nThe longer the insensitivity period, the longer the battery life. If the sensor is required to detect motion quickly, the time period may be shortened.\ntime (seconds) = value (3-60), time (minutes) = value/60 (61-28800)",
-      "nl": "Tijdsperiode waarin de PIR 'blind' (ongevoelig) is voor beweging. Na deze tijdsperiode is de PIR sensor weer in staat om beweging te detecteren. \nDe levensduur van de batterij neemt toe bij een hogere ongevoeligheid. Wanneer het nodig is dat de sensor beweging snel detecteert kan de tijdsperiode verkort worden\ntime (seconds) = value (3-60), time (minutes) = value/60 (61-28800)"
+      "en": "Parameter 13. Time after a detection during which the sensor ignores motion. A longer time saves battery.\nDefault: 30 s, range: 3 – 28800 s",
+      "nl": "Parameter 13. Tijd na een detectie waarin de sensor beweging negeert. Een langere tijd spaart de batterij.\nStandaard: 30 s, bereik: 3 – 28800 s",
+      "de": "Parameter 13. Zeit nach einer Erkennung, in der der Sensor Bewegung ignoriert. Eine längere Zeit schont die Batterie.\nStandard: 30 s, Bereich: 3 – 28800 s",
+      "fr": "Paramètre 13. Temps après une détection pendant lequel le capteur ignore les mouvements. Un temps plus long économise la batterie.\nPar défaut : 30 s, plage : 3 – 28800 s",
+      "it": "Parametro 13. Tempo dopo un rilevamento durante il quale il sensore ignora il movimento. Un tempo più lungo fa risparmiare batteria.\nPredefinito: 30 s, intervallo: 3 – 28800 s",
+      "sv": "Parameter 13. Tid efter en detektering då sensorn ignorerar rörelse. En längre tid sparar batteri.\nStandard: 30 s, intervall: 3 – 28800 s",
+      "no": "Parameter 13. Tid etter en registrering da sensoren ignorerer bevegelse. En lengre tid sparer batteri.\nStandard: 30 s, område: 3 – 28800 s",
+      "es": "Parámetro 13. Tiempo tras una detección durante el que el sensor ignora el movimiento. Un tiempo más largo ahorra batería.\nPredeterminado: 30 s, rango: 3 – 28800 s",
+      "da": "Parameter 13. Tid efter en registrering, hvor sensoren ignorerer bevægelse. En længere tid sparer batteri.\nStandard: 30 s, område: 3 – 28800 s",
+      "ru": "Параметр 13. Время после обнаружения, в течение которого датчик игнорирует движение. Более длинное время экономит батарею.\nПо умолчанию: 30 с, диапазон: 3 – 28800 с",
+      "pl": "Parametr 13. Czas po wykryciu, w którym czujnik ignoruje ruch. Dłuższy czas oszczędza baterię.\nDomyślnie: 30 s, zakres: 3 – 28800 s",
+      "ko": "파라미터 13. 감지 후 센서가 동작을 무시하는 시간입니다. 시간이 길수록 배터리가 절약됩니다.\n기본값: 30초, 범위: 3 – 28800초",
+      "ar": "المعلمة 13. الوقت بعد الاكتشاف الذي يتجاهل فيه المستشعر الحركة. الوقت الأطول يوفّر البطارية.\nالافتراضي: 30 ث، النطاق: 3 – 28800 ث"
     },
     "_size": 2,
     "type": "number"
@@ -50,12 +96,34 @@
     "type": "checkbox",
     "value": false,
     "label": {
-      "en": "Enable BASIC_SET command",
-      "nl": "BASIC SET command inschakelen"
+      "en": "Basic Set to group 2",
+      "nl": "Basic Set naar groep 2",
+      "de": "Basic Set an Gruppe 2",
+      "fr": "Basic Set vers le groupe 2",
+      "it": "Basic Set al gruppo 2",
+      "sv": "Basic Set till grupp 2",
+      "no": "Basic Set til gruppe 2",
+      "es": "Basic Set al grupo 2",
+      "da": "Basic Set til gruppe 2",
+      "ru": "Basic Set в группу 2",
+      "pl": "Basic Set do grupy 2",
+      "ko": "그룹 2로 Basic Set",
+      "ar": "Basic Set إلى المجموعة 2"
     },
     "hint": {
-      "en": "Multisensor can send BASIC ON/OFF COMMAND CLASS to nodes associated with group 2.",
-      "nl": "Multisensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+      "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when motion is detected or ends.\nDefault: off",
+      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als beweging begint of eindigt.\nStandaard: uit",
+      "de": "Parameter 14. Sendet einen Basic-Set-Befehl an die Geräte in Assoziationsgruppe 2, wenn eine Bewegung beginnt oder endet.\nStandard: aus",
+      "fr": "Paramètre 14. Envoie une commande Basic Set aux appareils du groupe d’association 2 quand un mouvement commence ou se termine.\nPar défaut : désactivé",
+      "it": "Parametro 14. Invia un comando Basic Set ai dispositivi del gruppo di associazione 2 quando un movimento inizia o termina.\nPredefinito: disattivato",
+      "sv": "Parameter 14. Skickar ett Basic Set-kommando till enheterna i associationsgrupp 2 när en rörelse börjar eller slutar.\nStandard: av",
+      "no": "Parameter 14. Sender en Basic Set-kommando til enhetene i assosiasjonsgruppe 2 når en bevegelse starter eller slutter.\nStandard: av",
+      "es": "Parámetro 14. Envía un comando Basic Set a los dispositivos del grupo de asociación 2 cuando un movimiento empieza o termina.\nPredeterminado: desactivado",
+      "da": "Parameter 14. Sender en Basic Set-kommando til enhederne i associationsgruppe 2, når en bevægelse starter eller slutter.\nStandard: fra",
+      "ru": "Параметр 14. Отправляет команду Basic Set устройствам группы ассоциации 2 при начале или окончании движения.\nПо умолчанию: выкл.",
+      "pl": "Parametr 14. Wysyła polecenie Basic Set do urządzeń w grupie asocjacji 2, gdy ruch się zaczyna lub kończy.\nDomyślnie: wył.",
+      "ko": "파라미터 14. 동작이 시작되거나 끝날 때 연결 그룹 2의 기기에 Basic Set 명령을 보냅니다.\n기본값: 끔",
+      "ar": "المعلمة 14. ترسل أمر Basic Set إلى الأجهزة في مجموعة الربط 2 عند بدء الحركة أو انتهائها.\nالافتراضي: إيقاف"
     }
   },
   {
@@ -70,25 +138,69 @@
       {
         "id": "0",
         "label": {
-          "en": "ON when motion alarm triggered, OFF when canceled (default)",
-          "nl": "AAN bij bewegingsdetectie, UIT bij annulering (standaard)"
+          "en": "On (255) at motion, off (0) when it ends (default)",
+          "nl": "Aan (255) bij beweging, uit (0) als die eindigt (standaard)",
+          "de": "Ein (255) bei Bewegung, aus (0) wenn sie endet (Standard)",
+          "fr": "Activé (255) en cas de mouvement, désactivé (0) à la fin (par défaut)",
+          "it": "Acceso (255) al movimento, spento (0) quando termina (predefinito)",
+          "sv": "På (255) vid rörelse, av (0) när den slutar (standard)",
+          "no": "På (255) ved bevegelse, av (0) når den slutter (standard)",
+          "es": "Encendido (255) con movimiento, apagado (0) cuando termina (predeterminado)",
+          "da": "Til (255) ved bevægelse, fra (0) når den slutter (standard)",
+          "ru": "Вкл. (255) при движении, выкл. (0) после его окончания (по умолчанию)",
+          "pl": "Wł. (255) przy ruchu, wył. (0) gdy się kończy (domyślnie)",
+          "ko": "동작 시 켬(255), 끝나면 끔(0)(기본값)",
+          "ar": "تشغيل (255) عند الحركة، إيقاف (0) عند انتهائها (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "OFF when motion alarm triggered, ON when canceled (default)",
-          "nl": "UIT bij bewegingsdetectie, AAN bij annulering (standaard)"
+          "en": "Off (0) at motion, on (255) when it ends",
+          "nl": "Uit (0) bij beweging, aan (255) als die eindigt",
+          "de": "Aus (0) bei Bewegung, ein (255) wenn sie endet",
+          "fr": "Désactivé (0) en cas de mouvement, activé (255) à la fin",
+          "it": "Spento (0) al movimento, acceso (255) quando termina",
+          "sv": "Av (0) vid rörelse, på (255) när den slutar",
+          "no": "Av (0) ved bevegelse, på (255) når den slutter",
+          "es": "Apagado (0) con movimiento, encendido (255) cuando termina",
+          "da": "Fra (0) ved bevægelse, til (255) når den slutter",
+          "ru": "Выкл. (0) при движении, вкл. (255) после его окончания",
+          "pl": "Wył. (0) przy ruchu, wł. (255) gdy się kończy",
+          "ko": "동작 시 끔(0), 끝나면 켬(255)",
+          "ar": "إيقاف (0) عند الحركة، تشغيل (255) عند انتهائها"
         }
       }
     ],
     "label": {
-      "en": "Reverse BASIC SET command",
-      "nl": "BASIC SET command logica"
+      "en": "Basic Set value",
+      "nl": "Basic Set-waarde",
+      "de": "Basic-Set-Wert",
+      "fr": "Valeur Basic Set",
+      "it": "Valore Basic Set",
+      "sv": "Basic Set-värde",
+      "no": "Basic Set-verdi",
+      "es": "Valor de Basic Set",
+      "da": "Basic Set-værdi",
+      "ru": "Значение Basic Set",
+      "pl": "Wartość Basic Set",
+      "ko": "Basic Set 값",
+      "ar": "قيمة Basic Set"
     },
     "hint": {
-      "en": "Multisensor can reverse its value of BASIC SET when the alarm is triggered.",
-      "nl": "Multisensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+      "en": "Parameter 15. The value sent to association group 2.",
+      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd.",
+      "de": "Parameter 15. Der Wert, der an Assoziationsgruppe 2 gesendet wird.",
+      "fr": "Paramètre 15. La valeur envoyée au groupe d’association 2.",
+      "it": "Parametro 15. Il valore inviato al gruppo di associazione 2.",
+      "sv": "Parameter 15. Värdet som skickas till associationsgrupp 2.",
+      "no": "Parameter 15. Verdien som sendes til assosiasjonsgruppe 2.",
+      "es": "Parámetro 15. El valor que se envía al grupo de asociación 2.",
+      "da": "Parameter 15. Den værdi, der sendes til associationsgruppe 2.",
+      "ru": "Параметр 15. Значение, отправляемое в группу ассоциации 2.",
+      "pl": "Parametr 15. Wartość wysyłana do grupy asocjacji 2.",
+      "ko": "파라미터 15. 연결 그룹 2로 보내는 값입니다.",
+      "ar": "المعلمة 15. القيمة المرسلة إلى مجموعة الربط 2."
     }
   },
   {
@@ -104,12 +216,34 @@
       "max": 50
     },
     "label": {
-      "en": "LOW Battery level",
-      "nl": "Waarschuwingsniveau batterij"
+      "en": "Low battery level (%)",
+      "nl": "Niveau lege batterij (%)",
+      "de": "Niedriger Batteriestand (%)",
+      "fr": "Niveau de batterie faible (%)",
+      "it": "Livello batteria scarica (%)",
+      "sv": "Låg batterinivå (%)",
+      "no": "Lavt batterinivå (%)",
+      "es": "Nivel de batería baja (%)",
+      "da": "Lavt batteriniveau (%)",
+      "ru": "Низкий заряд батареи (%)",
+      "pl": "Niski poziom baterii (%)",
+      "ko": "배터리 부족 수준(%)",
+      "ar": "مستوى البطارية المنخفض (%)"
     },
     "hint": {
-      "en": "Define a battery level as the “low battery”.",
-      "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt."
+      "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %",
+      "de": "Parameter 32. Batteriestand, bei dem der Batteriealarm einschaltet.\nStandard: 20 %, Bereich: 10 – 50 %",
+      "fr": "Paramètre 32. Niveau de batterie auquel l’alarme de batterie s’active.\nPar défaut : 20 %, plage : 10 – 50 %",
+      "it": "Parametro 32. Livello della batteria al quale si attiva l’allarme batteria.\nPredefinito: 20 %, intervallo: 10 – 50 %",
+      "sv": "Parameter 32. Batterinivå där batterilarmet slås på.\nStandard: 20 %, intervall: 10 – 50 %",
+      "no": "Parameter 32. Batterinivå der batterialarmen slås på.\nStandard: 20 %, område: 10 – 50 %",
+      "es": "Parámetro 32. Nivel de batería al que se activa la alarma de batería.\nPredeterminado: 20 %, rango: 10 – 50 %",
+      "da": "Parameter 32. Batteriniveau, hvor batterialarmen slås til.\nStandard: 20 %, område: 10 – 50 %",
+      "ru": "Параметр 32. Уровень заряда, при котором включается тревога батареи.\nПо умолчанию: 20 %, диапазон: 10 – 50 %",
+      "pl": "Parametr 32. Poziom baterii, przy którym włącza się alarm baterii.\nDomyślnie: 20 %, zakres: 10 – 50 %",
+      "ko": "파라미터 32. 배터리 경보가 켜지는 배터리 수준입니다.\n기본값: 20%, 범위: 10 – 50%",
+      "ar": "المعلمة 32. مستوى البطارية الذي يعمل عنده إنذار البطارية.\nالافتراضي: 20 %، النطاق: 10 – 50 %"
     }
   },
   {
@@ -125,11 +259,34 @@
       "max": 2678400
     },
     "label": {
-      "en": " Batterij rapportage interval (s)"
+      "en": "Battery level report interval (s)",
+      "nl": "Rapportage-interval batterijstatus (s)",
+      "de": "Berichtsintervall Batteriestand (s)",
+      "fr": "Intervalle de rapport du niveau de batterie (s)",
+      "it": "Intervallo report livello batteria (s)",
+      "sv": "Rapportintervall batterinivå (s)",
+      "no": "Rapportintervall batterinivå (s)",
+      "es": "Intervalo de informe del nivel de batería (s)",
+      "da": "Rapportinterval batteriniveau (s)",
+      "ru": "Интервал отчёта об уровне заряда (с)",
+      "pl": "Odstęp raportu poziomu baterii (s)",
+      "ko": "배터리 수준 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير مستوى البطارية (ث)"
     },
     "hint": {
-      "en": "The interval of sending battery report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the battery level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-      "nl": "Het interval waarop batterij reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer het batterijniveau ongewijzigd is.\nStandaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+      "en": "Parameter 171. Sends the battery level at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 171. Stuurt de batterijstatus met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 171. Sendet den Batteriestand in diesem Intervall, auch ohne Änderung.\nStandard: 1800 s, Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 171. Envoie le niveau de batterie à cet intervalle, même sans changement.\nPar défaut : 1800 s, plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 171. Invia il livello della batteria a questo intervallo, anche senza variazioni.\nPredefinito: 1800 s, intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 171. Skickar batterinivån med detta intervall, även utan ändring.\nStandard: 1800 s, intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 171. Sender batterinivået med dette intervallet, også uten endring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 171. Envía el nivel de batería con este intervalo, también sin cambios.\nPredeterminado: 1800 s, rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 171. Sender batteriniveauet med dette interval, også uden ændring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 171. Отправляет уровень заряда батареи с этим интервалом, даже без изменений.\nПо умолчанию: 1800 с, диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 171. Wysyła poziom baterii w tym odstępie, także bez zmiany.\nDomyślnie: 1800 s, zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 171. 변화가 없어도 이 간격으로 배터리 수준를 보냅니다.\n기본값: 1800초, 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 171. ترسل مستوى البطارية بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 1800 ث، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   },
   {
@@ -146,11 +303,33 @@
     },
     "label": {
       "en": "Temperature report interval (s)",
-      "nl": "Temperature rapportage interval (s)"
+      "nl": "Rapportage-interval temperatuur (s)",
+      "de": "Berichtsintervall Temperatur (s)",
+      "fr": "Intervalle de rapport de température (s)",
+      "it": "Intervallo report temperatura (s)",
+      "sv": "Rapportintervall temperatur (s)",
+      "no": "Rapportintervall temperatur (s)",
+      "es": "Intervalo de informe de temperatura (s)",
+      "da": "Rapportinterval temperatur (s)",
+      "ru": "Интервал отчёта о температуре (с)",
+      "pl": "Odstęp raportu temperatury (s)",
+      "ko": "온도 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير درجة الحرارة (ث)"
     },
     "hint": {
-      "en": "The interval of sending temperature report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the temperature level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-      "nl": "Het interval waarop temperatuur reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de temperatuur ongewijzigd is.\nStandaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+      "en": "Parameter 172. Sends the temperature at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 172. Stuurt de temperatuur met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 172. Sendet die Temperatur in diesem Intervall, auch ohne Änderung.\nStandard: 1800 s, Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 172. Envoie la température à cet intervalle, même sans changement.\nPar défaut : 1800 s, plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 172. Invia la temperatura a questo intervallo, anche senza variazioni.\nPredefinito: 1800 s, intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 172. Skickar temperaturen med detta intervall, även utan ändring.\nStandard: 1800 s, intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 172. Sender temperaturen med dette intervallet, også uten endring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 172. Envía la temperatura con este intervalo, también sin cambios.\nPredeterminado: 1800 s, rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 172. Sender temperaturen med dette interval, også uden ændring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 172. Отправляет температуру с этим интервалом, даже без изменений.\nПо умолчанию: 1800 с, диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 172. Wysyła temperaturę w tym odstępie, także bez zmiany.\nDomyślnie: 1800 s, zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 172. 변화가 없어도 이 간격으로 온도를 보냅니다.\n기본값: 1800초, 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 172. ترسل درجة الحرارة بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 1800 ث، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   },
   {
@@ -167,11 +346,33 @@
     },
     "label": {
       "en": "Humidity report interval (s)",
-      "nl": "Luchtvochtigheids rapportage interval (s)"
+      "nl": "Rapportage-interval luchtvochtigheid (s)",
+      "de": "Berichtsintervall Luftfeuchtigkeit (s)",
+      "fr": "Intervalle de rapport d’humidité (s)",
+      "it": "Intervallo report umidità (s)",
+      "sv": "Rapportintervall luftfuktighet (s)",
+      "no": "Rapportintervall luftfuktighet (s)",
+      "es": "Intervalo de informe de humedad (s)",
+      "da": "Rapportinterval luftfugtighed (s)",
+      "ru": "Интервал отчёта о влажности (с)",
+      "pl": "Odstęp raportu wilgotności (s)",
+      "ko": "습도 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير الرطوبة (ث)"
     },
     "hint": {
-      "en": "The interval of sending Humidity report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the humidity level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-      "nl": "Het interval waarop luchtvochtigheid reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de luchtvochtigheid ongewijzigd is.\nStandaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+      "en": "Parameter 173. Sends the humidity at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 173. Stuurt de luchtvochtigheid met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 173. Sendet die Luftfeuchtigkeit in diesem Intervall, auch ohne Änderung.\nStandard: 1800 s, Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 173. Envoie l’humidité à cet intervalle, même sans changement.\nPar défaut : 1800 s, plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 173. Invia l’umidità a questo intervallo, anche senza variazioni.\nPredefinito: 1800 s, intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 173. Skickar luftfuktigheten med detta intervall, även utan ändring.\nStandard: 1800 s, intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 173. Sender luftfuktigheten med dette intervallet, også uten endring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 173. Envía la humedad con este intervalo, también sin cambios.\nPredeterminado: 1800 s, rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 173. Sender luftfugtigheden med dette interval, også uden ændring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 173. Отправляет влажность с этим интервалом, даже без изменений.\nПо умолчанию: 1800 с, диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 173. Wysyła wilgotność w tym odstępie, także bez zmiany.\nDomyślnie: 1800 s, zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 173. 변화가 없어도 이 간격으로 습도를 보냅니다.\n기본값: 1800초, 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 173. ترسل الرطوبة بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 1800 ث، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   },
   {
@@ -188,11 +389,33 @@
     },
     "label": {
       "en": "Luminance report interval (s)",
-      "nl": "Lichtsterkte rapportage interval (s)"
+      "nl": "Rapportage-interval lichtsterkte (s)",
+      "de": "Berichtsintervall Helligkeit (s)",
+      "fr": "Intervalle de rapport de luminosité (s)",
+      "it": "Intervallo report luminosità (s)",
+      "sv": "Rapportintervall ljusstyrka (s)",
+      "no": "Rapportintervall lysstyrke (s)",
+      "es": "Intervalo de informe de luminosidad (s)",
+      "da": "Rapportinterval lysstyrke (s)",
+      "ru": "Интервал отчёта об освещённости (с)",
+      "pl": "Odstęp raportu natężenia światła (s)",
+      "ko": "조도 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير شدة الإضاءة (ث)"
     },
     "hint": {
-      "en": "The interval of sending luminance report to association device (Group Lifeline). The reports are sent even if there are no changes in the luminance level.\nDefault: 1800 s, Range: 0 = disabled, 5 - 2678400 s",
-      "nl": "Het interval waarop luchtvochtigheid reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de luchtvochtigheid ongewijzigd is.\n Standaard: 1800 s, Bereik: 0 = uitgeschakeld, 5 - 2678400 s"
+      "en": "Parameter 174. Sends the luminance at this interval, also when it did not change.\nDefault: 1800 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 174. Stuurt de lichtsterkte met dit interval, ook als die niet is veranderd.\nStandaard: 1800 s, bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 174. Sendet die Helligkeit in diesem Intervall, auch ohne Änderung.\nStandard: 1800 s, Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 174. Envoie la luminosité à cet intervalle, même sans changement.\nPar défaut : 1800 s, plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 174. Invia la luminosità a questo intervallo, anche senza variazioni.\nPredefinito: 1800 s, intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 174. Skickar ljusstyrkan med detta intervall, även utan ändring.\nStandard: 1800 s, intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 174. Sender lysstyrken med dette intervallet, også uten endring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 174. Envía la luminosidad con este intervalo, también sin cambios.\nPredeterminado: 1800 s, rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 174. Sender lysstyrken med dette interval, også uden ændring.\nStandard: 1800 s, område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 174. Отправляет освещённость с этим интервалом, даже без изменений.\nПо умолчанию: 1800 с, диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 174. Wysyła natężenie światła w tym odstępie, także bez zmiany.\nDomyślnie: 1800 s, zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 174. 변화가 없어도 이 간격으로 조도를 보냅니다.\n기본값: 1800초, 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 174. ترسل شدة الإضاءة بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 1800 ث، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   },
   {
@@ -209,11 +432,33 @@
     },
     "label": {
       "en": "Battery report threshold (%)",
-      "nl": "Battery report drempelwaarde (%)"
+      "nl": "Rapportagedrempel batterij (%)",
+      "de": "Berichtsschwelle Batterie (%)",
+      "fr": "Seuil de rapport de batterie (%)",
+      "it": "Soglia report batteria (%)",
+      "sv": "Rapporttröskel batteri (%)",
+      "no": "Rapportterskel batteri (%)",
+      "es": "Umbral de informe de batería (%)",
+      "da": "Rapporttærskel batteri (%)",
+      "ru": "Порог отчёта о батарее (%)",
+      "pl": "Próg raportu baterii (%)",
+      "ko": "배터리 보고 임계값(%)",
+      "ar": "حد تقرير البطارية (%)"
     },
     "hint": {
-      "en": "Change in battery level resulting in battery report being sent to the main controller.\nDefault: 10 %, Range: 0  = disabled, 1 - 100 %",
-      "nl": "Verandering van batterijniveau dat resulteert in een batterij rapportage naar de hoofd controller.\nStandaard: 10 %, Bereik: 0  = uitgeschakeld, 1 - 100 %"
+      "en": "Parameter 181. Change in battery level that sends a report.\nDefault: 10 %, range: 1 – 100 %, 0 = off",
+      "nl": "Parameter 181. Verandering van het batterijniveau waarbij een rapport wordt gestuurd.\nStandaard: 10 %, bereik: 1 – 100 %, 0 = uit",
+      "de": "Parameter 181. Änderung des Batteriestands, die einen Bericht auslöst.\nStandard: 10 %, Bereich: 1 – 100 %, 0 = aus",
+      "fr": "Paramètre 181. Variation du niveau de batterie qui déclenche un rapport.\nPar défaut : 10 %, plage : 1 – 100 %, 0 = désactivé",
+      "it": "Parametro 181. Variazione del livello della batteria che invia un report.\nPredefinito: 10 %, intervallo: 1 – 100 %, 0 = disattivato",
+      "sv": "Parameter 181. Ändring av batterinivån som skickar en rapport.\nStandard: 10 %, intervall: 1 – 100 %, 0 = av",
+      "no": "Parameter 181. Endring i batterinivået som sender en rapport.\nStandard: 10 %, område: 1 – 100 %, 0 = av",
+      "es": "Parámetro 181. Cambio del nivel de batería que envía un informe.\nPredeterminado: 10 %, rango: 1 – 100 %, 0 = desactivado",
+      "da": "Parameter 181. Ændring i batteriniveauet, der sender en rapport.\nStandard: 10 %, område: 1 – 100 %, 0 = fra",
+      "ru": "Параметр 181. Изменение уровня заряда, при котором отправляется отчёт.\nПо умолчанию: 10 %, диапазон: 1 – 100 %, 0 = выкл.",
+      "pl": "Parametr 181. Zmiana poziomu baterii, która wysyła raport.\nDomyślnie: 10 %, zakres: 1 – 100 %, 0 = wył.",
+      "ko": "파라미터 181. 보고를 보내는 배터리 수준 변화량입니다.\n기본값: 10%, 범위: 1 – 100%, 0 = 끔",
+      "ar": "المعلمة 181. تغيّر مستوى البطارية الذي يرسل تقريرًا.\nالافتراضي: 10 %، النطاق: 1 – 100 %، 0 = إيقاف"
     }
   },
   {
@@ -230,12 +475,34 @@
       "max": 255
     },
     "label": {
-      "en": "Temperature report threshold (°C)",
-      "nl": "Temperatuur rapportage drempelwaarde (°C)"
+      "en": "Temperature report threshold (× 0.1 °C)",
+      "nl": "Rapportagedrempel temperatuur (× 0,1 °C)",
+      "de": "Berichtsschwelle Temperatur (× 0,1 °C)",
+      "fr": "Seuil de rapport de température (× 0,1 °C)",
+      "it": "Soglia report temperatura (× 0,1 °C)",
+      "sv": "Rapporttröskel temperatur (× 0,1 °C)",
+      "no": "Rapportterskel temperatur (× 0,1 °C)",
+      "es": "Umbral de informe de temperatura (× 0,1 °C)",
+      "da": "Rapporttærskel temperatur (× 0,1 °C)",
+      "ru": "Порог отчёта о температуре (× 0,1 °C)",
+      "pl": "Próg raportu temperatury (× 0,1 °C)",
+      "ko": "온도 보고 임계값(× 0.1 °C)",
+      "ar": "حد تقرير درجة الحرارة (× 0.1 °C)"
     },
     "hint": {
-      "en": "Change in temperature level resulting in battery report being sent to the main controller.\nDefault: 20 (2,0 °C), Range: 0  = disabled, 1 - 255 (0.1 - 25,5 °C)",
-      "nl": "Verandering van temperatuur dat resulteert in een rapportage naar de hoofd controller.\nStandaard: 20 (2,0 °C), Bereik: 0  = uitgeschakeld, 1 - 255 (0.1 - 25,5 °C)"
+      "en": "Parameter 182. Change in temperature that sends a report, in steps of 0.1 °C.\nDefault: 20 (2.0 °C), range: 1 – 255 (0.1 – 25.5 °C), 0 = off",
+      "nl": "Parameter 182. Verandering van de temperatuur waarbij een rapport wordt gestuurd, in stappen van 0,1 °C.\nStandaard: 20 (2,0 °C), bereik: 1 – 255 (0,1 – 25,5 °C), 0 = uit",
+      "de": "Parameter 182. Temperaturänderung, die einen Bericht auslöst, in Schritten von 0,1 °C.\nStandard: 20 (2,0 °C), Bereich: 1 – 255 (0,1 – 25,5 °C), 0 = aus",
+      "fr": "Paramètre 182. Variation de température qui déclenche un rapport, par pas de 0,1 °C.\nPar défaut : 20 (2,0 °C), plage : 1 – 255 (0,1 – 25,5 °C), 0 = désactivé",
+      "it": "Parametro 182. Variazione di temperatura che invia un report, a passi di 0,1 °C.\nPredefinito: 20 (2,0 °C), intervallo: 1 – 255 (0,1 – 25,5 °C), 0 = disattivato",
+      "sv": "Parameter 182. Temperaturändring som skickar en rapport, i steg om 0,1 °C.\nStandard: 20 (2,0 °C), intervall: 1 – 255 (0,1 – 25,5 °C), 0 = av",
+      "no": "Parameter 182. Temperaturendring som sender en rapport, i trinn på 0,1 °C.\nStandard: 20 (2,0 °C), område: 1 – 255 (0,1 – 25,5 °C), 0 = av",
+      "es": "Parámetro 182. Cambio de temperatura que envía un informe, en pasos de 0,1 °C.\nPredeterminado: 20 (2,0 °C), rango: 1 – 255 (0,1 – 25,5 °C), 0 = desactivado",
+      "da": "Parameter 182. Temperaturændring, der sender en rapport, i trin på 0,1 °C.\nStandard: 20 (2,0 °C), område: 1 – 255 (0,1 – 25,5 °C), 0 = fra",
+      "ru": "Параметр 182. Изменение температуры, при котором отправляется отчёт, с шагом 0,1 °C.\nПо умолчанию: 20 (2,0 °C), диапазон: 1 – 255 (0,1 – 25,5 °C), 0 = выкл.",
+      "pl": "Parametr 182. Zmiana temperatury, która wysyła raport, w krokach co 0,1 °C.\nDomyślnie: 20 (2,0 °C), zakres: 1 – 255 (0,1 – 25,5 °C), 0 = wył.",
+      "ko": "파라미터 182. 보고를 보내는 온도 변화량이며, 0.1 °C 단위입니다.\n기본값: 20(2.0 °C), 범위: 1 – 255(0.1 – 25.5 °C), 0 = 끔",
+      "ar": "المعلمة 182. تغيّر درجة الحرارة الذي يرسل تقريرًا، بخطوات قدرها 0.1 °C.\nالافتراضي: 20 (2.0 °C)، النطاق: 1 – 255 (0.1 – 25.5 °C)، 0 = إيقاف"
     }
   },
   {
@@ -253,11 +520,33 @@
     },
     "label": {
       "en": "Humidity report threshold (%)",
-      "nl": "Luchtvochtigheids rapportage drempelwaarde (%)"
+      "nl": "Rapportagedrempel luchtvochtigheid (%)",
+      "de": "Berichtsschwelle Luftfeuchtigkeit (%)",
+      "fr": "Seuil de rapport d’humidité (%)",
+      "it": "Soglia report umidità (%)",
+      "sv": "Rapporttröskel luftfuktighet (%)",
+      "no": "Rapportterskel luftfuktighet (%)",
+      "es": "Umbral de informe de humedad (%)",
+      "da": "Rapporttærskel luftfugtighed (%)",
+      "ru": "Порог отчёта о влажности (%)",
+      "pl": "Próg raportu wilgotności (%)",
+      "ko": "습도 보고 임계값(%)",
+      "ar": "حد تقرير الرطوبة (%)"
     },
     "hint": {
-      "en": "The parameter determines the change in humidity level resulting in humidity report being sent to the main controller.\nDefault: 5 %, Range: 0 = disabled, 1 - 255 %",
-      "nl": "Verandering van luchtvochtigheid dat resulteert in een rapportage naar de hoofd controller.\nStandaard: 5 %, Bereik: 0  = uitgeschakeld, 1 - 255 %"
+      "en": "Parameter 183. Change in humidity that sends a report.\nDefault: 5 %, range: 1 – 255 %, 0 = off",
+      "nl": "Parameter 183. Verandering van de luchtvochtigheid waarbij een rapport wordt gestuurd.\nStandaard: 5 %, bereik: 1 – 255 %, 0 = uit",
+      "de": "Parameter 183. Änderung der Luftfeuchtigkeit, die einen Bericht auslöst.\nStandard: 5 %, Bereich: 1 – 255 %, 0 = aus",
+      "fr": "Paramètre 183. Variation d’humidité qui déclenche un rapport.\nPar défaut : 5 %, plage : 1 – 255 %, 0 = désactivé",
+      "it": "Parametro 183. Variazione di umidità che invia un report.\nPredefinito: 5 %, intervallo: 1 – 255 %, 0 = disattivato",
+      "sv": "Parameter 183. Ändring av luftfuktigheten som skickar en rapport.\nStandard: 5 %, intervall: 1 – 255 %, 0 = av",
+      "no": "Parameter 183. Endring i luftfuktigheten som sender en rapport.\nStandard: 5 %, område: 1 – 255 %, 0 = av",
+      "es": "Parámetro 183. Cambio de humedad que envía un informe.\nPredeterminado: 5 %, rango: 1 – 255 %, 0 = desactivado",
+      "da": "Parameter 183. Ændring i luftfugtigheden, der sender en rapport.\nStandard: 5 %, område: 1 – 255 %, 0 = fra",
+      "ru": "Параметр 183. Изменение влажности, при котором отправляется отчёт.\nПо умолчанию: 5 %, диапазон: 1 – 255 %, 0 = выкл.",
+      "pl": "Parametr 183. Zmiana wilgotności, która wysyła raport.\nDomyślnie: 5 %, zakres: 1 – 255 %, 0 = wył.",
+      "ko": "파라미터 183. 보고를 보내는 습도 변화량입니다.\n기본값: 5%, 범위: 1 – 255%, 0 = 끔",
+      "ar": "المعلمة 183. تغيّر الرطوبة الذي يرسل تقريرًا.\nالافتراضي: 5 %، النطاق: 1 – 255 %، 0 = إيقاف"
     }
   },
   {
@@ -274,12 +563,34 @@
       "max": 65535
     },
     "label": {
-      "en": "Illumination report threshold (LUX)",
-      "nl": "Lichtsterkte rapportage drempelwaarde (LUX)"
+      "en": "Luminance report threshold (lux)",
+      "nl": "Rapportagedrempel lichtsterkte (lux)",
+      "de": "Berichtsschwelle Helligkeit (Lux)",
+      "fr": "Seuil de rapport de luminosité (lux)",
+      "it": "Soglia report luminosità (lux)",
+      "sv": "Rapporttröskel ljusstyrka (lux)",
+      "no": "Rapportterskel lysstyrke (lux)",
+      "es": "Umbral de informe de luminosidad (lux)",
+      "da": "Rapporttærskel lysstyrke (lux)",
+      "ru": "Порог отчёта об освещённости (лк)",
+      "pl": "Próg raportu natężenia światła (lx)",
+      "ko": "조도 보고 임계값(lux)",
+      "ar": "حد تقرير شدة الإضاءة (لكس)"
     },
     "hint": {
-      "en": "The parameter determines the change in luminance level resulting in luminance report being sent to the main controller.\nDefault: 200 Lux, Range: 0 = disabled, 1 - 65535 Lux",
-      "nl": "Verandering van lichtsterkte dat resulteert in een rapportage naar de hoofd controller.\nStandaard: 200 Lux, Bereik: 0  = uitgeschakeld, 1 - 65535 Lux"
+      "en": "Parameter 184. Change in luminance that sends a report.\nDefault: 200 lux, range: 1 – 65535 lux, 0 = off",
+      "nl": "Parameter 184. Verandering van de lichtsterkte waarbij een rapport wordt gestuurd.\nStandaard: 200 lux, bereik: 1 – 65535 lux, 0 = uit",
+      "de": "Parameter 184. Änderung der Helligkeit, die einen Bericht auslöst.\nStandard: 200 Lux, Bereich: 1 – 65535 Lux, 0 = aus",
+      "fr": "Paramètre 184. Variation de luminosité qui déclenche un rapport.\nPar défaut : 200 lux, plage : 1 – 65535 lux, 0 = désactivé",
+      "it": "Parametro 184. Variazione di luminosità che invia un report.\nPredefinito: 200 lux, intervallo: 1 – 65535 lux, 0 = disattivato",
+      "sv": "Parameter 184. Ändring av ljusstyrkan som skickar en rapport.\nStandard: 200 lux, intervall: 1 – 65535 lux, 0 = av",
+      "no": "Parameter 184. Endring i lysstyrken som sender en rapport.\nStandard: 200 lux, område: 1 – 65535 lux, 0 = av",
+      "es": "Parámetro 184. Cambio de luminosidad que envía un informe.\nPredeterminado: 200 lux, rango: 1 – 65535 lux, 0 = desactivado",
+      "da": "Parameter 184. Ændring i lysstyrken, der sender en rapport.\nStandard: 200 lux, område: 1 – 65535 lux, 0 = fra",
+      "ru": "Параметр 184. Изменение освещённости, при котором отправляется отчёт.\nПо умолчанию: 200 лк, диапазон: 1 – 65535 лк, 0 = выкл.",
+      "pl": "Parametr 184. Zmiana natężenia światła, która wysyła raport.\nDomyślnie: 200 lx, zakres: 1 – 65535 lx, 0 = wył.",
+      "ko": "파라미터 184. 보고를 보내는 조도 변화량입니다.\n기본값: 200 lux, 범위: 1 – 65535 lux, 0 = 끔",
+      "ar": "المعلمة 184. تغيّر شدة الإضاءة الذي يرسل تقريرًا.\nالافتراضي: 200 لكس، النطاق: 1 – 65535 لكس، 0 = إيقاف"
     }
   }
 ]

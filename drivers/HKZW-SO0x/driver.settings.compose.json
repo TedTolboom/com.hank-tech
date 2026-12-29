@@ -8,12 +8,34 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Overcurrent protection",
-      "nl": "Overspannings beveiliging"
+      "en": "Overload protection",
+      "nl": "Overbelastingsbeveiliging",
+      "de": "Überlastschutz",
+      "fr": "Protection contre les surcharges",
+      "it": "Protezione da sovraccarico",
+      "sv": "Överbelastningsskydd",
+      "no": "Overbelastningsvern",
+      "es": "Protección contra sobrecarga",
+      "da": "Overbelastningsbeskyttelse",
+      "ru": "Защита от перегрузки",
+      "pl": "Ochrona przed przeciążeniem",
+      "ko": "과부하 보호",
+      "ar": "الحماية من الحمل الزائد"
     },
     "hint": {
-      "en": "Smart Plug keep detecting the load power, once the AC current exceeds 16.5A for more than 5s, smart plug's relay will turn off.",
-      "nl": "Smart Plug houdt actief de belasting in de gaten, wanneer de belasting 16.5A overschrijd wordt de smart plug preventief uitgeschakeld."
+      "en": "Parameter 20. Switches the relay off when the current exceeds 16.5 A for more than 5 seconds.\nDefault: on",
+      "nl": "Parameter 20. Schakelt het relais uit als de stroom langer dan 5 seconden boven 16,5 A komt.\nStandaard: aan",
+      "de": "Parameter 20. Schaltet das Relais aus, wenn der Strom länger als 5 Sekunden 16,5 A überschreitet.\nStandard: ein",
+      "fr": "Paramètre 20. Coupe le relais quand le courant dépasse 16,5 A pendant plus de 5 secondes.\nPar défaut : activé",
+      "it": "Parametro 20. Spegne il relè quando la corrente supera 16,5 A per più di 5 secondi.\nPredefinito: attivato",
+      "sv": "Parameter 20. Slår av reläet när strömmen överstiger 16,5 A i mer än 5 sekunder.\nStandard: på",
+      "no": "Parameter 20. Slår av reléet når strømmen overstiger 16,5 A i mer enn 5 sekunder.\nStandard: på",
+      "es": "Parámetro 20. Apaga el relé cuando la corriente supera 16,5 A durante más de 5 segundos.\nPredeterminado: activado",
+      "da": "Parameter 20. Slår relæet fra, når strømmen overstiger 16,5 A i mere end 5 sekunder.\nStandard: til",
+      "ru": "Параметр 20. Отключает реле, когда ток превышает 16,5 А дольше 5 секунд.\nПо умолчанию: вкл.",
+      "pl": "Parametr 20. Wyłącza przekaźnik, gdy prąd przekracza 16,5 A dłużej niż 5 sekund.\nDomyślnie: wł.",
+      "ko": "파라미터 20. 전류가 5초 넘게 16.5 A를 초과하면 릴레이를 끕니다.\n기본값: 켬",
+      "ar": "المعلمة 20. تفصل المرحّل عندما يتجاوز التيار 16.5 A لأكثر من 5 ثوانٍ.\nالافتراضي: تشغيل"
     }
   },
   {
@@ -25,33 +47,88 @@
     "type": "dropdown",
     "value": "0",
     "label": {
-      "en": "State after power loss",
-      "nl": "Toestand na spanningsuitval"
+      "en": "State after a power failure",
+      "nl": "Toestand na stroomuitval",
+      "de": "Zustand nach Stromausfall",
+      "fr": "État après une coupure de courant",
+      "it": "Stato dopo un’interruzione di corrente",
+      "sv": "Läge efter strömavbrott",
+      "no": "Tilstand etter strømbrudd",
+      "es": "Estado tras un corte de corriente",
+      "da": "Tilstand efter strømsvigt",
+      "ru": "Состояние после отключения питания",
+      "pl": "Stan po zaniku zasilania",
+      "ko": "정전 후 상태",
+      "ar": "الحالة بعد انقطاع التيار"
     },
     "hint": {
-      "en": "Define how the Plug reacts after the power supply is back on.",
-      "nl": "Bepaal hoe de Plug reageert na een spanningsuitval."
+      "en": "Parameter 21. State of the plug when the power returns.",
+      "nl": "Parameter 21. Toestand van de stekker als de stroom terugkomt.",
+      "de": "Parameter 21. Zustand des Steckers, wenn der Strom zurückkehrt.",
+      "fr": "Paramètre 21. État de la prise au retour du courant.",
+      "it": "Parametro 21. Stato della presa al ritorno della corrente.",
+      "sv": "Parameter 21. Kontaktens läge när strömmen kommer tillbaka.",
+      "no": "Parameter 21. Pluggens tilstand når strømmen kommer tilbake.",
+      "es": "Parámetro 21. Estado del enchufe cuando vuelve la corriente.",
+      "da": "Parameter 21. Stikkets tilstand, når strømmen kommer tilbage.",
+      "ru": "Параметр 21. Состояние розетки при восстановлении питания.",
+      "pl": "Parametr 21. Stan gniazdka po powrocie zasilania.",
+      "ko": "파라미터 21. 전원이 돌아왔을 때 플러그의 상태입니다.",
+      "ar": "المعلمة 21. حالة القابس عند عودة التيار."
     },
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Restores state after a power failure (default)",
-          "nl": "Herstelt toestand na spanningsuitval (default)"
+          "en": "Previous state (default)",
+          "nl": "Vorige toestand (standaard)",
+          "de": "Vorheriger Zustand (Standard)",
+          "fr": "État précédent (par défaut)",
+          "it": "Stato precedente (predefinito)",
+          "sv": "Föregående läge (standard)",
+          "no": "Forrige tilstand (standard)",
+          "es": "Estado anterior (predeterminado)",
+          "da": "Forrige tilstand (standard)",
+          "ru": "Предыдущее состояние (по умолчанию)",
+          "pl": "Poprzedni stan (domyślnie)",
+          "ko": "이전 상태(기본값)",
+          "ar": "الحالة السابقة (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "ON after a power failure",
-          "nl": "AAN na spanningsuitval"
+          "en": "On",
+          "nl": "Aan",
+          "de": "Ein",
+          "fr": "Activé",
+          "it": "Attivato",
+          "sv": "På",
+          "no": "På",
+          "es": "Activado",
+          "da": "Til",
+          "ru": "Вкл.",
+          "pl": "Wł.",
+          "ko": "켬",
+          "ar": "تشغيل"
         }
       },
       {
         "id": "2",
         "label": {
-          "en": "OFF after a power failure",
-          "nl": "UIT na spanningsuitval"
+          "en": "Off",
+          "nl": "Uit",
+          "de": "Aus",
+          "fr": "Éteint",
+          "it": "Spento",
+          "sv": "Av",
+          "no": "Av",
+          "es": "Apagado",
+          "da": "Fra",
+          "ru": "Выкл.",
+          "pl": "Wył.",
+          "ko": "끔",
+          "ar": "إيقاف"
         }
       }
     ]
@@ -65,32 +142,88 @@
     "type": "dropdown",
     "value": "1",
     "label": {
-      "en": "Notification when Load status change",
-      "nl": "Notificatie bij wijziging belasting"
+      "en": "Report state changes",
+      "nl": "Statuswijzigingen melden",
+      "de": "Zustandsänderungen melden",
+      "fr": "Signaler les changements d’état",
+      "it": "Segnala cambi di stato",
+      "sv": "Rapportera ändrat läge",
+      "no": "Rapporter tilstandsendringer",
+      "es": "Informar de cambios de estado",
+      "da": "Rapportér tilstandsændringer",
+      "ru": "Сообщать об изменении состояния",
+      "pl": "Zgłaszaj zmiany stanu",
+      "ko": "상태 변경 보고",
+      "ar": "الإبلاغ عن تغيّر الحالة"
     },
     "hint": {
-      "en": "Smart Plug sends notifications to association device (Group Lifeline) when state of smart plug’s load change.",
-      "nl": "Smart Plug stuurt notifications naar de gekoppelde nodes (Group Lifeline) wanner de belastingstoestand veranderd."
+      "en": "Parameter 24. When the plug reports its on / off state to Homey.",
+      "nl": "Parameter 24. Wanneer de stekker zijn aan/uit-toestand aan Homey meldt.",
+      "de": "Parameter 24. Wann der Stecker seinen Ein/Aus-Zustand an Homey meldet.",
+      "fr": "Paramètre 24. Quand la prise signale son état marche/arrêt à Homey.",
+      "it": "Parametro 24. Quando la presa segnala il suo stato acceso/spento a Homey.",
+      "sv": "Parameter 24. När kontakten rapporterar sitt på/av-läge till Homey.",
+      "no": "Parameter 24. Når pluggen rapporterer på/av-tilstanden sin til Homey.",
+      "es": "Parámetro 24. Cuándo informa el enchufe de su estado de encendido/apagado a Homey.",
+      "da": "Parameter 24. Hvornår stikket rapporterer sin til/fra-tilstand til Homey.",
+      "ru": "Параметр 24. Когда розетка сообщает Homey своё состояние вкл./выкл.",
+      "pl": "Parametr 24. Kiedy gniazdko zgłasza swój stan wł./wył. do Homey.",
+      "ko": "파라미터 24. 플러그가 Homey에 켜짐/꺼짐 상태를 보고하는 시점입니다.",
+      "ar": "المعلمة 24. متى يبلّغ القابس Homey بحالة التشغيل/الإيقاف."
     },
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Disabled (default)",
-          "nl": "Uitgeschakeld (standaard)"
+          "en": "Never",
+          "nl": "Nooit",
+          "de": "Nie",
+          "fr": "Jamais",
+          "it": "Mai",
+          "sv": "Aldrig",
+          "no": "Aldri",
+          "es": "Nunca",
+          "da": "Aldrig",
+          "ru": "Никогда",
+          "pl": "Nigdy",
+          "ko": "안 함",
+          "ar": "أبدًا"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "Send BASIC report",
-          "nl": "Stuur BASIC reportage"
+          "en": "On every change (default)",
+          "nl": "Bij elke wijziging (standaard)",
+          "de": "Bei jeder Änderung (Standard)",
+          "fr": "À chaque changement (par défaut)",
+          "it": "A ogni cambio (predefinito)",
+          "sv": "Vid varje ändring (standard)",
+          "no": "Ved hver endring (standard)",
+          "es": "En cada cambio (predeterminado)",
+          "da": "Ved hver ændring (standard)",
+          "ru": "При каждом изменении (по умолчанию)",
+          "pl": "Przy każdej zmianie (domyślnie)",
+          "ko": "변경될 때마다(기본값)",
+          "ar": "عند كل تغيير (افتراضي)"
         }
       },
       {
         "id": "2",
         "label": {
-          "en": "Stuur BASIC report alleen wanneer de toestand handmatig is aangepast (knop ingedrukt ipv Z-wave commando)"
+          "en": "Only when switched with the button, not by Z-Wave",
+          "nl": "Alleen bij schakelen met de knop, niet via Z-Wave",
+          "de": "Nur beim Schalten mit der Taste, nicht über Z-Wave",
+          "fr": "Uniquement lors d’une commutation par le bouton, pas par Z-Wave",
+          "it": "Solo quando commutata con il pulsante, non tramite Z-Wave",
+          "sv": "Bara vid koppling med knappen, inte via Z-Wave",
+          "no": "Bare ved kobling med knappen, ikke via Z-Wave",
+          "es": "Solo al conmutar con el botón, no por Z-Wave",
+          "da": "Kun ved kobling med knappen, ikke via Z-Wave",
+          "ru": "Только при переключении кнопкой, не через Z-Wave",
+          "pl": "Tylko przy przełączaniu przyciskiem, nie przez Z-Wave",
+          "ko": "버튼으로 전환할 때만, Z-Wave로는 아님",
+          "ar": "فقط عند التبديل بالزر، وليس عبر Z-Wave"
         }
       }
     ]
@@ -104,26 +237,70 @@
     "type": "dropdown",
     "value": "0",
     "label": {
-      "en": "RGB indicator modes",
-      "nl": "RGB indicator modus"
+      "en": "LED indicator",
+      "nl": "LED-indicator",
+      "de": "LED-Anzeige",
+      "fr": "Voyant LED",
+      "it": "Indicatore LED",
+      "sv": "Lysdiodsindikator",
+      "no": "Lysdiodeindikator",
+      "es": "Indicador LED",
+      "da": "LED-indikator",
+      "ru": "Светодиодный индикатор",
+      "pl": "Wskaźnik LED",
+      "ko": "LED 표시등",
+      "ar": "مؤشر LED"
     },
     "hint": {
-      "en": "RGB LED indicator will indicate the situation of load.",
-      "nl": "RGB LED indicator geeft belastingstoestand aan."
+      "en": "Parameter 27. How the LED shows the state of the load.",
+      "nl": "Parameter 27. Hoe de LED de toestand van de belasting toont.",
+      "de": "Parameter 27. Wie die LED den Zustand der Last anzeigt.",
+      "fr": "Paramètre 27. Comment la LED indique l’état de la charge.",
+      "it": "Parametro 27. Come il LED mostra lo stato del carico.",
+      "sv": "Parameter 27. Hur lysdioden visar lastens läge.",
+      "no": "Parameter 27. Hvordan lysdioden viser lastens tilstand.",
+      "es": "Parámetro 27. Cómo muestra el LED el estado de la carga.",
+      "da": "Parameter 27. Hvordan LED’en viser belastningens tilstand.",
+      "ru": "Параметр 27. Как светодиод показывает состояние нагрузки.",
+      "pl": "Parametr 27. Jak dioda LED pokazuje stan obciążenia.",
+      "ko": "파라미터 27. LED가 부하 상태를 표시하는 방식입니다.",
+      "ar": "المعلمة 27. كيف يعرض مؤشر LED حالة الحمل."
     },
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Smart plug will work in indicator mode (default)",
-          "nl": "Smart plug werkt indicator modus (default)"
+          "en": "Always (default)",
+          "nl": "Altijd (standaard)",
+          "de": "Immer (Standard)",
+          "fr": "Toujours (par défaut)",
+          "it": "Sempre (predefinito)",
+          "sv": "Alltid (standard)",
+          "no": "Alltid (standard)",
+          "es": "Siempre (predeterminado)",
+          "da": "Altid (standard)",
+          "ru": "Всегда (по умолчанию)",
+          "pl": "Zawsze (domyślnie)",
+          "ko": "항상(기본값)",
+          "ar": "دائمًا (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "Smart plug will work in indicator mode for 5 seconds after a load change",
-          "nl": "Smart plug werkt in indicator mode voor 5 seconds na een wijziging van de belasting"
+          "en": "For 5 seconds after a change",
+          "nl": "5 seconden na een wijziging",
+          "de": "5 Sekunden nach einer Änderung",
+          "fr": "Pendant 5 secondes après un changement",
+          "it": "Per 5 secondi dopo un cambio",
+          "sv": "I 5 sekunder efter en ändring",
+          "no": "I 5 sekunder etter en endring",
+          "es": "Durante 5 segundos tras un cambio",
+          "da": "I 5 sekunder efter en ændring",
+          "ru": "5 секунд после изменения",
+          "pl": "Przez 5 sekund po zmianie",
+          "ko": "변경 후 5초 동안",
+          "ar": "لمدة 5 ثوانٍ بعد التغيير"
         }
       }
     ]
@@ -136,18 +313,40 @@
       "signed": false
     },
     "type": "number",
-    "value": 0,
+    "value": 50,
     "attr": {
       "min": 0,
       "max": 65535
     },
     "label": {
       "en": "Power report threshold (W)",
-      "nl": "Vermogen rapportage drempelwaarde (W)"
+      "nl": "Rapportagedrempel vermogen (W)",
+      "de": "Berichtsschwelle Leistung (W)",
+      "fr": "Seuil de rapport de puissance (W)",
+      "it": "Soglia report potenza (W)",
+      "sv": "Rapporttröskel effekt (W)",
+      "no": "Rapportterskel effekt (W)",
+      "es": "Umbral de informe de potencia (W)",
+      "da": "Rapporttærskel effekt (W)",
+      "ru": "Порог отчёта о мощности (Вт)",
+      "pl": "Próg raportu mocy (W)",
+      "ko": "전력 보고 임계값(W)",
+      "ar": "حد تقرير القدرة (W)"
     },
     "hint": {
-      "en": "Change value of load power exceeds the setting threshold, the smart plug will send meter report to associated device (Group Lifeline).\nDefault: 50, Range: 5 - 65535, 0 = disabled (W)",
-      "nl": "Minimale Veranderingvan vermogen overschrijd de ingestelde drempelwaarde, de smart plug stuurt een meter raport naar de gekoppelde nodes (Group Lifeline).\nStandaard: 50, Bereik: 5 - 65535, 0 = uitgeschakeld (W)"
+      "en": "Parameter 151. Change in power that sends a report.\nDefault: 50 W, range: 1 – 65535 W, 0 = off",
+      "nl": "Parameter 151. Verandering van het vermogen waarbij een rapport wordt gestuurd.\nStandaard: 50 W, bereik: 1 – 65535 W, 0 = uit",
+      "de": "Parameter 151. Leistungsänderung, die einen Bericht auslöst.\nStandard: 50 W, Bereich: 1 – 65535 W, 0 = aus",
+      "fr": "Paramètre 151. Variation de puissance qui déclenche un rapport.\nPar défaut : 50 W, plage : 1 – 65535 W, 0 = désactivé",
+      "it": "Parametro 151. Variazione di potenza che invia un report.\nPredefinito: 50 W, intervallo: 1 – 65535 W, 0 = disattivato",
+      "sv": "Parameter 151. Effektändring som skickar en rapport.\nStandard: 50 W, intervall: 1 – 65535 W, 0 = av",
+      "no": "Parameter 151. Effektendring som sender en rapport.\nStandard: 50 W, område: 1 – 65535 W, 0 = av",
+      "es": "Parámetro 151. Cambio de potencia que envía un informe.\nPredeterminado: 50 W, rango: 1 – 65535 W, 0 = desactivado",
+      "da": "Parameter 151. Effektændring, der sender en rapport.\nStandard: 50 W, område: 1 – 65535 W, 0 = fra",
+      "ru": "Параметр 151. Изменение мощности, при котором отправляется отчёт.\nПо умолчанию: 50 Вт, диапазон: 1 – 65535 Вт, 0 = выкл.",
+      "pl": "Parametr 151. Zmiana mocy, która wysyła raport.\nDomyślnie: 50 W, zakres: 1 – 65535 W, 0 = wył.",
+      "ko": "파라미터 151. 보고를 보내는 전력 변화량입니다.\n기본값: 50 W, 범위: 1 – 65535 W, 0 = 끔",
+      "ar": "المعلمة 151. تغيّر القدرة الذي يرسل تقريرًا.\nالافتراضي: 50 W، النطاق: 1 – 65535 W، 0 = إيقاف"
     }
   },
   {
@@ -164,11 +363,33 @@
     },
     "label": {
       "en": "Power report threshold (%)",
-      "nl": "Vermogen rapportage drempelwaarde (%)"
+      "nl": "Rapportagedrempel vermogen (%)",
+      "de": "Berichtsschwelle Leistung (%)",
+      "fr": "Seuil de rapport de puissance (%)",
+      "it": "Soglia report potenza (%)",
+      "sv": "Rapporttröskel effekt (%)",
+      "no": "Rapportterskel effekt (%)",
+      "es": "Umbral de informe de potencia (%)",
+      "da": "Rapporttærskel effekt (%)",
+      "ru": "Порог отчёта о мощности (%)",
+      "pl": "Próg raportu mocy (%)",
+      "ko": "전력 보고 임계값(%)",
+      "ar": "حد تقرير القدرة (%)"
     },
     "hint": {
-      "en": "Change value of load power exceeds the setting threshold, the smart plug will send meter report to associated device (Group Lifeline).\nDefault: 10, Range: 5 - 100, 0 = disabled (%)",
-      "nl": "Minimale Veranderingvan vermogen overschrijd de ingestelde drempelwaarde, de smart plug stuurt een meter raport naar de gekoppelde nodes (Group Lifeline).\nStandaard: 10, Bereik: 5 - 100, 0 = uitgeschakeld (%)"
+      "en": "Parameter 152. Relative change in power that sends a report.\nDefault: 10 %, range: 1 – 100 %, 0 = off",
+      "nl": "Parameter 152. Relatieve verandering van het vermogen waarbij een rapport wordt gestuurd.\nStandaard: 10 %, bereik: 1 – 100 %, 0 = uit",
+      "de": "Parameter 152. Relative Leistungsänderung, die einen Bericht auslöst.\nStandard: 10 %, Bereich: 1 – 100 %, 0 = aus",
+      "fr": "Paramètre 152. Variation relative de puissance qui déclenche un rapport.\nPar défaut : 10 %, plage : 1 – 100 %, 0 = désactivé",
+      "it": "Parametro 152. Variazione relativa di potenza che invia un report.\nPredefinito: 10 %, intervallo: 1 – 100 %, 0 = disattivato",
+      "sv": "Parameter 152. Relativ effektändring som skickar en rapport.\nStandard: 10 %, intervall: 1 – 100 %, 0 = av",
+      "no": "Parameter 152. Relativ effektendring som sender en rapport.\nStandard: 10 %, område: 1 – 100 %, 0 = av",
+      "es": "Parámetro 152. Cambio relativo de potencia que envía un informe.\nPredeterminado: 10 %, rango: 1 – 100 %, 0 = desactivado",
+      "da": "Parameter 152. Relativ effektændring, der sender en rapport.\nStandard: 10 %, område: 1 – 100 %, 0 = fra",
+      "ru": "Параметр 152. Относительное изменение мощности, при котором отправляется отчёт.\nПо умолчанию: 10 %, диапазон: 1 – 100 %, 0 = выкл.",
+      "pl": "Parametr 152. Względna zmiana mocy, która wysyła raport.\nDomyślnie: 10 %, zakres: 1 – 100 %, 0 = wył.",
+      "ko": "파라미터 152. 보고를 보내는 상대 전력 변화량입니다.\n기본값: 10%, 범위: 1 – 100%, 0 = 끔",
+      "ar": "المعلمة 152. التغيّر النسبي في القدرة الذي يرسل تقريرًا.\nالافتراضي: 10 %، النطاق: 1 – 100 %، 0 = إيقاف"
     }
   },
   {
@@ -185,11 +406,33 @@
     },
     "label": {
       "en": "Power report interval (s)",
-      "nl": "Vermogen rapportage interval (s)"
+      "nl": "Rapportage-interval vermogen (s)",
+      "de": "Berichtsintervall Leistung (s)",
+      "fr": "Intervalle de rapport de puissance (s)",
+      "it": "Intervallo report potenza (s)",
+      "sv": "Rapportintervall effekt (s)",
+      "no": "Rapportintervall effekt (s)",
+      "es": "Intervalo de informe de potencia (s)",
+      "da": "Rapportinterval effekt (s)",
+      "ru": "Интервал отчёта о мощности (с)",
+      "pl": "Odstęp raportu mocy (s)",
+      "ko": "전력 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير القدرة (ث)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of wattage) to associated device (Group Lifeline). \nDefault: 30, Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van wattage) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 30, Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 171. Sends the power at this interval, also when it did not change.\nDefault: 30 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 171. Stuurt de vermogen met dit interval, ook als die niet is veranderd.\nStandaard: 30 s, bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 171. Sendet die Leistung in diesem Intervall, auch ohne Änderung.\nStandard: 30 s, Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 171. Envoie la puissance à cet intervalle, même sans changement.\nPar défaut : 30 s, plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 171. Invia la potenza a questo intervallo, anche senza variazioni.\nPredefinito: 30 s, intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 171. Skickar effekten med detta intervall, även utan ändring.\nStandard: 30 s, intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 171. Sender effekten med dette intervallet, også uten endring.\nStandard: 30 s, område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 171. Envía la potencia con este intervalo, también sin cambios.\nPredeterminado: 30 s, rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 171. Sender effekten med dette interval, også uden ændring.\nStandard: 30 s, område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 171. Отправляет мощность с этим интервалом, даже без изменений.\nПо умолчанию: 30 с, диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 171. Wysyła moc w tym odstępie, także bez zmiany.\nDomyślnie: 30 s, zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 171. 변화가 없어도 이 간격으로 전력를 보냅니다.\n기본값: 30초, 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 171. ترسل القدرة بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 30 ث، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   },
   {
@@ -205,12 +448,34 @@
       "max": 2678400
     },
     "label": {
-      "en": "Meter report interval (s)",
-      "nl": "Meter rapportage interval (s)"
+      "en": "Energy (kWh) report interval (s)",
+      "nl": "Rapportage-interval energie (kWh) (s)",
+      "de": "Berichtsintervall Energie (kWh) (s)",
+      "fr": "Intervalle de rapport d’énergie (kWh) (s)",
+      "it": "Intervallo report energia (kWh) (s)",
+      "sv": "Rapportintervall energi (kWh) (s)",
+      "no": "Rapportintervall energi (kWh) (s)",
+      "es": "Intervalo de informe de energía (kWh) (s)",
+      "da": "Rapportinterval energi (kWh) (s)",
+      "ru": "Интервал отчёта об энергии (кВт·ч) (с)",
+      "pl": "Odstęp raportu energii (kWh) (s)",
+      "ko": "에너지(kWh) 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير الطاقة (kWh) (ث)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of kWh) to associated device (Group Lifeline).\nDefault: 300, Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van kWh) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 300, Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 172. Sends the energy (kWh) at this interval, also when it did not change.\nDefault: 300 s, range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 172. Stuurt de energie (kWh) met dit interval, ook als die niet is veranderd.\nStandaard: 300 s, bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 172. Sendet die Energie (kWh) in diesem Intervall, auch ohne Änderung.\nStandard: 300 s, Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 172. Envoie l’énergie (kWh) à cet intervalle, même sans changement.\nPar défaut : 300 s, plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 172. Invia l’energia (kWh) a questo intervallo, anche senza variazioni.\nPredefinito: 300 s, intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 172. Skickar energin (kWh) med detta intervall, även utan ändring.\nStandard: 300 s, intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 172. Sender energien (kWh) med dette intervallet, også uten endring.\nStandard: 300 s, område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 172. Envía la energía (kWh) con este intervalo, también sin cambios.\nPredeterminado: 300 s, rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 172. Sender energien (kWh) med dette interval, også uden ændring.\nStandard: 300 s, område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 172. Отправляет энергию (кВт·ч) с этим интервалом, даже без изменений.\nПо умолчанию: 300 с, диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 172. Wysyła energię (kWh) w tym odstępie, także bez zmiany.\nDomyślnie: 300 s, zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 172. 변화가 없어도 이 간격으로 에너지(kWh)를 보냅니다.\n기본값: 300초, 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 172. ترسل الطاقة (kWh) بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 300 ث، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   },
   {
@@ -226,12 +491,34 @@
       "max": 2678400
     },
     "label": {
-      "en": "Voltage report interval (s).",
-      "nl": "Voltage rapportage interval (s)"
+      "en": "Voltage report interval (s)",
+      "nl": "Rapportage-interval spanning (s)",
+      "de": "Berichtsintervall Spannung (s)",
+      "fr": "Intervalle de rapport de tension (s)",
+      "it": "Intervallo report tensione (s)",
+      "sv": "Rapportintervall spänning (s)",
+      "no": "Rapportintervall spenning (s)",
+      "es": "Intervalo de informe de tensión (s)",
+      "da": "Rapportinterval spænding (s)",
+      "ru": "Интервал отчёта о напряжении (с)",
+      "pl": "Odstęp raportu napięcia (s)",
+      "ko": "전압 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير الجهد (ث)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of voltage) to associated device (Group Lifeline).\nDefault: 0 (disabled), Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van voltage) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 0 (uitgeschakeld), Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 173. Sends the voltage at this interval, also when it did not change.\nDefault: 0 (off), range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 173. Stuurt de spanning met dit interval, ook als die niet is veranderd.\nStandaard: 0 (off), bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 173. Sendet die Spannung in diesem Intervall, auch ohne Änderung.\nStandard: 0 (aus), Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 173. Envoie la tension à cet intervalle, même sans changement.\nPar défaut : 0 (désactivé), plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 173. Invia la tensione a questo intervallo, anche senza variazioni.\nPredefinito: 0 (disattivato), intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 173. Skickar spänningen med detta intervall, även utan ändring.\nStandard: 0 (av), intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 173. Sender spenningen med dette intervallet, også uten endring.\nStandard: 0 (av), område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 173. Envía la tensión con este intervalo, también sin cambios.\nPredeterminado: 0 (desactivado), rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 173. Sender spændingen med dette interval, også uden ændring.\nStandard: 0 (fra), område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 173. Отправляет напряжение с этим интервалом, даже без изменений.\nПо умолчанию: 0 (выкл.), диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 173. Wysyła napięcie w tym odstępie, także bez zmiany.\nDomyślnie: 0 (wył.), zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 173. 변화가 없어도 이 간격으로 전압를 보냅니다.\n기본값: 0(끔), 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 173. ترسل الجهد بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 0 (إيقاف)، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   },
   {
@@ -247,12 +534,34 @@
       "max": 2678400
     },
     "label": {
-      "en": "Current report interval (s).",
-      "nl": "Stroom rapportage interval (s)"
+      "en": "Current report interval (s)",
+      "nl": "Rapportage-interval stroom (s)",
+      "de": "Berichtsintervall Strom (s)",
+      "fr": "Intervalle de rapport de courant (s)",
+      "it": "Intervallo report corrente (s)",
+      "sv": "Rapportintervall ström (s)",
+      "no": "Rapportintervall strøm (s)",
+      "es": "Intervalo de informe de corriente (s)",
+      "da": "Rapportinterval strøm (s)",
+      "ru": "Интервал отчёта о токе (с)",
+      "pl": "Odstęp raportu prądu (s)",
+      "ko": "전류 보고 간격(초)",
+      "ar": "الفاصل الزمني لتقرير التيار (ث)"
     },
     "hint": {
-      "en": "The interval of sending meter report(in term of current) to associated device (Group Lifeline).\nDefault: 0 (disabled), Range: 5 - 2678400, 0 = disabled (s)",
-      "nl": "Het interval voor het versturen van meter report (in termen van stroom) naar de gekoppelde nodes (Group Lifeline). \nStandaard: 0 (uitgeschakeld), Bereik: 5 - 2678400, 0 = uitgeschakeld (s)"
+      "en": "Parameter 174. Sends the current at this interval, also when it did not change.\nDefault: 0 (off), range: 5 – 2678400 s, 0 = off",
+      "nl": "Parameter 174. Stuurt de stroom met dit interval, ook als die niet is veranderd.\nStandaard: 0 (off), bereik: 5 – 2678400 s, 0 = uit",
+      "de": "Parameter 174. Sendet den Strom in diesem Intervall, auch ohne Änderung.\nStandard: 0 (aus), Bereich: 5 – 2678400 s, 0 = aus",
+      "fr": "Paramètre 174. Envoie le courant à cet intervalle, même sans changement.\nPar défaut : 0 (désactivé), plage : 5 – 2678400 s, 0 = désactivé",
+      "it": "Parametro 174. Invia la corrente a questo intervallo, anche senza variazioni.\nPredefinito: 0 (disattivato), intervallo: 5 – 2678400 s, 0 = disattivato",
+      "sv": "Parameter 174. Skickar strömmen med detta intervall, även utan ändring.\nStandard: 0 (av), intervall: 5 – 2678400 s, 0 = av",
+      "no": "Parameter 174. Sender strømmen med dette intervallet, også uten endring.\nStandard: 0 (av), område: 5 – 2678400 s, 0 = av",
+      "es": "Parámetro 174. Envía la corriente con este intervalo, también sin cambios.\nPredeterminado: 0 (desactivado), rango: 5 – 2678400 s, 0 = desactivado",
+      "da": "Parameter 174. Sender strømmen med dette interval, også uden ændring.\nStandard: 0 (fra), område: 5 – 2678400 s, 0 = fra",
+      "ru": "Параметр 174. Отправляет ток с этим интервалом, даже без изменений.\nПо умолчанию: 0 (выкл.), диапазон: 5 – 2678400 с, 0 = выкл.",
+      "pl": "Parametr 174. Wysyła prąd w tym odstępie, także bez zmiany.\nDomyślnie: 0 (wył.), zakres: 5 – 2678400 s, 0 = wył.",
+      "ko": "파라미터 174. 변화가 없어도 이 간격으로 전류를 보냅니다.\n기본값: 0(끔), 범위: 5 – 2678400초, 0 = 끔",
+      "ar": "المعلمة 174. ترسل التيار بهذا الفاصل الزمني، حتى دون تغيير.\nالافتراضي: 0 (إيقاف)، النطاق: 5 – 2678400 ث، 0 = إيقاف"
     }
   }
 ]

@@ -8,12 +8,34 @@
     "type": "checkbox",
     "value": false,
     "label": {
-      "en": "Enable BASIC_SET command",
-      "nl": "BASIC SET command inschakelen"
+      "en": "Basic Set to group 2",
+      "nl": "Basic Set naar groep 2",
+      "de": "Basic Set an Gruppe 2",
+      "fr": "Basic Set vers le groupe 2",
+      "it": "Basic Set al gruppo 2",
+      "sv": "Basic Set till grupp 2",
+      "no": "Basic Set til gruppe 2",
+      "es": "Basic Set al grupo 2",
+      "da": "Basic Set til gruppe 2",
+      "ru": "Basic Set в группу 2",
+      "pl": "Basic Set do grupy 2",
+      "ko": "그룹 2로 Basic Set",
+      "ar": "Basic Set إلى المجموعة 2"
     },
     "hint": {
-      "en": "Flood Sensor can send BASIC ON/OFF COMMAND CLASS to nodes associated with group 2.",
-      "nl": "Flood Sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+      "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when flooding is detected or ends.\nDefault: off",
+      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als een overstroming begint of eindigt.\nStandaard: uit",
+      "de": "Parameter 14. Sendet einen Basic-Set-Befehl an die Geräte in Assoziationsgruppe 2, wenn eine Überflutung beginnt oder endet.\nStandard: aus",
+      "fr": "Paramètre 14. Envoie une commande Basic Set aux appareils du groupe d’association 2 quand une inondation commence ou se termine.\nPar défaut : désactivé",
+      "it": "Parametro 14. Invia un comando Basic Set ai dispositivi del gruppo di associazione 2 quando un allagamento inizia o termina.\nPredefinito: disattivato",
+      "sv": "Parameter 14. Skickar ett Basic Set-kommando till enheterna i associationsgrupp 2 när en översvämning börjar eller slutar.\nStandard: av",
+      "no": "Parameter 14. Sender en Basic Set-kommando til enhetene i assosiasjonsgruppe 2 når en oversvømmelse starter eller slutter.\nStandard: av",
+      "es": "Parámetro 14. Envía un comando Basic Set a los dispositivos del grupo de asociación 2 cuando una inundación empieza o termina.\nPredeterminado: desactivado",
+      "da": "Parameter 14. Sender en Basic Set-kommando til enhederne i associationsgruppe 2, når en oversvømmelse starter eller slutter.\nStandard: fra",
+      "ru": "Параметр 14. Отправляет команду Basic Set устройствам группы ассоциации 2 при начале или окончании протечки.\nПо умолчанию: выкл.",
+      "pl": "Parametr 14. Wysyła polecenie Basic Set do urządzeń w grupie asocjacji 2, gdy zalanie się zaczyna lub kończy.\nDomyślnie: wył.",
+      "ko": "파라미터 14. 누수가 시작되거나 끝날 때 연결 그룹 2의 기기에 Basic Set 명령을 보냅니다.\n기본값: 끔",
+      "ar": "المعلمة 14. ترسل أمر Basic Set إلى الأجهزة في مجموعة الربط 2 عند بدء الفيضان أو انتهائه.\nالافتراضي: إيقاف"
     }
   },
   {
@@ -28,46 +50,108 @@
       {
         "id": "0",
         "label": {
-          "en": "ON when motion alarm triggered, OFF when canceled (default)",
-          "nl": "AAN bij bewegingsdetectie, UIT bij annulering (standaard)"
+          "en": "On (255) at flooding, off (0) when it ends (default)",
+          "nl": "Aan (255) bij overstroming, uit (0) als die eindigt (standaard)",
+          "de": "Ein (255) bei Überflutung, aus (0) wenn sie endet (Standard)",
+          "fr": "Activé (255) en cas d’inondation, désactivé (0) à la fin (par défaut)",
+          "it": "Acceso (255) in caso di allagamento, spento (0) quando termina (predefinito)",
+          "sv": "På (255) vid översvämning, av (0) när den slutar (standard)",
+          "no": "På (255) ved oversvømmelse, av (0) når den slutter (standard)",
+          "es": "Encendido (255) en una inundación, apagado (0) cuando termina (predeterminado)",
+          "da": "Til (255) ved oversvømmelse, fra (0) når den slutter (standard)",
+          "ru": "Вкл. (255) при протечке, выкл. (0) после её окончания (по умолчанию)",
+          "pl": "Wł. (255) przy zalaniu, wył. (0) gdy się kończy (domyślnie)",
+          "ko": "누수 시 켬(255), 끝나면 끔(0)(기본값)",
+          "ar": "تشغيل (255) عند الفيضان، إيقاف (0) عند انتهائه (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "OFF when motion alarm triggered, ON when canceled (default)",
-          "nl": "UIT bij bewegingsdetectie, AAN bij annulering (standaard)"
+          "en": "Off (0) at flooding, on (255) when it ends",
+          "nl": "Uit (0) bij overstroming, aan (255) als die eindigt",
+          "de": "Aus (0) bei Überflutung, ein (255) wenn sie endet",
+          "fr": "Désactivé (0) en cas d’inondation, activé (255) à la fin",
+          "it": "Spento (0) in caso di allagamento, acceso (255) quando termina",
+          "sv": "Av (0) vid översvämning, på (255) när den slutar",
+          "no": "Av (0) ved oversvømmelse, på (255) når den slutter",
+          "es": "Apagado (0) en una inundación, encendido (255) cuando termina",
+          "da": "Fra (0) ved oversvømmelse, til (255) når den slutter",
+          "ru": "Выкл. (0) при протечке, вкл. (255) после её окончания",
+          "pl": "Wył. (0) przy zalaniu, wł. (255) gdy się kończy",
+          "ko": "누수 시 끔(0), 끝나면 켬(255)",
+          "ar": "إيقاف (0) عند الفيضان، تشغيل (255) عند انتهائه"
         }
       }
     ],
     "label": {
-      "en": "Reverse BASIC SET command",
-      "nl": "BASIC SET command logica"
+      "en": "Basic Set value",
+      "nl": "Basic Set-waarde",
+      "de": "Basic-Set-Wert",
+      "fr": "Valeur Basic Set",
+      "it": "Valore Basic Set",
+      "sv": "Basic Set-värde",
+      "no": "Basic Set-verdi",
+      "es": "Valor de Basic Set",
+      "da": "Basic Set-værdi",
+      "ru": "Значение Basic Set",
+      "pl": "Wartość Basic Set",
+      "ko": "Basic Set 값",
+      "ar": "قيمة Basic Set"
     },
     "hint": {
-      "en": "Flood Sensor can reverse its value of BASIC SET when the alarm is triggered.",
-      "nl": "Flood Sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+      "en": "Parameter 15. The value sent to association group 2.",
+      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd.",
+      "de": "Parameter 15. Der Wert, der an Assoziationsgruppe 2 gesendet wird.",
+      "fr": "Paramètre 15. La valeur envoyée au groupe d’association 2.",
+      "it": "Parametro 15. Il valore inviato al gruppo di associazione 2.",
+      "sv": "Parameter 15. Värdet som skickas till associationsgrupp 2.",
+      "no": "Parameter 15. Verdien som sendes til assosiasjonsgruppe 2.",
+      "es": "Parámetro 15. El valor que se envía al grupo de asociación 2.",
+      "da": "Parameter 15. Den værdi, der sendes til associationsgruppe 2.",
+      "ru": "Параметр 15. Значение, отправляемое в группу ассоциации 2.",
+      "pl": "Parametr 15. Wartość wysyłana do grupy asocjacji 2.",
+      "ko": "파라미터 15. 연결 그룹 2로 보내는 값입니다.",
+      "ar": "المعلمة 15. القيمة المرسلة إلى مجموعة الربط 2."
     }
   },
   {
-    "id": "flooding_alarm_interval",
+    "id": "flooding_alarm",
     "zwave": {
       "index": 17,
-      "size": 1,
-      "signed": false
+      "size": 1
     },
-    "type": "number",
-    "value": 5,
-    "attr": {
-      "min": 1,
-      "max": 255
-    },
+    "type": "checkbox",
+    "value": true,
     "label": {
-      "en": " Overstromings alarm rapportage interval (min)"
+      "en": "Flooding alarm",
+      "nl": "Overstromingsalarm",
+      "de": "Überflutungsalarm",
+      "fr": "Alarme d’inondation",
+      "it": "Allarme allagamento",
+      "sv": "Översvämningslarm",
+      "no": "Oversvømmelsesalarm",
+      "es": "Alarma de inundación",
+      "da": "Oversvømmelsesalarm",
+      "ru": "Тревога протечки",
+      "pl": "Alarm zalania",
+      "ko": "누수 경보",
+      "ar": "إنذار الفيضان"
     },
     "hint": {
-      "en": "The interval of sending flooding alarm report to association device (Group Lifeline). \nDefault: 5 min, Range: 1 - 255 min",
-      "nl": "Het interval waarop het overstromings alarm naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \nStandaard: 5 min, Bereik: 1 - 255 min"
+      "en": "Parameter 17. Turns the flooding alarm on or off.\nDefault: on",
+      "nl": "Parameter 17. Zet het overstromingsalarm aan of uit.\nStandaard: aan",
+      "de": "Parameter 17. Schaltet den Überflutungsalarm ein oder aus.\nStandard: ein",
+      "fr": "Paramètre 17. Active ou désactive l’alarme d’inondation.\nPar défaut : activé",
+      "it": "Parametro 17. Attiva o disattiva l’allarme allagamento.\nPredefinito: attivato",
+      "sv": "Parameter 17. Slår på eller av översvämningslarmet.\nStandard: på",
+      "no": "Parameter 17. Slår oversvømmelsesalarmen på eller av.\nStandard: på",
+      "es": "Parámetro 17. Activa o desactiva la alarma de inundación.\nPredeterminado: activado",
+      "da": "Parameter 17. Slår oversvømmelsesalarmen til eller fra.\nStandard: til",
+      "ru": "Параметр 17. Включает или выключает тревогу протечки.\nПо умолчанию: вкл.",
+      "pl": "Parametr 17. Włącza lub wyłącza alarm zalania.\nDomyślnie: wł.",
+      "ko": "파라미터 17. 누수 경보를 켜거나 끕니다.\n기본값: 켬",
+      "ar": "المعلمة 17. تشغّل إنذار الفيضان أو توقفه.\nالافتراضي: تشغيل"
     }
   },
   {
@@ -79,12 +163,34 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Enable Tamper alarm",
-      "nl": "Trillingsalarm inschakelen"
+      "en": "Shock alarm",
+      "nl": "Schokalarm",
+      "de": "Erschütterungsalarm",
+      "fr": "Alarme de choc",
+      "it": "Allarme urto",
+      "sv": "Stötlarm",
+      "no": "Støtalarm",
+      "es": "Alarma de golpe",
+      "da": "Stødalarm",
+      "ru": "Тревога удара",
+      "pl": "Alarm wstrząsu",
+      "ko": "충격 경보",
+      "ar": "إنذار الصدمة"
     },
     "hint": {
-      "en": "Motion sensor can send a tamper alarm when a vibration / shock is detected.",
-      "nl": "Motion sensor kan een trillingsalarm versturen wanneer een trilling / schok gedetecteerd wordt."
+      "en": "Parameter 18. Turns on the tamper alarm when the sensor is moved or hit.",
+      "nl": "Parameter 18. Zet het sabotagealarm aan als de sensor wordt verplaatst of geraakt.",
+      "de": "Parameter 18. Schaltet den Sabotagealarm ein, wenn der Sensor bewegt oder angestoßen wird.",
+      "fr": "Paramètre 18. Active l’alarme de sabotage quand le détecteur est déplacé ou heurté.",
+      "it": "Parametro 18. Attiva l’allarme manomissione quando il sensore viene spostato o urtato.",
+      "sv": "Parameter 18. Slår på sabotagelarmet när sensorn flyttas eller utsätts för en stöt.",
+      "no": "Parameter 18. Slår på sabotasjealarmen når sensoren flyttes eller får et støt.",
+      "es": "Parámetro 18. Activa la alarma de manipulación cuando el sensor se mueve o recibe un golpe.",
+      "da": "Parameter 18. Slår sabotagealarmen til, når sensoren flyttes eller får et stød.",
+      "ru": "Параметр 18. Включает тревогу вскрытия, когда датчик перемещают или ударяют.",
+      "pl": "Parametr 18. Włącza alarm sabotażu, gdy czujnik zostanie przesunięty lub uderzony.",
+      "ko": "파라미터 18. 센서가 움직이거나 충격을 받으면 탬퍼 경보를 켭니다.",
+      "ar": "المعلمة 18. تشغّل إنذار العبث عند تحريك المستشعر أو صدمه."
     }
   },
   {
@@ -101,54 +207,191 @@
       "max": 240
     },
     "label": {
-      "en": "Temperature report interval (min)",
-      "nl": "Temperature rapportage interval (min)"
+      "en": "Temperature report interval (× 10 min)",
+      "nl": "Temperatuur rapportage-interval (× 10 min)",
+      "de": "Temperatur-Berichtsintervall (× 10 min)",
+      "fr": "Intervalle de rapport de température (× 10 min)",
+      "it": "Intervallo report temperatura (× 10 min)",
+      "sv": "Rapportintervall temperatur (× 10 min)",
+      "no": "Rapportintervall temperatur (× 10 min)",
+      "es": "Intervalo de informe de temperatura (× 10 min)",
+      "da": "Rapportinterval temperatur (× 10 min)",
+      "ru": "Интервал отчёта о температуре (× 10 мин)",
+      "pl": "Odstęp raportu temperatury (× 10 min)",
+      "ko": "온도 보고 간격(× 10분)",
+      "ar": "الفاصل الزمني لتقرير درجة الحرارة (× 10 دقائق)"
     },
     "hint": {
-      "en": "The interval of sending temperature report to association device (Group Lifeline). \r\nThe reports are sent even if there are no changes in the temperature level.\nDefault: 10 min, Range: 1 - 255 min",
-      "nl": "Het interval waarop temperatuur reports naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \r\nDe reports worden ook gestuurd wanneer de temperatuur ongewijzigd is.\nStandaard: 10 min, Bereik: 1 - 255 min"
+      "en": "Parameter 19. The sensor measures the temperature every 10 minutes and reports a change of 1 °C. It also reports at least once per interval, in steps of 10 minutes.\nDefault: 144 (24 hours), range: 3 – 240 (30 minutes – 40 hours)",
+      "nl": "Parameter 19. De sensor meet de temperatuur elke 10 minuten en meldt een wijziging van 1 °C. Daarnaast meldt hij minstens één keer per interval, in stappen van 10 minuten.\nStandaard: 144 (24 uur), bereik: 3 – 240 (30 minuten – 40 uur)",
+      "de": "Parameter 19. Der Sensor misst die Temperatur alle 10 Minuten und meldet eine Änderung von 1 °C. Zusätzlich meldet er mindestens einmal pro Intervall, in Schritten von 10 Minuten.\nStandard: 144 (24 Stunden), Bereich: 3 – 240 (30 Minuten – 40 Stunden)",
+      "fr": "Paramètre 19. Le détecteur mesure la température toutes les 10 minutes et signale un changement de 1 °C. Il envoie aussi un rapport au moins une fois par intervalle, par pas de 10 minutes.\nPar défaut : 144 (24 heures), plage : 3 – 240 (30 minutes – 40 heures)",
+      "it": "Parametro 19. Il sensore misura la temperatura ogni 10 minuti e segnala una variazione di 1 °C. Inoltre invia un report almeno una volta per intervallo, a passi di 10 minuti.\nPredefinito: 144 (24 ore), intervallo: 3 – 240 (30 minuti – 40 ore)",
+      "sv": "Parameter 19. Sensorn mäter temperaturen var 10:e minut och rapporterar en ändring på 1 °C. Den rapporterar också minst en gång per intervall, i steg om 10 minuter.\nStandard: 144 (24 timmar), intervall: 3 – 240 (30 minuter – 40 timmar)",
+      "no": "Parameter 19. Sensoren måler temperaturen hvert 10. minutt og rapporterer en endring på 1 °C. Den rapporterer også minst én gang per intervall, i trinn på 10 minutter.\nStandard: 144 (24 timer), område: 3 – 240 (30 minutter – 40 timer)",
+      "es": "Parámetro 19. El sensor mide la temperatura cada 10 minutos e informa de un cambio de 1 °C. Además informa al menos una vez por intervalo, en pasos de 10 minutos.\nPredeterminado: 144 (24 horas), rango: 3 – 240 (30 minutos – 40 horas)",
+      "da": "Parameter 19. Sensoren måler temperaturen hvert 10. minut og rapporterer en ændring på 1 °C. Den rapporterer også mindst én gang pr. interval, i trin på 10 minutter.\nStandard: 144 (24 timer), område: 3 – 240 (30 minutter – 40 timer)",
+      "ru": "Параметр 19. Датчик измеряет температуру каждые 10 минут и сообщает об изменении на 1 °C. Кроме того, он отправляет отчёт не реже одного раза за интервал, с шагом 10 минут.\nПо умолчанию: 144 (24 часа), диапазон: 3 – 240 (30 минут – 40 часов)",
+      "pl": "Parametr 19. Czujnik mierzy temperaturę co 10 minut i zgłasza zmianę o 1 °C. Dodatkowo raportuje co najmniej raz na odstęp, w krokach co 10 minut.\nDomyślnie: 144 (24 godziny), zakres: 3 – 240 (30 minut – 40 godzin)",
+      "ko": "파라미터 19. 센서는 10분마다 온도를 측정하고 1 °C 변화를 보고합니다. 또한 간격마다 최소 한 번 보고하며, 10분 단위입니다.\n기본값: 144(24시간), 범위: 3 – 240(30분 – 40시간)",
+      "ar": "المعلمة 19. يقيس المستشعر درجة الحرارة كل 10 دقائق ويبلّغ عن تغيّر قدره 1 °C. كما يرسل تقريرًا مرة واحدة على الأقل في كل فاصل، بخطوات مدتها 10 دقائق.\nالافتراضي: 144 (24 ساعة)، النطاق: 3 – 240 (30 دقيقة – 40 ساعة)"
     }
   },
   {
-    "id": "temperature_alarm_high",
+    "id": "high_temperature_alarm_value",
     "zwave": {
-      "index": 19,
+      "index": 20,
       "size": 2
     },
     "type": "number",
     "value": 40,
     "attr": {
       "min": -55,
-      "max": 125
+      "max": 125,
+      "step": 0.1
+    },
+    "units": {
+      "en": "°C",
+      "nl": "°C",
+      "de": "°C",
+      "fr": "°C",
+      "it": "°C",
+      "sv": "°C",
+      "no": "°C",
+      "es": "°C",
+      "da": "°C",
+      "ru": "°C",
+      "pl": "°C",
+      "ko": "°C",
+      "ar": "°C"
     },
     "label": {
-      "en": "Temperature alarm high threshold",
-      "nl": "Temperature alarm hoge grenswaarde"
+      "en": "High temperature alarm threshold",
+      "nl": "Drempel hoge-temperatuuralarm",
+      "de": "Schwelle Hochtemperaturalarm",
+      "fr": "Seuil de l’alarme de température haute",
+      "it": "Soglia allarme temperatura alta",
+      "sv": "Tröskel för högtemperaturlarm",
+      "no": "Terskel for høytemperaturalarm",
+      "es": "Umbral de alarma de temperatura alta",
+      "da": "Tærskel for højtemperaturalarm",
+      "ru": "Порог тревоги высокой температуры",
+      "pl": "Próg alarmu wysokiej temperatury",
+      "ko": "고온 경보 임계값",
+      "ar": "حد إنذار ارتفاع درجة الحرارة"
     },
     "hint": {
-      "en": "The high threshold of sending temperature alarm to association device (Group Lifeline). \nDefault: 40 degrees, Range: -55 - 125 degrees",
-      "nl": "Het hoge grenswaarde waarop temperatuur alarm naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \nStandaard: 40 graden, Bereik: -55 - 125 graden"
+      "en": "Parameter 20. Temperature above which the heat alarm is sent.\nDefault: 40 °C, range: -55 – 125 °C",
+      "nl": "Parameter 20. Temperatuur waarboven het hittealarm wordt verstuurd.\nStandaard: 40 °C, bereik: -55 – 125 °C",
+      "de": "Parameter 20. Temperatur, oberhalb der der Hitzealarm gesendet wird.\nStandard: 40 °C, Bereich: -55 – 125 °C",
+      "fr": "Paramètre 20. Température au-dessus de laquelle l’alarme de chaleur est envoyée.\nPar défaut : 40 °C, plage : -55 – 125 °C",
+      "it": "Parametro 20. Temperatura sopra la quale viene inviato l’allarme calore.\nPredefinito: 40 °C, intervallo: -55 – 125 °C",
+      "sv": "Parameter 20. Temperatur över vilken värmelarmet skickas.\nStandard: 40 °C, intervall: -55 – 125 °C",
+      "no": "Parameter 20. Temperatur over hvilken varmealarmen sendes.\nStandard: 40 °C, område: -55 – 125 °C",
+      "es": "Parámetro 20. Temperatura por encima de la cual se envía la alarma de calor.\nPredeterminado: 40 °C, rango: -55 – 125 °C",
+      "da": "Parameter 20. Temperatur, over hvilken varmealarmen sendes.\nStandard: 40 °C, område: -55 – 125 °C",
+      "ru": "Параметр 20. Температура, выше которой отправляется тревога перегрева.\nПо умолчанию: 40 °C, диапазон: -55 – 125 °C",
+      "pl": "Parametr 20. Temperatura, powyżej której wysyłany jest alarm przegrzania.\nDomyślnie: 40 °C, zakres: -55 – 125 °C",
+      "ko": "파라미터 20. 이 온도보다 높으면 과열 경보를 보냅니다.\n기본값: 40 °C, 범위: -55 – 125 °C",
+      "ar": "المعلمة 20. درجة الحرارة التي يُرسل فوقها إنذار الحرارة.\nالافتراضي: 40 °C، النطاق: -55 – 125 °C"
     }
   },
   {
-    "id": "temperature_alarm_low",
+    "id": "low_temperature_alarm",
     "zwave": {
-      "index": 20,
+      "index": 21,
+      "size": 1
+    },
+    "type": "checkbox",
+    "value": true,
+    "label": {
+      "en": "Low temperature alarm",
+      "nl": "Lage-temperatuuralarm",
+      "de": "Niedertemperaturalarm",
+      "fr": "Alarme de température basse",
+      "it": "Allarme temperatura bassa",
+      "sv": "Lågtemperaturlarm",
+      "no": "Lavtemperaturalarm",
+      "es": "Alarma de temperatura baja",
+      "da": "Lavtemperaturalarm",
+      "ru": "Тревога низкой температуры",
+      "pl": "Alarm niskiej temperatury",
+      "ko": "저온 경보",
+      "ar": "إنذار انخفاض درجة الحرارة"
+    },
+    "hint": {
+      "en": "Parameter 21. Turns the low temperature alarm on or off.\nDefault: on",
+      "nl": "Parameter 21. Zet het lage-temperatuuralarm aan of uit.\nStandaard: aan",
+      "de": "Parameter 21. Schaltet den Niedertemperaturalarm ein oder aus.\nStandard: ein",
+      "fr": "Paramètre 21. Active ou désactive l’alarme de température basse.\nPar défaut : activé",
+      "it": "Parametro 21. Attiva o disattiva l’allarme temperatura bassa.\nPredefinito: attivato",
+      "sv": "Parameter 21. Slår på eller av lågtemperaturlarmet.\nStandard: på",
+      "no": "Parameter 21. Slår lavtemperaturalarmen på eller av.\nStandard: på",
+      "es": "Parámetro 21. Activa o desactiva la alarma de temperatura baja.\nPredeterminado: activado",
+      "da": "Parameter 21. Slår lavtemperaturalarmen til eller fra.\nStandard: til",
+      "ru": "Параметр 21. Включает или выключает тревогу низкой температуры.\nПо умолчанию: вкл.",
+      "pl": "Parametr 21. Włącza lub wyłącza alarm niskiej temperatury.\nDomyślnie: wł.",
+      "ko": "파라미터 21. 저온 경보를 켜거나 끕니다.\n기본값: 켬",
+      "ar": "المعلمة 21. تشغّل إنذار انخفاض درجة الحرارة أو توقفه.\nالافتراضي: تشغيل"
+    }
+  },
+  {
+    "id": "low_temperature_alarm_value",
+    "zwave": {
+      "index": 22,
       "size": 2
     },
     "type": "number",
     "value": 0,
     "attr": {
       "min": -55,
-      "max": 125
+      "max": 125,
+      "step": 0.1
+    },
+    "units": {
+      "en": "°C",
+      "nl": "°C",
+      "de": "°C",
+      "fr": "°C",
+      "it": "°C",
+      "sv": "°C",
+      "no": "°C",
+      "es": "°C",
+      "da": "°C",
+      "ru": "°C",
+      "pl": "°C",
+      "ko": "°C",
+      "ar": "°C"
     },
     "label": {
-      "en": "Temperature alarm lower threshold",
-      "nl": "Temperature alarm lage grenswaarde"
+      "en": "Low temperature alarm threshold",
+      "nl": "Drempel lage-temperatuuralarm",
+      "de": "Schwelle Niedertemperaturalarm",
+      "fr": "Seuil de l’alarme de température basse",
+      "it": "Soglia allarme temperatura bassa",
+      "sv": "Tröskel för lågtemperaturlarm",
+      "no": "Terskel for lavtemperaturalarm",
+      "es": "Umbral de alarma de temperatura baja",
+      "da": "Tærskel for lavtemperaturalarm",
+      "ru": "Порог тревоги низкой температуры",
+      "pl": "Próg alarmu niskiej temperatury",
+      "ko": "저온 경보 임계값",
+      "ar": "حد إنذار انخفاض درجة الحرارة"
     },
     "hint": {
-      "en": "The lower threshold of sending temperature alarm to association device (Group Lifeline). \nDefault: 0 degrees, \nRange: -55 - 125 degrees",
-      "nl": "Het lage grenswaarde waarop temperatuur alarm naar de gekoppelde nodes wordt gestuurd (Group Lifeline). \nStandaard: 0 graden, \nBereik: -55 - 125 graden"
+      "en": "Parameter 22. Temperature below which the low temperature alarm is sent.\nDefault: 0 °C, range: -55 – 125 °C",
+      "nl": "Parameter 22. Temperatuur waaronder het lage-temperatuuralarm wordt verstuurd.\nStandaard: 0 °C, bereik: -55 – 125 °C",
+      "de": "Parameter 22. Temperatur, unterhalb der der Niedertemperaturalarm gesendet wird.\nStandard: 0 °C, Bereich: -55 – 125 °C",
+      "fr": "Paramètre 22. Température en dessous de laquelle l’alarme de température basse est envoyée.\nPar défaut : 0 °C, plage : -55 – 125 °C",
+      "it": "Parametro 22. Temperatura sotto la quale viene inviato l’allarme temperatura bassa.\nPredefinito: 0 °C, intervallo: -55 – 125 °C",
+      "sv": "Parameter 22. Temperatur under vilken lågtemperaturlarmet skickas.\nStandard: 0 °C, intervall: -55 – 125 °C",
+      "no": "Parameter 22. Temperatur under hvilken lavtemperaturalarmen sendes.\nStandard: 0 °C, område: -55 – 125 °C",
+      "es": "Parámetro 22. Temperatura por debajo de la cual se envía la alarma de temperatura baja.\nPredeterminado: 0 °C, rango: -55 – 125 °C",
+      "da": "Parameter 22. Temperatur, under hvilken lavtemperaturalarmen sendes.\nStandard: 0 °C, område: -55 – 125 °C",
+      "ru": "Параметр 22. Температура, ниже которой отправляется тревога низкой температуры.\nПо умолчанию: 0 °C, диапазон: -55 – 125 °C",
+      "pl": "Parametr 22. Temperatura, poniżej której wysyłany jest alarm niskiej temperatury.\nDomyślnie: 0 °C, zakres: -55 – 125 °C",
+      "ko": "파라미터 22. 이 온도보다 낮으면 저온 경보를 보냅니다.\n기본값: 0 °C, 범위: -55 – 125 °C",
+      "ar": "المعلمة 22. درجة الحرارة التي يُرسل تحتها إنذار انخفاض درجة الحرارة.\nالافتراضي: 0 °C، النطاق: -55 – 125 °C"
     }
   },
   {
@@ -160,12 +403,34 @@
     "type": "checkbox",
     "value": true,
     "label": {
-      "en": "Enable LED on alarm",
-      "nl": "LED inschakelen bij alarm"
+      "en": "Blink the LED on an alarm",
+      "nl": "LED knippert bij alarm",
+      "de": "LED blinkt bei Alarm",
+      "fr": "Faire clignoter la LED en cas d’alarme",
+      "it": "LED lampeggiante in caso di allarme",
+      "sv": "Blinka med lysdioden vid larm",
+      "no": "Blink med lysdioden ved alarm",
+      "es": "Parpadeo del LED en una alarma",
+      "da": "Blink med LED’en ved alarm",
+      "ru": "Мигание светодиода при тревоге",
+      "pl": "Miganie diody LED przy alarmie",
+      "ko": "경보 시 LED 깜박임",
+      "ar": "وميض مؤشر LED عند الإنذار"
     },
     "hint": {
-      "en": "Enable the LED when an alarm is activated.",
-      "nl": "Schakel de LED in wanneer een alarm geactiveerd is."
+      "en": "Parameter 24. The LED blinks while an alarm is active.\nDefault: on",
+      "nl": "Parameter 24. De LED knippert zolang een alarm actief is.\nStandaard: aan",
+      "de": "Parameter 24. Die LED blinkt, solange ein Alarm aktiv ist.\nStandard: ein",
+      "fr": "Paramètre 24. La LED clignote tant qu’une alarme est active.\nPar défaut : activé",
+      "it": "Parametro 24. Il LED lampeggia finché un allarme è attivo.\nPredefinito: attivato",
+      "sv": "Parameter 24. Lysdioden blinkar så länge ett larm är aktivt.\nStandard: på",
+      "no": "Parameter 24. Lysdioden blinker så lenge en alarm er aktiv.\nStandard: på",
+      "es": "Parámetro 24. El LED parpadea mientras una alarma está activa.\nPredeterminado: activado",
+      "da": "Parameter 24. LED’en blinker, så længe en alarm er aktiv.\nStandard: til",
+      "ru": "Параметр 24. Светодиод мигает, пока тревога активна.\nПо умолчанию: вкл.",
+      "pl": "Parametr 24. Dioda LED miga, dopóki alarm jest aktywny.\nDomyślnie: wł.",
+      "ko": "파라미터 24. 경보가 활성화된 동안 LED가 깜박입니다.\n기본값: 켬",
+      "ar": "المعلمة 24. يومض مؤشر LED ما دام الإنذار نشطًا.\nالافتراضي: تشغيل"
     }
   },
   {
@@ -181,12 +446,34 @@
       "max": 50
     },
     "label": {
-      "en": "LOW Battery level",
-      "nl": "Waarschuwingsniveau batterij"
+      "en": "Low battery level (%)",
+      "nl": "Niveau lege batterij (%)",
+      "de": "Niedriger Batteriestand (%)",
+      "fr": "Niveau de batterie faible (%)",
+      "it": "Livello batteria scarica (%)",
+      "sv": "Låg batterinivå (%)",
+      "no": "Lavt batterinivå (%)",
+      "es": "Nivel de batería baja (%)",
+      "da": "Lavt batteriniveau (%)",
+      "ru": "Низкий заряд батареи (%)",
+      "pl": "Niski poziom baterii (%)",
+      "ko": "배터리 부족 수준(%)",
+      "ar": "مستوى البطارية المنخفض (%)"
     },
     "hint": {
-      "en": "Define a battery level as the “low battery”.",
-      "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt."
+      "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %",
+      "de": "Parameter 32. Batteriestand, bei dem der Batteriealarm einschaltet.\nStandard: 20 %, Bereich: 10 – 50 %",
+      "fr": "Paramètre 32. Niveau de batterie auquel l’alarme de batterie s’active.\nPar défaut : 20 %, plage : 10 – 50 %",
+      "it": "Parametro 32. Livello della batteria al quale si attiva l’allarme batteria.\nPredefinito: 20 %, intervallo: 10 – 50 %",
+      "sv": "Parameter 32. Batterinivå där batterilarmet slås på.\nStandard: 20 %, intervall: 10 – 50 %",
+      "no": "Parameter 32. Batterinivå der batterialarmen slås på.\nStandard: 20 %, område: 10 – 50 %",
+      "es": "Parámetro 32. Nivel de batería al que se activa la alarma de batería.\nPredeterminado: 20 %, rango: 10 – 50 %",
+      "da": "Parameter 32. Batteriniveau, hvor batterialarmen slås til.\nStandard: 20 %, område: 10 – 50 %",
+      "ru": "Параметр 32. Уровень заряда, при котором включается тревога батареи.\nПо умолчанию: 20 %, диапазон: 10 – 50 %",
+      "pl": "Parametr 32. Poziom baterii, przy którym włącza się alarm baterii.\nDomyślnie: 20 %, zakres: 10 – 50 %",
+      "ko": "파라미터 32. 배터리 경보가 켜지는 배터리 수준입니다.\n기본값: 20%, 범위: 10 – 50%",
+      "ar": "المعلمة 32. مستوى البطارية الذي يعمل عنده إنذار البطارية.\nالافتراضي: 20 %، النطاق: 10 – 50 %"
     }
   }
 ]

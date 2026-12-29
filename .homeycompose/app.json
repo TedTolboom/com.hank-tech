@@ -2,10 +2,22 @@
   "id": "com.hank-tech",
   "sdk": 3,
   "name": {
-    "en": "Hank tech Z-wave"
+    "en": "Hank tech Z-wave",
+    "nl": "Hank tech Z-wave",
+    "de": "Hank tech Z-wave",
+    "fr": "Hank tech Z-wave",
+    "it": "Hank tech Z-wave",
+    "sv": "Hank tech Z-wave",
+    "no": "Hank tech Z-wave",
+    "es": "Hank tech Z-wave",
+    "da": "Hank tech Z-wave",
+    "ru": "Hank tech Z-wave",
+    "pl": "Hank tech Z-wave",
+    "ko": "Hank tech Z-wave",
+    "ar": "Hank tech Z-wave"
   },
-  "version": "1.3.1",
-  "compatibility": ">=5.0.0",
+  "version": "1.4.0",
+  "compatibility": ">=12.9.0",
   "platforms": [
     "local"
   ],
@@ -37,8 +49,19 @@
     ]
   },
   "description": {
-    "en": "Support for Hank Z-wave devices",
-    "nl": "Ondersteuning voor Hank Z-wave apparaten"
+    "en": "Adds support for Hank Z-Wave devices",
+    "nl": "Voegt ondersteuning toe voor Z-Wave-apparaten van Hank",
+    "de": "Fügt Unterstützung für Z-Wave-Geräte von Hank hinzu",
+    "fr": "Ajoute la prise en charge des appareils Z-Wave de Hank",
+    "it": "Aggiunge il supporto per i dispositivi Z-Wave di Hank",
+    "sv": "Lägger till stöd för Z-Wave-enheter från Hank",
+    "no": "Legger til støtte for Z-Wave-enheter fra Hank",
+    "es": "Añade compatibilidad con los dispositivos Z-Wave de Hank",
+    "da": "Tilføjer understøttelse af Z-Wave-enheder fra Hank",
+    "ru": "Добавляет поддержку Z-Wave-устройств Hank",
+    "pl": "Dodaje obsługę urządzeń Z-Wave firmy Hank",
+    "ko": "Hank의 Z-Wave 기기를 지원합니다",
+    "ar": "يضيف دعم أجهزة Z-Wave من Hank"
   },
   "images": {
     "large": "/assets/images/large.jpg",

@@ -1,8 +1,20 @@
 {
   "id": "battery_alarm",
+  "deprecated": true,
   "title": {
     "en": "The battery alarm turned on",
-    "nl": "De batterijwaarschuwing gaat aan"
+    "nl": "De batterijwaarschuwing gaat aan",
+    "de": "Der Batteriealarm hat sich eingeschaltet",
+    "fr": "L’alarme de batterie s’est activée",
+    "it": "L’allarme batteria si è attivato",
+    "sv": "Batterilarmet slogs på",
+    "no": "Batterialarmen ble slått på",
+    "es": "La alarma de batería se ha activado",
+    "da": "Batterialarmen blev slået til",
+    "ru": "Сработала тревога батареи",
+    "pl": "Alarm baterii włączył się",
+    "ko": "배터리 경보가 켜졌습니다",
+    "ar": "تم تشغيل إنذار البطارية"
   },
   "args": [
     {

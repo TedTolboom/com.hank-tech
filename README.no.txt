@@ -1,0 +1,3 @@
+Styr flytene dine med Z-Wave-enheter fra Hank: scenekontrollere, sensorer, en smartplugg og en RGB-pære.
+
+Scenekontrollerne HKZW-SCN01 og HKZW-SCN04 starter flyter med 1 eller 4 knapper som hver reagerer på trykk, holde inne og slippe. Dør-/vindussensoren HKZW-DWS01, oversvømmelsessensoren HKZW-FLD01, multisensoren HKZW-MS01 og bevegelsessensoren HKZW-MS02 rapporterer kontakt, vann, bevegelse, temperatur, luftfuktighet, lysstyrke og sabotasje. Smartpluggen HKZW-SO0x kobler og måler effekt, energi, spenning og strøm, og RGB-pæren HKZW-RGB01 kan dimmes og stilles inn på en farge eller en hvit tone.

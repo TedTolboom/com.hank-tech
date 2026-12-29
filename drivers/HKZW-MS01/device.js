@@ -1,9 +1,9 @@
 'use strict';
 
-const Homey = require('homey');
 const { ZwaveDevice } = require('homey-zwavedriver');
+const tamperReportParser = require('../../lib/tamperReportParser');
 
-class MultiSensor_MS01 extends ZwaveDevice {
+class MultiSensorMS01 extends ZwaveDevice {
 
   async onNodeInit() {
     // enable debugging
@@ -17,11 +17,15 @@ class MultiSensor_MS01 extends ZwaveDevice {
     this.registerCapability('measure_luminance', 'SENSOR_MULTILEVEL');
     this.registerCapability('measure_temperature', 'SENSOR_MULTILEVEL');
     this.registerCapability('measure_humidity', 'SENSOR_MULTILEVEL');
-    this.registerCapability('alarm_tamper', 'SENSOR_MULTILEVEL');
+    // SENSOR_MULTILEVEL has no alarm_tamper parser: the tamper event comes as a Home Security notification
+    this.registerCapability('alarm_tamper', 'NOTIFICATION', {
+      report: 'NOTIFICATION_REPORT',
+      reportParser: tamperReportParser,
+    });
     this.registerCapability('alarm_battery', 'BATTERY');
     this.registerCapability('measure_battery', 'BATTERY');
   }
 
 }
 
-module.exports = MultiSensor_MS01;
+module.exports = MultiSensorMS01;

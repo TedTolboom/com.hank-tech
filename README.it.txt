@@ -1,0 +1,3 @@
+Controlla i tuoi flow con i dispositivi Z-Wave di Hank: controller scene, sensori, una presa intelligente e una lampadina RGB.
+
+I controller scene HKZW-SCN01 e HKZW-SCN04 avviano flow con 1 o 4 pulsanti che reagiscono ciascuno alla pressione, alla pressione prolungata e al rilascio. Il sensore porta/finestra HKZW-DWS01, il sensore di allagamento HKZW-FLD01, il multisensore HKZW-MS01 e il sensore di movimento HKZW-MS02 segnalano contatto, acqua, movimento, temperatura, umidità, luminosità e manomissione. La presa intelligente HKZW-SO0x commuta e misura potenza, energia, tensione e corrente, e la lampadina RGB HKZW-RGB01 si può regolare in luminosità, colore e tonalità di bianco.

@@ -1,9 +1,25 @@
 {
   "name": {
-    "en": "Door/Window Sensor"
+    "en": "Door/Window Sensor",
+    "nl": "Deur-/raamsensor",
+    "de": "Tür-/Fenstersensor",
+    "fr": "Détecteur de porte/fenêtre",
+    "it": "Sensore porta/finestra",
+    "sv": "Dörr-/fönstersensor",
+    "no": "Dør-/vindussensor",
+    "es": "Sensor de puerta/ventana",
+    "da": "Dør-/vinduessensor",
+    "ru": "Датчик двери/окна",
+    "pl": "Czujnik drzwi/okna",
+    "ko": "문/창문 센서",
+    "ar": "مستشعر الباب/النافذة"
   },
-  "platforms": ["local"],
-	"connectivity": [ "zwave" ],
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "zwave"
+  ],
   "zwave": {
     "manufacturerId": [
       520
@@ -21,15 +37,37 @@
     "learnmode": {
       "image": "/drivers/HKZW-DWS01/assets/learnmode.svg",
       "instruction": {
-        "en": "1.\tPress and hold the Z-button for 3 seconds to add the device in secure mode.\n2.\tIf the inclusion is successful, the LED will blink less than 5 seconds and then keep on 3 seconds.\n\tOtherwise, the LED will blink 5 seconds and then turn off",
-        "nl": "1.\tHou de Z-knop ingedrukt voor 3 seconden om het apparaat in secure modus toe te voegen\n2.\tWanneer het toevoegen succesvol is, zal de LED minder dan 5 seconds knipperen en daarna aanblijven voor 3 seconden.\n\tIndien niet succesvol zal de LED 5 seconden knipperen en daarna uitblijven"
+        "en": "Insert the AAA battery. Press the Z-button once or 3 times quickly. The LED blinks for up to 5 seconds and then stays on for 3 seconds when the sensor is added. When the LED blinks 5 seconds and turns off, try again.",
+        "nl": "Plaats de AAA-batterij. Druk één keer of 3 keer snel op de Z-knop. De LED knippert tot 5 seconden en blijft daarna 3 seconden aan als de sensor is toegevoegd. Knippert de LED 5 seconden en gaat hij uit, probeer het dan opnieuw.",
+        "de": "Setze die AAA-Batterie ein. Drücke die Z-Taste einmal oder 3-mal schnell. Die LED blinkt bis zu 5 Sekunden und leuchtet dann 3 Sekunden, wenn der Sensor hinzugefügt ist. Blinkt die LED 5 Sekunden und geht dann aus, versuche es erneut.",
+        "fr": "Insérez la pile AAA. Appuyez une fois ou 3 fois rapidement sur le bouton Z. La LED clignote jusqu’à 5 secondes puis reste allumée 3 secondes quand le détecteur est ajouté. Si la LED clignote 5 secondes puis s’éteint, réessayez.",
+        "it": "Inserisci la batteria AAA. Premi il pulsante Z una volta o 3 volte rapidamente. Il LED lampeggia fino a 5 secondi e poi resta acceso 3 secondi quando il sensore è aggiunto. Se il LED lampeggia 5 secondi e si spegne, riprova.",
+        "sv": "Sätt i AAA-batteriet. Tryck på Z-knappen en gång eller 3 gånger snabbt. Lysdioden blinkar i upp till 5 sekunder och lyser sedan i 3 sekunder när sensorn har lagts till. Om lysdioden blinkar i 5 sekunder och släcks, försök igen.",
+        "no": "Sett inn AAA-batteriet. Trykk på Z-knappen én gang eller 3 ganger raskt. Lysdioden blinker i opptil 5 sekunder og lyser deretter i 3 sekunder når sensoren er lagt til. Hvis lysdioden blinker i 5 sekunder og slukker, prøv igjen.",
+        "es": "Coloca la pila AAA. Pulsa el botón Z una vez o 3 veces rápidamente. El LED parpadea hasta 5 segundos y luego queda encendido 3 segundos cuando el sensor se ha añadido. Si el LED parpadea 5 segundos y se apaga, vuelve a intentarlo.",
+        "da": "Isæt AAA-batteriet. Tryk på Z-knappen én gang eller 3 gange hurtigt. LED’en blinker i op til 5 sekunder og lyser derefter i 3 sekunder, når sensoren er tilføjet. Hvis LED’en blinker i 5 sekunder og slukker, så prøv igen.",
+        "ru": "Вставьте батарейку AAA. Нажмите кнопку Z один раз или 3 раза быстро. Светодиод мигает до 5 секунд, а затем горит 3 секунды, когда датчик добавлен. Если светодиод мигает 5 секунд и гаснет, повторите попытку.",
+        "pl": "Włóż baterię AAA. Naciśnij przycisk Z raz lub 3 razy szybko. Dioda LED miga do 5 sekund, a potem świeci przez 3 sekundy, gdy czujnik zostanie dodany. Jeśli dioda miga przez 5 sekund i gaśnie, spróbuj ponownie.",
+        "ko": "AAA 배터리를 넣으세요. Z 버튼을 한 번 또는 빠르게 3번 누르세요. 센서가 추가되면 LED가 최대 5초 동안 깜박인 후 3초 동안 켜져 있습니다. LED가 5초 동안 깜박이다 꺼지면 다시 시도하세요.",
+        "ar": "أدخل بطارية AAA. اضغط زر Z مرة واحدة أو 3 مرات بسرعة. يومض مؤشر LED لمدة تصل إلى 5 ثوانٍ ثم يبقى مضاءً 3 ثوانٍ عند إضافة المستشعر. إذا ومض مؤشر LED لمدة 5 ثوانٍ ثم انطفأ، فحاول مرة أخرى."
       }
     },
     "unlearnmode": {
       "image": "/drivers/HKZW-DWS01/assets/learnmode.svg",
       "instruction": {
-        "en": "1.\tTriple clicking the Z-button.\n2.\tIf successful excluded, the LED will turn off within 1 second.\n\tOtherwise, the LED will blink 5 seconds and then turn off.",
-        "nl": "1.\tDruk de Z-button drie kee in.\n2.\tWanneer succesvol verwijderd zal zal de LED uit gaan binnen 1 seconde\n\tWanneer niet succesvol, zal de LED 5 seconden knipperen en daarna uitblijven."
+        "en": "Press the Z-button 3 times quickly. The LED turns off within 1 second when the sensor is removed.\nFactory reset (only when Homey can no longer reach the sensor): hold the Z-button for more than 20 seconds and release it.",
+        "nl": "Druk 3 keer snel op de Z-knop. De LED gaat binnen 1 seconde uit als de sensor is verwijderd.\nFabrieksreset (alleen als Homey de sensor niet meer bereikt): houd de Z-knop langer dan 20 seconden ingedrukt en laat hem los.",
+        "de": "Drücke die Z-Taste 3-mal schnell. Die LED erlischt innerhalb von 1 Sekunde, wenn der Sensor entfernt ist.\nWerksreset (nur wenn Homey den Sensor nicht mehr erreicht): Halte die Z-Taste länger als 20 Sekunden gedrückt und lass sie los.",
+        "fr": "Appuyez 3 fois rapidement sur le bouton Z. La LED s’éteint en moins de 1 seconde quand le détecteur est supprimé.\nRéinitialisation d’usine (uniquement si Homey ne joint plus le détecteur) : maintenez le bouton Z plus de 20 secondes puis relâchez-le.",
+        "it": "Premi il pulsante Z 3 volte rapidamente. Il LED si spegne entro 1 secondo quando il sensore è rimosso.\nRipristino di fabbrica (solo se Homey non raggiunge più il sensore): tieni premuto il pulsante Z per più di 20 secondi e rilascialo.",
+        "sv": "Tryck på Z-knappen 3 gånger snabbt. Lysdioden släcks inom 1 sekund när sensorn har tagits bort.\nFabriksåterställning (bara när Homey inte längre når sensorn): håll Z-knappen intryckt i mer än 20 sekunder och släpp den.",
+        "no": "Trykk på Z-knappen 3 ganger raskt. Lysdioden slukker innen 1 sekund når sensoren er fjernet.\nFabrikktilbakestilling (bare når Homey ikke lenger når sensoren): hold Z-knappen inne i mer enn 20 sekunder og slipp den.",
+        "es": "Pulsa el botón Z 3 veces rápidamente. El LED se apaga en menos de 1 segundo cuando el sensor se ha eliminado.\nRestablecimiento de fábrica (solo si Homey ya no alcanza el sensor): mantén pulsado el botón Z más de 20 segundos y suéltalo.",
+        "da": "Tryk på Z-knappen 3 gange hurtigt. LED’en slukker inden for 1 sekund, når sensoren er fjernet.\nFabriksnulstilling (kun når Homey ikke længere kan nå sensoren): hold Z-knappen inde i mere end 20 sekunder, og slip den.",
+        "ru": "Нажмите кнопку Z 3 раза быстро. Светодиод гаснет в течение 1 секунды, когда датчик удалён.\nСброс к заводским настройкам (только если Homey больше не видит датчик): удерживайте кнопку Z более 20 секунд и отпустите её.",
+        "pl": "Naciśnij przycisk Z 3 razy szybko. Dioda LED gaśnie w ciągu 1 sekundy, gdy czujnik zostanie usunięty.\nReset fabryczny (tylko gdy Homey nie łączy się już z czujnikiem): przytrzymaj przycisk Z dłużej niż 20 sekund i puść go.",
+        "ko": "Z 버튼을 빠르게 3번 누르세요. 센서가 제거되면 1초 안에 LED가 꺼집니다.\n공장 초기화(Homey가 더 이상 센서에 연결할 수 없을 때만): Z 버튼을 20초 이상 누른 후 놓으세요.",
+        "ar": "اضغط زر Z ثلاث مرات بسرعة. ينطفئ مؤشر LED خلال ثانية واحدة عند إزالة المستشعر.\nإعادة ضبط المصنع (فقط عندما يتعذر على Homey الوصول إلى المستشعر): اضغط مع الاستمرار على زر Z لأكثر من 20 ثانية ثم حرّره."
       }
     },
     "associationGroups": [
@@ -38,14 +76,36 @@
     "associationGroupsOptions": {
       "1": {
         "hint": {
-          "en": "Door/Window Sensor will send notification report and battery report to the associated nodes. (Z-wave lifeline)",
-          "nl": "Door/Window Sensor stuurt notification report en battery report naar de gekoppelde nodes. (Z-wave lifeline)"
+          "en": "Lifeline: contact, tamper and battery reports to Homey. Keep Homey (node 1) in this group.",
+          "nl": "Lifeline: contact-, sabotage- en batterijrapporten naar Homey. Laat Homey (node 1) in deze groep staan.",
+          "de": "Lifeline: Kontakt-, Sabotage- und Batterieberichte an Homey. Lass Homey (Node 1) in dieser Gruppe.",
+          "fr": "Lifeline : rapports de contact, de sabotage et de batterie vers Homey. Laissez Homey (nœud 1) dans ce groupe.",
+          "it": "Lifeline: report di contatto, manomissione e batteria a Homey. Lascia Homey (nodo 1) in questo gruppo.",
+          "sv": "Lifeline: kontakt-, sabotage- och batterirapporter till Homey. Behåll Homey (nod 1) i den här gruppen.",
+          "no": "Lifeline: kontakt-, sabotasje- og batterirapporter til Homey. Behold Homey (node 1) i denne gruppen.",
+          "es": "Lifeline: informes de contacto, manipulación y batería a Homey. Deja Homey (nodo 1) en este grupo.",
+          "da": "Lifeline: kontakt-, sabotage- og batterirapporter til Homey. Behold Homey (node 1) i denne gruppe.",
+          "ru": "Lifeline: отчёты о контакте, вскрытии и батарее для Homey. Оставьте Homey (узел 1) в этой группе.",
+          "pl": "Lifeline: raporty kontaktu, sabotażu i baterii do Homey. Pozostaw Homey (węzeł 1) w tej grupie.",
+          "ko": "Lifeline: 접점, 탬퍼 및 배터리 보고를 Homey로 보냅니다. Homey(노드 1)를 이 그룹에 그대로 두세요.",
+          "ar": "Lifeline: تقارير التلامس والعبث والبطارية إلى Homey. أبقِ Homey (العقدة 1) في هذه المجموعة."
         }
       },
       "2": {
         "hint": {
-          "en": "Door/Window Sensor will send Basic Set command to the associated nodes when the sensor body and magnet removed or combined.",
-          "nl": "Door/Window Sensor stuurt Basic Set commando naar de gekoppelde nodes wanneer het contact alarm af gaat of reset."
+          "en": "Basic Set when the contact opens or closes (parameters 14 and 15). Wake the device up before saving. If the target device does not respond, enter its node id with endpoint, e.g. 25.1.",
+          "nl": "Basic Set als het contact opent of sluit (parameters 14 en 15). Maak het apparaat wakker voordat je opslaat. Reageert het doelapparaat niet, vul dan het node-id met endpoint in, bijvoorbeeld 25.1.",
+          "de": "Basic Set, wenn der Kontakt öffnet oder schließt (Parameter 14 und 15). Wecke das Gerät vor dem Speichern auf. Reagiert das Zielgerät nicht, gib seine Node-ID mit Endpunkt ein, z. B. 25.1.",
+          "fr": "Basic Set quand le contact s’ouvre ou se ferme (paramètres 14 et 15). Réveillez l’appareil avant d’enregistrer. Si l’appareil cible ne réagit pas, saisissez son ID de nœud avec le point de terminaison, p. ex. 25.1.",
+          "it": "Basic Set quando il contatto si apre o si chiude (parametri 14 e 15). Riattiva il dispositivo prima di salvare. Se il dispositivo di destinazione non risponde, inserisci il suo ID nodo con l’endpoint, ad es. 25.1.",
+          "sv": "Basic Set när kontakten öppnas eller stängs (parameter 14 och 15). Väck enheten innan du sparar. Om målenheten inte svarar anger du dess nod-ID med slutpunkt, t.ex. 25.1.",
+          "no": "Basic Set når kontakten åpnes eller lukkes (parameter 14 og 15). Vekk enheten før du lagrer. Hvis målenheten ikke svarer, skriver du inn node-ID-en med endepunkt, f.eks. 25.1.",
+          "es": "Basic Set cuando el contacto se abre o se cierra (parámetros 14 y 15). Despierta el dispositivo antes de guardar. Si el dispositivo de destino no responde, introduce su ID de nodo con el endpoint, p. ej. 25.1.",
+          "da": "Basic Set, når kontakten åbner eller lukker (parameter 14 og 15). Væk enheden, før du gemmer. Hvis målenheden ikke reagerer, skal du indtaste dens node-id med endepunkt, f.eks. 25.1.",
+          "ru": "Basic Set при открытии или закрытии контакта (параметры 14 и 15). Перед сохранением разбудите устройство. Если целевое устройство не отвечает, введите его ID узла с конечной точкой, например 25.1.",
+          "pl": "Basic Set, gdy kontakt się otwiera lub zamyka (parametry 14 i 15). Wybudź urządzenie przed zapisaniem. Jeśli urządzenie docelowe nie reaguje, wpisz jego ID węzła z punktem końcowym, np. 25.1.",
+          "ko": "접점이 열리거나 닫힐 때 Basic Set(파라미터 14 및 15). 저장하기 전에 기기를 깨우세요. 대상 기기가 반응하지 않으면 노드 ID를 엔드포인트와 함께 입력하세요(예: 25.1).",
+          "ar": "Basic Set عند فتح التلامس أو إغلاقه (المعلمتان 14 و15). أيقظ الجهاز قبل الحفظ. إذا لم يستجب الجهاز الهدف، فأدخل معرّف العقدة مع نقطة النهاية، مثل 25.1."
         }
       }
     }
@@ -58,7 +118,10 @@
     "measure_battery"
   ],
   "energy": {
-    "batteries": [ "AAA", "AAA"]
+    "batteries": [
+      "AAA",
+      "AAA"
+    ]
   },
   "images": {
     "large": "/drivers/HKZW-DWS01/assets/images/large.png",

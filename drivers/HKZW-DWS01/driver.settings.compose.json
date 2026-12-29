@@ -11,25 +11,69 @@
       {
         "id": "0",
         "label": {
-          "en": "BASIC_SET is not send during alarm (default)",
-          "nl": "BASIC_SET wordt niet gestuurd tijdens een alarm (standaard)"
+          "en": "Off (default)",
+          "nl": "Uit (standaard)",
+          "de": "Aus (Standard)",
+          "fr": "Désactivé (par défaut)",
+          "it": "Disattivato (predefinito)",
+          "sv": "Av (standard)",
+          "no": "Av (standard)",
+          "es": "Desactivado (predeterminado)",
+          "da": "Fra (standard)",
+          "ru": "Выкл. (по умолчанию)",
+          "pl": "Wył. (domyślnie)",
+          "ko": "끔(기본값)",
+          "ar": "إيقاف (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "BASIC_SET is send during alarm",
-          "nl": "BASIC_SET wordt gestuurd tijdens een alarm"
+          "en": "On",
+          "nl": "Aan",
+          "de": "Ein",
+          "fr": "Activé",
+          "it": "Attivato",
+          "sv": "På",
+          "no": "På",
+          "es": "Activado",
+          "da": "Til",
+          "ru": "Вкл.",
+          "pl": "Wł.",
+          "ko": "켬",
+          "ar": "تشغيل"
         }
       }
     ],
     "label": {
-      "en": "Enable BASIC SET command",
-      "nl": "BASIC SET command inschakelen"
+      "en": "Basic Set to group 2",
+      "nl": "Basic Set naar groep 2",
+      "de": "Basic Set an Gruppe 2",
+      "fr": "Basic Set vers le groupe 2",
+      "it": "Basic Set al gruppo 2",
+      "sv": "Basic Set till grupp 2",
+      "no": "Basic Set til gruppe 2",
+      "es": "Basic Set al grupo 2",
+      "da": "Basic Set til gruppe 2",
+      "ru": "Basic Set в группу 2",
+      "pl": "Basic Set do grupy 2",
+      "ko": "그룹 2로 Basic Set",
+      "ar": "Basic Set إلى المجموعة 2"
     },
     "hint": {
-      "en": "Door/Window Sensor can send BASIC SET command to nodes associated with group 2.",
-      "nl": "Door/Window Sensor kan BASIC SET commando's versturen naar nodes gekoppeld aan groep 2."
+      "en": "Parameter 14. Sends a Basic Set command to the devices in association group 2 when the contact opens or closes.\nDefault: off",
+      "nl": "Parameter 14. Stuurt een Basic Set-commando naar de apparaten in associatiegroep 2 als het contact opent of sluit.\nStandaard: uit",
+      "de": "Parameter 14. Sendet einen Basic-Set-Befehl an die Geräte in Assoziationsgruppe 2, wenn der Kontakt öffnet oder schließt.\nStandard: aus",
+      "fr": "Paramètre 14. Envoie une commande Basic Set aux appareils du groupe d’association 2 quand le contact s’ouvre ou se ferme.\nPar défaut : désactivé",
+      "it": "Parametro 14. Invia un comando Basic Set ai dispositivi del gruppo di associazione 2 quando il contatto si apre o si chiude.\nPredefinito: disattivato",
+      "sv": "Parameter 14. Skickar ett Basic Set-kommando till enheterna i associationsgrupp 2 när kontakten öppnas eller stängs.\nStandard: av",
+      "no": "Parameter 14. Sender en Basic Set-kommando til enhetene i assosiasjonsgruppe 2 når kontakten åpnes eller lukkes.\nStandard: av",
+      "es": "Parámetro 14. Envía un comando Basic Set a los dispositivos del grupo de asociación 2 cuando el contacto se abre o se cierra.\nPredeterminado: desactivado",
+      "da": "Parameter 14. Sender en Basic Set-kommando til enhederne i associationsgruppe 2, når kontakten åbner eller lukker.\nStandard: fra",
+      "ru": "Параметр 14. Отправляет команду Basic Set устройствам группы ассоциации 2 при открытии или закрытии контакта.\nПо умолчанию: выкл.",
+      "pl": "Parametr 14. Wysyła polecenie Basic Set do urządzeń w grupie asocjacji 2, gdy kontakt się otwiera lub zamyka.\nDomyślnie: wył.",
+      "ko": "파라미터 14. 접점이 열리거나 닫힐 때 연결 그룹 2의 기기에 Basic Set 명령을 보냅니다.\n기본값: 끔",
+      "ar": "المعلمة 14. ترسل أمر Basic Set إلى الأجهزة في مجموعة الربط 2 عند فتح التلامس أو إغلاقه.\nالافتراضي: إيقاف"
     }
   },
   {
@@ -44,25 +88,69 @@
       {
         "id": "0",
         "label": {
-          "en": "ON when contact opened, OFF when closed (default)",
-          "nl": "AAN bij open contact, UIT bij gesloten (standaard)"
+          "en": "On (255) when opened, off (0) when closed (default)",
+          "nl": "Aan (255) bij openen, uit (0) bij sluiten (standaard)",
+          "de": "Ein (255) beim Öffnen, aus (0) beim Schließen (Standard)",
+          "fr": "Activé (255) à l’ouverture, désactivé (0) à la fermeture (par défaut)",
+          "it": "Acceso (255) all’apertura, spento (0) alla chiusura (predefinito)",
+          "sv": "På (255) vid öppning, av (0) vid stängning (standard)",
+          "no": "På (255) ved åpning, av (0) ved lukking (standard)",
+          "es": "Encendido (255) al abrir, apagado (0) al cerrar (predeterminado)",
+          "da": "Til (255) ved åbning, fra (0) ved lukning (standard)",
+          "ru": "Вкл. (255) при открытии, выкл. (0) при закрытии (по умолчанию)",
+          "pl": "Wł. (255) przy otwarciu, wył. (0) przy zamknięciu (domyślnie)",
+          "ko": "열릴 때 켬(255), 닫힐 때 끔(0)(기본값)",
+          "ar": "تشغيل (255) عند الفتح، إيقاف (0) عند الإغلاق (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "OFF when contact opened, ON when closed",
-          "nl": "UIT bij open contact, AAN bij gesloten"
+          "en": "Off (0) when opened, on (255) when closed",
+          "nl": "Uit (0) bij openen, aan (255) bij sluiten",
+          "de": "Aus (0) beim Öffnen, ein (255) beim Schließen",
+          "fr": "Désactivé (0) à l’ouverture, activé (255) à la fermeture",
+          "it": "Spento (0) all’apertura, acceso (255) alla chiusura",
+          "sv": "Av (0) vid öppning, på (255) vid stängning",
+          "no": "Av (0) ved åpning, på (255) ved lukking",
+          "es": "Apagado (0) al abrir, encendido (255) al cerrar",
+          "da": "Fra (0) ved åbning, til (255) ved lukning",
+          "ru": "Выкл. (0) при открытии, вкл. (255) при закрытии",
+          "pl": "Wył. (0) przy otwarciu, wł. (255) przy zamknięciu",
+          "ko": "열릴 때 끔(0), 닫힐 때 켬(255)",
+          "ar": "إيقاف (0) عند الفتح، تشغيل (255) عند الإغلاق"
         }
       }
     ],
     "label": {
-      "en": "Reverse BASIC SET command",
-      "nl": "BASIC SET command logica"
+      "en": "Basic Set value",
+      "nl": "Basic Set-waarde",
+      "de": "Basic-Set-Wert",
+      "fr": "Valeur Basic Set",
+      "it": "Valore Basic Set",
+      "sv": "Basic Set-värde",
+      "no": "Basic Set-verdi",
+      "es": "Valor de Basic Set",
+      "da": "Basic Set-værdi",
+      "ru": "Значение Basic Set",
+      "pl": "Wartość Basic Set",
+      "ko": "Basic Set 값",
+      "ar": "قيمة Basic Set"
     },
     "hint": {
-      "en": "Door/Window Sensor can reverse its value of BASIC SET when the alarm is triggered.",
-      "nl": "Door/Window Sensor kan de waarde van het BASIC SET commando omwisselen wanneer een alarm geactiveerd wordt."
+      "en": "Parameter 15. The value sent to association group 2.",
+      "nl": "Parameter 15. De waarde die naar associatiegroep 2 wordt gestuurd.",
+      "de": "Parameter 15. Der Wert, der an Assoziationsgruppe 2 gesendet wird.",
+      "fr": "Paramètre 15. La valeur envoyée au groupe d’association 2.",
+      "it": "Parametro 15. Il valore inviato al gruppo di associazione 2.",
+      "sv": "Parameter 15. Värdet som skickas till associationsgrupp 2.",
+      "no": "Parameter 15. Verdien som sendes til assosiasjonsgruppe 2.",
+      "es": "Parámetro 15. El valor que se envía al grupo de asociación 2.",
+      "da": "Parameter 15. Den værdi, der sendes til associationsgruppe 2.",
+      "ru": "Параметр 15. Значение, отправляемое в группу ассоциации 2.",
+      "pl": "Parametr 15. Wartość wysyłana do grupy asocjacji 2.",
+      "ko": "파라미터 15. 연결 그룹 2로 보내는 값입니다.",
+      "ar": "المعلمة 15. القيمة المرسلة إلى مجموعة الربط 2."
     }
   },
   {
@@ -78,12 +166,34 @@
       "max": 50
     },
     "label": {
-      "en": "Low battery warning level",
-      "nl": "Waarschuwingsniveau batterij"
+      "en": "Low battery level (%)",
+      "nl": "Niveau lege batterij (%)",
+      "de": "Niedriger Batteriestand (%)",
+      "fr": "Niveau de batterie faible (%)",
+      "it": "Livello batteria scarica (%)",
+      "sv": "Låg batterinivå (%)",
+      "no": "Lavt batterinivå (%)",
+      "es": "Nivel de batería baja (%)",
+      "da": "Lavt batteriniveau (%)",
+      "ru": "Низкий заряд батареи (%)",
+      "pl": "Niski poziom baterii (%)",
+      "ko": "배터리 부족 수준(%)",
+      "ar": "مستوى البطارية المنخفض (%)"
     },
     "hint": {
-      "en": "This parameter defines a battery level to trigger the battery alarm.\nDefault: 20 %, Range: 10 - 50 %",
-      "nl": "Deze parameter bepaald het batterijniveau waarop het batterij alarm ingeschakeld wordt.\nStandaard: 20 %, Bereik: 10 - 50 %"
+      "en": "Parameter 32. Battery level at which the battery alarm turns on.\nDefault: 20 %, range: 10 – 50 %",
+      "nl": "Parameter 32. Batterijniveau waarbij het batterijalarm aangaat.\nStandaard: 20 %, bereik: 10 – 50 %",
+      "de": "Parameter 32. Batteriestand, bei dem der Batteriealarm einschaltet.\nStandard: 20 %, Bereich: 10 – 50 %",
+      "fr": "Paramètre 32. Niveau de batterie auquel l’alarme de batterie s’active.\nPar défaut : 20 %, plage : 10 – 50 %",
+      "it": "Parametro 32. Livello della batteria al quale si attiva l’allarme batteria.\nPredefinito: 20 %, intervallo: 10 – 50 %",
+      "sv": "Parameter 32. Batterinivå där batterilarmet slås på.\nStandard: 20 %, intervall: 10 – 50 %",
+      "no": "Parameter 32. Batterinivå der batterialarmen slås på.\nStandard: 20 %, område: 10 – 50 %",
+      "es": "Parámetro 32. Nivel de batería al que se activa la alarma de batería.\nPredeterminado: 20 %, rango: 10 – 50 %",
+      "da": "Parameter 32. Batteriniveau, hvor batterialarmen slås til.\nStandard: 20 %, område: 10 – 50 %",
+      "ru": "Параметр 32. Уровень заряда, при котором включается тревога батареи.\nПо умолчанию: 20 %, диапазон: 10 – 50 %",
+      "pl": "Parametr 32. Poziom baterii, przy którym włącza się alarm baterii.\nDomyślnie: 20 %, zakres: 10 – 50 %",
+      "ko": "파라미터 32. 배터리 경보가 켜지는 배터리 수준입니다.\n기본값: 20%, 범위: 10 – 50%",
+      "ar": "المعلمة 32. مستوى البطارية الذي يعمل عنده إنذار البطارية.\nالافتراضي: 20 %، النطاق: 10 – 50 %"
     }
   }
 ]

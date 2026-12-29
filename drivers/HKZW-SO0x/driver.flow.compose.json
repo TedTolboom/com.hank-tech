@@ -4,11 +4,33 @@
       "id": "SO0x_reset_meter",
       "title": {
         "en": "Reset meter values",
-        "nl": "Meter waarden resetten"
+        "nl": "Meter waarden resetten",
+        "de": "Zählerwerte zurücksetzen",
+        "fr": "Réinitialiser les valeurs du compteur",
+        "it": "Azzera i valori del contatore",
+        "sv": "Nollställ mätarvärden",
+        "no": "Nullstill målerverdier",
+        "es": "Restablecer valores del contador",
+        "da": "Nulstil målerværdier",
+        "ru": "Сбросить показания счётчика",
+        "pl": "Wyzeruj wartości licznika",
+        "ko": "계량값 초기화",
+        "ar": "إعادة تعيين قيم العداد"
       },
       "hint": {
-        "en": "Reset the accumulated power usage (kWh). Can not be reversed.",
-        "nl": "Reset de stroomverbruik (kWh) waarden. Kan niet ongedaan gemaakt worden. "
+        "en": "Sets the energy meter (kWh) of the plug to 0. This cannot be undone.",
+        "nl": "Zet de energiemeter (kWh) van de stekker op 0. Dit kan niet ongedaan worden gemaakt.",
+        "de": "Setzt den Energiezähler (kWh) des Steckers auf 0. Dies kann nicht rückgängig gemacht werden.",
+        "fr": "Remet à 0 le compteur d’énergie (kWh) de la prise. Cette action est irréversible.",
+        "it": "Azzera il contatore di energia (kWh) della presa. L’operazione non può essere annullata.",
+        "sv": "Nollställer kontaktens energimätare (kWh). Detta kan inte ångras.",
+        "no": "Setter pluggens energimåler (kWh) til 0. Dette kan ikke angres.",
+        "es": "Pone a 0 el contador de energía (kWh) del enchufe. No se puede deshacer.",
+        "da": "Sætter stikkets energimåler (kWh) til 0. Dette kan ikke fortrydes.",
+        "ru": "Обнуляет счётчик энергии (кВт·ч) розетки. Это действие нельзя отменить.",
+        "pl": "Zeruje licznik energii (kWh) gniazdka. Tej operacji nie można cofnąć.",
+        "ko": "플러그의 에너지 계량기(kWh)를 0으로 설정합니다. 되돌릴 수 없습니다.",
+        "ar": "يضبط عداد الطاقة (kWh) للقابس على 0. لا يمكن التراجع عن ذلك."
       },
       "args": []
     }

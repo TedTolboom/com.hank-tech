@@ -1,0 +1,3 @@
+Bedien je flows met Z-Wave-apparaten van Hank: scènecontrollers, sensoren, een slimme stekker en een RGB-lamp.
+
+De scènecontrollers HKZW-SCN01 en HKZW-SCN04 starten flows met 1 of 4 knoppen die elk reageren op indrukken, vasthouden en loslaten. De deur-/raamsensor HKZW-DWS01, de overstromingssensor HKZW-FLD01, de multisensor HKZW-MS01 en de bewegingssensor HKZW-MS02 melden contact, water, beweging, temperatuur, luchtvochtigheid, lichtsterkte en sabotage. De slimme stekker HKZW-SO0x schakelt en meet vermogen, energie, spanning en stroom, en de RGB-lamp HKZW-RGB01 is te dimmen en in te stellen op een kleur of een wittint.

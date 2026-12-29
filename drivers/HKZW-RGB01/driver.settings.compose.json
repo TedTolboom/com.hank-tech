@@ -7,34 +7,89 @@
       "size": 1
     },
     "label": {
-      "en": "State after power failure",
-      "nl": "Status na stroom herstel"
+      "en": "State after a power failure",
+      "nl": "Toestand na stroomuitval",
+      "de": "Zustand nach Stromausfall",
+      "fr": "État après une coupure de courant",
+      "it": "Stato dopo un’interruzione di corrente",
+      "sv": "Läge efter strömavbrott",
+      "no": "Tilstand etter strømbrudd",
+      "es": "Estado tras un corte de corriente",
+      "da": "Tilstand efter strømsvigt",
+      "ru": "Состояние после отключения питания",
+      "pl": "Stan po zaniku zasilania",
+      "ko": "정전 후 상태",
+      "ar": "الحالة بعد انقطاع التيار"
     },
     "hint": {
-      "en": "Define the state the RGB bulb will be in after power has resumed.",
-      "nl": "Bepaal de staat van de RGB lamp bij het herstellen van de spanning."
+      "en": "Parameter 21. State of the bulb when the power returns.",
+      "nl": "Parameter 21. Toestand van de lamp als de stroom terugkomt.",
+      "de": "Parameter 21. Zustand der Lampe, wenn der Strom zurückkehrt.",
+      "fr": "Paramètre 21. État de l’ampoule au retour du courant.",
+      "it": "Parametro 21. Stato della lampadina al ritorno della corrente.",
+      "sv": "Parameter 21. Lampans läge när strömmen kommer tillbaka.",
+      "no": "Parameter 21. Pærens tilstand når strømmen kommer tilbake.",
+      "es": "Parámetro 21. Estado de la bombilla cuando vuelve la corriente.",
+      "da": "Parameter 21. Pærens tilstand, når strømmen kommer tilbage.",
+      "ru": "Параметр 21. Состояние лампы при восстановлении питания.",
+      "pl": "Parametr 21. Stan żarówki po powrocie zasilania.",
+      "ko": "파라미터 21. 전원이 돌아왔을 때 전구의 상태입니다.",
+      "ar": "المعلمة 21. حالة المصباح عند عودة التيار."
     },
     "value": "0",
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Previous state",
-          "nl": "Laatste status"
+          "en": "Previous state (default)",
+          "nl": "Vorige toestand (standaard)",
+          "de": "Vorheriger Zustand (Standard)",
+          "fr": "État précédent (par défaut)",
+          "it": "Stato precedente (predefinito)",
+          "sv": "Föregående läge (standard)",
+          "no": "Forrige tilstand (standard)",
+          "es": "Estado anterior (predeterminado)",
+          "da": "Forrige tilstand (standard)",
+          "ru": "Предыдущее состояние (по умолчанию)",
+          "pl": "Poprzedni stan (domyślnie)",
+          "ko": "이전 상태(기본값)",
+          "ar": "الحالة السابقة (افتراضي)"
         }
       },
       {
         "id": "1",
         "label": {
           "en": "On",
-          "nl": "Aan"
+          "nl": "Aan",
+          "de": "Ein",
+          "fr": "Activé",
+          "it": "Attivato",
+          "sv": "På",
+          "no": "På",
+          "es": "Activado",
+          "da": "Til",
+          "ru": "Вкл.",
+          "pl": "Wł.",
+          "ko": "켬",
+          "ar": "تشغيل"
         }
       },
       {
         "id": "2",
         "label": {
           "en": "Off",
-          "nl": "Uit"
+          "nl": "Uit",
+          "de": "Aus",
+          "fr": "Éteint",
+          "it": "Spento",
+          "sv": "Av",
+          "no": "Av",
+          "es": "Apagado",
+          "da": "Fra",
+          "ru": "Выкл.",
+          "pl": "Wył.",
+          "ko": "끔",
+          "ar": "إيقاف"
         }
       }
     ]
@@ -47,34 +102,89 @@
       "size": 1
     },
     "label": {
-      "en": "Report own state",
-      "nl": "Verzend eigen status"
+      "en": "Report state changes",
+      "nl": "Statuswijzigingen melden",
+      "de": "Zustandsänderungen melden",
+      "fr": "Signaler les changements d’état",
+      "it": "Segnala cambi di stato",
+      "sv": "Rapportera ändrat läge",
+      "no": "Rapporter tilstandsendringer",
+      "es": "Informar de cambios de estado",
+      "da": "Rapportér tilstandsændringer",
+      "ru": "Сообщать об изменении состояния",
+      "pl": "Zgłaszaj zmiany stanu",
+      "ko": "상태 변경 보고",
+      "ar": "الإبلاغ عن تغيّر الحالة"
     },
     "hint": {
-      "en": "Define when the RGB bulb will send it's own state to Homey.",
-      "nl": "Bepaal wanneer de RGB lamp zijn status verstuurd naar Homey."
+      "en": "Parameter 24. When the bulb reports its state to Homey.",
+      "nl": "Parameter 24. Wanneer de lamp zijn toestand aan Homey meldt.",
+      "de": "Parameter 24. Wann die Lampe ihren Zustand an Homey meldet.",
+      "fr": "Paramètre 24. Quand l’ampoule signale son état à Homey.",
+      "it": "Parametro 24. Quando la lampadina segnala il suo stato a Homey.",
+      "sv": "Parameter 24. När lampan rapporterar sitt läge till Homey.",
+      "no": "Parameter 24. Når pæren rapporterer tilstanden sin til Homey.",
+      "es": "Parámetro 24. Cuándo informa la bombilla de su estado a Homey.",
+      "da": "Parameter 24. Hvornår pæren rapporterer sin tilstand til Homey.",
+      "ru": "Параметр 24. Когда лампа сообщает Homey своё состояние.",
+      "pl": "Parametr 24. Kiedy żarówka zgłasza swój stan do Homey.",
+      "ko": "파라미터 24. 전구가 Homey에 상태를 보고하는 시점입니다.",
+      "ar": "المعلمة 24. متى يبلّغ المصباح Homey بحالته."
     },
     "value": "1",
     "values": [
       {
         "id": "0",
         "label": {
-          "en": "Don't send",
-          "nl": "Niet verzenden"
+          "en": "Never",
+          "nl": "Nooit",
+          "de": "Nie",
+          "fr": "Jamais",
+          "it": "Mai",
+          "sv": "Aldrig",
+          "no": "Aldri",
+          "es": "Nunca",
+          "da": "Aldrig",
+          "ru": "Никогда",
+          "pl": "Nigdy",
+          "ko": "안 함",
+          "ar": "أبدًا"
         }
       },
       {
         "id": "1",
         "label": {
-          "en": "Always send on change",
-          "nl": "Altijd verzenden bij veranderen"
+          "en": "On every change (default)",
+          "nl": "Bij elke wijziging (standaard)",
+          "de": "Bei jeder Änderung (Standard)",
+          "fr": "À chaque changement (par défaut)",
+          "it": "A ogni cambio (predefinito)",
+          "sv": "Vid varje ändring (standard)",
+          "no": "Ved hver endring (standard)",
+          "es": "En cada cambio (predeterminado)",
+          "da": "Ved hver ændring (standard)",
+          "ru": "При каждом изменении (по умолчанию)",
+          "pl": "Przy każdej zmianie (domyślnie)",
+          "ko": "변경될 때마다(기본값)",
+          "ar": "عند كل تغيير (افتراضي)"
         }
       },
       {
         "id": "2",
         "label": {
-          "en": "Only send when not changed by Z-Wave command(s)",
-          "nl": "Alleen verzenden wanneer veranderd met niet Z-Wave commando(s)"
+          "en": "Only when not changed by Z-Wave (wall switch)",
+          "nl": "Alleen als niet via Z-Wave gewijzigd (wandschakelaar)",
+          "de": "Nur wenn nicht über Z-Wave geändert (Wandschalter)",
+          "fr": "Uniquement si non modifié par Z-Wave (interrupteur mural)",
+          "it": "Solo se non modificato tramite Z-Wave (interruttore a parete)",
+          "sv": "Bara när inte ändrat via Z-Wave (väggbrytare)",
+          "no": "Bare når ikke endret via Z-Wave (veggbryter)",
+          "es": "Solo si no se ha cambiado por Z-Wave (interruptor de pared)",
+          "da": "Kun når den ikke er ændret via Z-Wave (vægkontakt)",
+          "ru": "Только если изменено не через Z-Wave (настенный выключатель)",
+          "pl": "Tylko gdy zmiana nie przez Z-Wave (wyłącznik ścienny)",
+          "ko": "Z-Wave로 바뀌지 않았을 때만(벽 스위치)",
+          "ar": "فقط عندما لا يتم التغيير عبر Z-Wave (مفتاح الحائط)"
         }
       }
     ]
