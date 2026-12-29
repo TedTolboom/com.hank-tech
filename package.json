@@ -1,6 +1,6 @@
 {
 	"name": "com.hank-tech",
-	"version": "1.3.1",
+	"version": "1.4.0",
 	"description": "This app adds support for the Z-wave devices made by [HANK](http://www.hank-tech.com).",
 	"main": "app.js",
 	"dependencies": {
