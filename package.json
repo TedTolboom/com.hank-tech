@@ -7,7 +7,7 @@
 		"homey-zwavedriver": "^2.2.6"
 	},
 	"devDependencies": {
-		"eslint": "^6.8.0",
+		"eslint": "^10.17.0",
 		"eslint-config-athom": "^2.1.0"
 	},
 	"scripts": {
