@@ -126,6 +126,7 @@
     ]
   },
   "images": {
+    "xlarge": "/drivers/HKZW-FLD01/assets/images/xlarge.png",
     "large": "/drivers/HKZW-FLD01/assets/images/large.png",
     "small": "/drivers/HKZW-FLD01/assets/images/small.png"
   }

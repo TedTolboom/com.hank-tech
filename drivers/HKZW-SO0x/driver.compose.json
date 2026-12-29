@@ -102,6 +102,7 @@
     "measure_voltage"
   ],
   "images": {
+    "xlarge": "/drivers/HKZW-SO0x/assets/images/xlarge.png",
     "large": "/drivers/HKZW-SO0x/assets/images/large.png",
     "small": "/drivers/HKZW-SO0x/assets/images/small.png"
   }
