@@ -67,7 +67,8 @@ and Node 22.
 | Migration of existing devices (decision 1) | ✅ 🔍 | one-time step in `onNodeInit`, guarded by a store flag (`migration_1_4_0`, `lib/migrateSettings.js`): copy the stored values of the old setting ids to the new ids and write the correct parameters. FLD01: 17 = `flooding_alarm` (on), 19 = `temperature_interval`, 20 / 22 = old `temperature_alarm_high` / `_low` × 10 (21 is not written: the device default is unclear). If Homey has dropped the old setting values, the defaults are written. A failed write leaves the flag unset and is retried at the next start; the values are copied only once. SCN01 / SCN04: 254 = 0 (unlock). Battery devices receive it at the next wake-up; log the result, never block `onNodeInit` |
 | Translations (decision 3) | ✅ | all Homey languages as the Aqara and DoorBird apps (da, de, es, fr, it, ko, nl, no, pl, ru, sv), including the pairing texts, setting hints and flow cards (now en / partly nl) |
 | SO0x power threshold default | ✅ | `Power_Threshold_W` default 0 (off); the hint, the manuals and Z-Wave JS say 50 W. Only the default for new devices changes |
-| Hints and model numbers | 🚧 | factory reset (hold Z-button 20 s) in the hints; model numbers in the changelog (Aqara changelog style) |
+| Device images and icons | ✅ | images from the original product photos with an equal margin on white (75 / 500 px, 1000 px for FLD01 and SO0x; the other photos are too small); icons and app icon on a 960 × 960 canvas, transparent, without the cut-off text in the FLD01 icon; MS01 pairing image pointed to a file that did not exist |
+| Hints and model numbers | ✅ | factory reset (hold Z-button 20 s) in the removal texts of all drivers (RGB01: removing the bulb resets it); model numbers in the changelog |
 
 ## Release 2 — v1.5.0: robustness
 
@@ -80,8 +81,10 @@ and Node 22.
 | Battery sensors: wake-up interval 🔍 | open | FLD01, MS01, MS02 set `wakeUpInterval: 0`: the device never wakes up by itself, so settings only arrive after a manual Z-button press (#5) and the battery level is only reported with an event. The FLD01 manual says it wakes up regularly. Choose a default (e.g. 12 h) per device after checking the range with `printNode()`; explain the manual wake-up in the settings hint |
 | Smart plug switching ❗ #10, #4, forum 43713 | open | three independent reports (2018, 2020, 2021): meter values arrive, on / off does nothing. `onoff` uses `BASIC`; with a secure inclusion or a plug that only maps Basic partly, switching may fail while meter reports work. Use `SWITCH_BINARY` when the node has it, `BASIC` as fallback 🔍 |
 | Smart plug meter peaks ❗ forum #36 | open | "absurd high" `meter_power` values on several plugs. Ignore a report that is lower than the last one (without a reset) or that jumps more than the plug can take (16 A × 230 V × interval); log the raw report 🔍 |
+| Battery level above 100 % | open | DWS01, SCN01 and SCN04 sometimes report 102 – 254 % (see "Crash and diagnostic reports"). Homey refuses the value, but the parser of `homey-zwavedriver` still turns `alarm_battery` off. Ignore a report above 100, except 255 (battery low warning) |
+| Pairing fails on v1.3.1 ❗ diagnostic report 2026-09-02 | open | "Not able to connect devices" (Homey 13.4.1), no device type and no errors in the log. v1.4.0 corrects the pairing instructions; ask for the model and the Homey pairing report when it is reported again 🔍 |
 | Setting ranges | open | MS01 / MS02 PIR sensitivity 0 – 8 (Z-Wave JS 1 – 8, the hint says 0 = off) 🔍; SO0x intervals 0 – 2678400 (manual minimum 5 s for power / energy); unsigned flags where Z-Wave JS says unsigned |
-| MS01 parameters 🔍 | open | parameters 13, 32, 171 – 174, 181 – 184 are not in Z-Wave JS (which only lists 12, 14, 15) and no MS01 manual was found. Read them with `printNode()` / configuration reports before changing; the 17x / 18x numbers match the newer MS08 |
+| MS01 parameters | ✅ | parameters 13, 32, 171 – 174 and 181 – 184 are not in Z-Wave JS, but the HKZW-MS01 manual (v1.0, found 2026-12-29) lists them with the numbers and defaults the app uses. With battery power the report intervals also depend on the wake-up interval |
 | FLD01 heat and temperature alarms 🔍 | open | `alarm_heat` only reacts to "Overheat" events; the low temperature alarm (parameter 21 / 22) would send "Under heat" (Heat notification event 6), which no capability shows. Check what the device sends |
 | RGB01 report listener | open | the extra `BASIC_REPORT` listener overrides `dim` with Basic values (0 – 99); `ZwaveLightDevice` already handles `SWITCH_MULTILEVEL`. Keep only if `printNode()` shows the bulb reports via Basic (parameter 24 = 1 says it does) |
 | Initial values | open | `alarm_*` and `measure_*` stay empty until the first report; read once at the first wake-up |
@@ -161,6 +164,23 @@ refer to topic #162 unless a topic id is given.
 
 Feature requests: none open. The only requests (MS02 productType 768, TechniSat SCN04) are done or work already.
 
+## Crash and diagnostic reports
+
+Checked on 2026-12-29 for all builds. None of the reports blocks v1.4.0. "Caught" is checked in the source of
+`homey-zwavedriver` 2.2.6 (`_setCapabilityValueSafe`, `.catch()` on the colour commands), not on a device.
+
+| Error | Version | Count | Last seen | v1.4.0 |
+| --- | --- | ---: | --- | --- |
+| SO0x: `measure_power`, `meter_power`, `measure_voltage`, `measure_current` set to `undefined` | 1.2.0 | 9538 | 2026-12-09 | caught and logged |
+| DWS01, SCN01, SCN04: `measure_battery` 102 – 254 | 1.2.0 | 13 | 2023-01 | caught, value refused; filter in release 2 |
+| SO0x: `device_not_found` | 1.2.0 | 6 | 2023-01 | caught |
+| RGB01: `SWITCH_COLOR_SET` without ACK or timeout | 1.2.0 | 5 | 2022-08 | caught |
+| SO0x: "Class extends value" at the start (Homey 4.2.0) | 1.2.0 | 4 | 2020-11 | one-off |
+| `Cannot find module 'homey'` (Homey 10.0.1 started the app with SDK v1) | 1.3.1 | 1 | 2023-10 | one-off, no cause found in the app |
+
+v1.2.0 is still in use, also on Homey 13. Diagnostic reports: pairing fails (v1.3.1, 2026-09-02, see release 2) and a
+SCN01 that stopped working and could not be added again (v1.2.0, 2022-08-02, same as the forum reports on the SCN01).
+
 ## Optional and open
 
 | Item | Notes |
@@ -191,9 +211,9 @@ Homey).
 | 1.7 | 1 | SO0x: no `approximated`, threshold default 50 W | no |
 | 1.8 | 1 | texts, hints (factory reset, Z-button), MS01 manual link | no |
 | 1.9 | 1 | translations in all Homey languages (also ar, as the Remotec app), store readme per language | no |
-| 1.10 | 1 | changelog with model numbers, version bump v1.4.0, test version in the App Store, request testers in topic #162 | no |
+| 1.10 | 1 | changelog with model numbers and version bump v1.4.0 (✅ 2026-12-29); open: test version in the App Store, request testers in topic #162 | no |
 | 2.1 | 2 | `lib/HankSceneController`, `lib/HankBatterySensor`, card listeners to driver `onInit` | no |
-| 2.2 | 2 | scene duplicate filter, `wakeUpInterval: 0` on SCN01 / SCN04, battery `INTERNAL` (SCN04), hints (beeps, range test, `<node>.1` associations) | SCN01 / SCN04 |
+| 2.2 | 2 | scene duplicate filter, battery level filter (also DWS01), `wakeUpInterval: 0` on SCN01 / SCN04, battery `INTERNAL` (SCN04), hints (beeps, range test, `<node>.1` associations) | SCN01 / SCN04 |
 | 2.3 | 2 | SO0x `SWITCH_BINARY` with `BASIC` fallback, meter plausibility filter | SO05 / SO03 |
 | 2.4 | 2 | wake-up intervals and first read of FLD01 / MS01 / MS02, MS01 parameter set, MS02 motion reset | FLD01, MS01, MS02 |
 | 2.5 | 2 | RGB01 Basic report listener (keep or remove), `driver.implementation.md` per tested driver | RGB01 + the above |
